@@ -1,0 +1,469 @@
+'use client';
+
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { Briefcase, CheckCircle, Star, TrendingUp, Zap, Sparkles } from 'lucide-react';
+
+// Defines the structure for a single pricing tier
+interface Tier {
+  name: string;
+  monthlyPrice: number | 'Custom';
+  monthlyBilling: number | 'Custom';
+  annualPrice: number | 'Custom';
+  annualBilling: number | 'Custom';
+  description: string;
+  features: string[];
+  isPrimary: boolean;
+  buttonText: string;
+  contactSales: boolean;
+  gradient: string;
+  borderColor: string;
+  textColor: string;
+  accentColor: string;
+  icon: React.ElementType;
+}
+
+// Defines the data for all four pricing tiers - SOFT PASTEL COLORS
+const tiers: Tier[] = [
+  {
+    name: 'Individual',
+    monthlyPrice: 7,
+    monthlyBilling: 7,
+    annualPrice: 5,
+    annualBilling: 60,
+    description: 'For solo users and small projects with basic e-signature needs.',
+    features: [
+      '5 documents/month',
+      'Basic e-signature',
+      'Secure document storage',
+      'Mobile access',
+      'Audit trail & history',
+    ],
+    isPrimary: false,
+    buttonText: 'Buy Now',
+    contactSales: false,
+    gradient: 'from-blue-50 via-sky-50 to-cyan-50',
+    borderColor: 'border-blue-200',
+    textColor: 'text-gray-800',
+    accentColor: 'text-blue-600',
+    icon: Star,
+  },
+  {
+    name: 'Lite',
+    monthlyPrice: 10,
+    monthlyBilling: 10,
+    annualPrice: 8,
+    annualBilling: 96,
+    description: 'Ideal for small teams needing to sign, collaborate, and manage documents.',
+    features: [
+      'Unlimited documents',
+      'Team collaboration (up to 5 users)',
+      'Custom templates',
+      'Advanced security (2FA)',
+      'Real-time status updates',
+    ],
+    isPrimary: false,
+    buttonText: 'Buy Now',
+    contactSales: false,
+    gradient: 'from-purple-50 via-fuchsia-50 to-pink-50',
+    borderColor: 'border-purple-200',
+    textColor: 'text-gray-800',
+    accentColor: 'text-purple-600',
+    icon: Zap,
+  },
+  {
+    name: 'Pro',
+    monthlyPrice: 15,
+    monthlyBilling: 15,
+    annualPrice: 11,
+    annualBilling: 132,
+    description: 'Best for growing businesses with advanced integration and automation needs.',
+    features: [
+      'All Lite features',
+      'Unlimited users (per user pricing)',
+      'Customizable branding',
+      'API access & webhooks',
+      'Priority customer support',
+    ],
+    isPrimary: true,
+    buttonText: 'Buy Now',
+    contactSales: false,
+    gradient: 'from-emerald-50 via-green-50 to-teal-50',
+    borderColor: 'border-emerald-300',
+    textColor: 'text-gray-800',
+    accentColor: 'text-emerald-600',
+    icon: TrendingUp,
+  },
+  {
+    name: 'Enterprise',
+    monthlyPrice: 'Custom',
+    monthlyBilling: 'Custom',
+    annualPrice: 'Custom',
+    annualBilling: 'Custom',
+    description: 'Fully customized solution for large organizations with complex compliance needs.',
+    features: [
+      'Dedicated account manager',
+      'Advanced IAM integration',
+      'On-premise deployment options',
+      'Volume-based pricing',
+      '24/7/365 premium support',
+    ],
+    isPrimary: false,
+    buttonText: 'Contact Sales',
+    contactSales: true,
+    gradient: 'from-orange-50 via-amber-50 to-yellow-50',
+    borderColor: 'border-orange-200',
+    textColor: 'text-gray-800',
+    accentColor: 'text-orange-600',
+    icon: Briefcase,
+  },
+];
+
+// Animation variants - Fixed with proper TypeScript types
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1,
+      delayChildren: 0.2,
+    },
+  },
+} as const;
+
+const cardVariants = {
+  hidden: { opacity: 0, y: 30 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.5,
+      ease: 'easeOut' as const,
+    },
+  },
+} as const;
+
+const headerVariants = {
+  hidden: { opacity: 0, y: -20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: 'easeOut' as const,
+    },
+  },
+} as const;
+
+const toggleVariants = {
+  hidden: { opacity: 0, scale: 0.8 },
+  visible: {
+    opacity: 1,
+    scale: 1,
+    transition: {
+      duration: 0.4,
+      ease: 'easeOut' as const,
+    },
+  },
+} as const;
+
+export default function Pricing() {
+  const [isAnnual, setIsAnnual] = useState(true);
+
+  // Helper function to format price numbers
+  const formatPrice = (price: number | 'Custom'): string => {
+    if (price === 'Custom') return 'Custom';
+    return `$${price}`;
+  };
+
+  // Calculate savings percentage
+  const calculateSavings = (monthly: number, annual: number): number => {
+    return Math.round(((monthly * 12 - annual) / (monthly * 12)) * 100);
+  };
+
+  return (
+    <section id="pricing" className="pt-24 pb-12 md:pt-32 md:pb-20">
+      <div className="container mx-auto max-w-[1400px] px-4 sm:px-6">
+        {/* Header */}
+        <motion.div
+          className="mb-16 text-center"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={headerVariants}
+        >
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-purple-100 px-4 py-2">
+            <Sparkles className="h-4 w-4 text-purple-600" />
+            <span className="text-sm font-semibold text-purple-600">FLEXIBLE PRICING</span>
+          </div>
+          <h2 className="mb-4 text-4xl font-extrabold text-gray-900 md:text-5xl lg:text-6xl">
+            Choose Your{' '}
+            <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+              Perfect Plan
+            </span>
+          </h2>
+          <p className="mx-auto max-w-2xl text-lg text-gray-600">
+            Transparent pricing that scales with your business. No hidden fees.
+          </p>
+        </motion.div>
+
+        {/* Billing Toggle */}
+        <motion.div
+          className="mb-12 flex items-center justify-center"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={toggleVariants}
+        >
+          <div className="flex items-center gap-4">
+            <span className={`text-sm font-medium transition-colors ${!isAnnual ? 'text-gray-900' : 'text-gray-500'}`}>
+              Monthly
+            </span>
+            <motion.button
+              onClick={() => setIsAnnual(!isAnnual)}
+              className="relative inline-flex h-8 w-16 cursor-pointer items-center rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-lg focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              role="switch"
+              aria-checked={isAnnual}
+            >
+              <motion.span
+                className="inline-block h-6 w-6 rounded-full bg-white shadow-md"
+                animate={{
+                  x: isAnnual ? 36 : 4,
+                }}
+                transition={{
+                  type: "spring",
+                  stiffness: 500,
+                  damping: 30,
+                }}
+              />
+            </motion.button>
+            <span className={`text-sm font-medium transition-colors ${isAnnual ? 'text-gray-900' : 'text-gray-500'}`}>
+              Yearly
+            </span>
+          </div>
+          <div className="ml-2 w-32">
+            <AnimatePresence mode="wait">
+              {isAnnual && (
+                <motion.span
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.8 }}
+                  transition={{ duration: 0.3 }}
+                  className="inline-block rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-700 shadow-sm"
+                >
+                  Save up to 29%
+                </motion.span>
+              )}
+            </AnimatePresence>
+          </div>
+        </motion.div>
+
+        {/* Pricing Grid */}
+        <motion.div
+          className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
+          variants={containerVariants}
+        >
+          {tiers.map((tier, index) => {
+            const Icon = tier.icon;
+            const currentPrice = isAnnual ? tier.annualPrice : tier.monthlyPrice;
+            const currentBilling = isAnnual ? tier.annualBilling : tier.monthlyBilling;
+            const showSavings = 
+              isAnnual && 
+              typeof tier.monthlyPrice === 'number' && 
+              typeof tier.annualBilling === 'number';
+
+            // Determine button link
+            const buttonLink = tier.contactSales 
+              ? '/request-a-demo'
+              : 'https://sign.spaceaiapp.com/signin';
+
+            // Determine button styling
+            let buttonClasses = 'w-full py-3 rounded-xl font-bold transition-all duration-200';
+            if (tier.contactSales) {
+              buttonClasses +=
+                ' bg-gray-100 text-gray-700 border-2 border-gray-300 hover:bg-gray-200';
+            } else if (tier.isPrimary) {
+              buttonClasses +=
+                ' bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg shadow-emerald-200';
+            } else {
+              buttonClasses +=
+                ' bg-gradient-to-r from-purple-500 to-blue-500 text-white shadow-lg shadow-purple-200';
+            }
+
+            return (
+              <motion.div
+                key={index}
+                variants={cardVariants}
+                whileHover={{ 
+                  scale: tier.isPrimary ? 1.05 : 1.02,
+                  y: -5,
+                  transition: { duration: 0.3 }
+                }}
+                className={`group relative overflow-hidden rounded-3xl border-2 bg-white p-8 shadow-xl ${tier.borderColor} ${
+                  tier.isPrimary
+                    ? 'scale-[1.05] border-emerald-300 shadow-emerald-200'
+                    : ''
+                }`}
+              >
+                {/* Gradient background effect */}
+                <div className={`absolute inset-0 bg-gradient-to-br ${tier.gradient} opacity-50`}></div>
+
+                {/* Subtle shine effect on hover */}
+                <motion.div 
+                  className="absolute inset-0 bg-gradient-to-br from-white/60 via-transparent to-transparent"
+                  initial={{ opacity: 0 }}
+                  whileHover={{ opacity: 1 }}
+                  transition={{ duration: 0.3 }}
+                />
+
+                {/* Content wrapper */}
+                <div className="relative z-10">
+                  {/* Popular badge for Pro tier */}
+                  {tier.isPrimary && (
+                    <motion.div
+                      initial={{ opacity: 0, y: -20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.5, duration: 0.4 }}
+                      className="absolute -top-4 right-6 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-4 py-1 text-xs font-bold text-white shadow-lg"
+                    >
+                      ⭐ MOST POPULAR
+                    </motion.div>
+                  )}
+
+                  {/* Icon and Title */}
+                  <div className="mb-4 flex items-center space-x-3">
+                    <motion.div
+                      whileHover={{ rotate: [0, -10, 10, -10, 0] }}
+                      transition={{ duration: 0.5 }}
+                      className={`rounded-lg bg-white p-2 shadow-sm ${tier.isPrimary ? 'shadow-emerald-200' : ''}`}
+                    >
+                      <Icon className={`h-6 w-6 ${tier.accentColor}`} strokeWidth={2.5} />
+                    </motion.div>
+                    <h3 className={`text-2xl font-bold ${tier.textColor}`}>{tier.name}</h3>
+                  </div>
+
+                  {/* Price Display */}
+                  <div className="mb-6 flex min-h-[100px] flex-col justify-center">
+                    {tier.contactSales ? (
+                      <span className={`text-3xl font-extrabold ${tier.textColor}`}>
+                        Custom Pricing
+                      </span>
+                    ) : (
+                      <div>
+                        <AnimatePresence mode="wait">
+                          <motion.div
+                            key={isAnnual ? 'annual' : 'monthly'}
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -10 }}
+                            transition={{ duration: 0.3 }}
+                          >
+                            <div className="flex items-end">
+                              <span className={`text-4xl font-extrabold ${tier.textColor}`}>
+                                {formatPrice(currentPrice)}
+                              </span>
+                              <span className="mb-1 ml-1 text-gray-600">/mo</span>
+                            </div>
+                            <div className="mt-2 text-sm text-gray-600">
+                              {isAnnual ? (
+                                <>
+                                  Billed annually as {formatPrice(currentBilling)}
+                                  {showSavings && (
+                                    <motion.span
+                                      initial={{ opacity: 0, scale: 0.8 }}
+                                      animate={{ opacity: 1, scale: 1 }}
+                                      transition={{ delay: 0.2 }}
+                                      className="ml-2 inline-block rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-semibold text-emerald-700"
+                                    >
+                                      Save {calculateSavings(tier.monthlyPrice as number, tier.annualBilling as number)}%
+                                    </motion.span>
+                                  )}
+                                </>
+                              ) : (
+                                'Billed monthly'
+                              )}
+                            </div>
+                          </motion.div>
+                        </AnimatePresence>
+                        {(tier.name === 'Pro' || tier.name === 'Lite') && (
+                          <p className="mt-2 text-xs text-gray-500">Price is per user.</p>
+                        )}
+                      </div>
+                    )}
+                  </div>
+
+                  <hr className="mb-6 border-gray-200" />
+
+                  {/* Description */}
+                  <p className="mb-6 min-h-[40px] text-sm text-gray-600">{tier.description}</p>
+
+                  {/* Features List */}
+                  <ul className="space-y-3">
+                    {tier.features.map((feature, fIndex) => (
+                      <motion.li
+                        key={fIndex}
+                        initial={{ opacity: 0, x: -10 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: fIndex * 0.1, duration: 0.3 }}
+                        className="flex items-start text-sm text-gray-700"
+                      >
+                        <CheckCircle
+                          className={`mr-3 mt-0.5 h-5 w-5 flex-shrink-0 ${tier.accentColor}`}
+                        />
+                        <span>{feature}</span>
+                      </motion.li>
+                    ))}
+                  </ul>
+
+                  {/* Button - Now with proper links */}
+                  <motion.a
+                    href={buttonLink}
+                    target={tier.contactSales ? '_self' : '_blank'}
+                    rel={tier.contactSales ? '' : 'noopener noreferrer'}
+                    className={buttonClasses + ' mt-6 block text-center'}
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    transition={{ duration: 0.2 }}
+                  >
+                    {tier.buttonText}
+                  </motion.a>
+
+                  {/* Contact Info for Enterprise */}
+                  {tier.contactSales && (
+                    <motion.div
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
+                      transition={{ delay: 0.6 }}
+                      className="mt-3 space-y-1 text-center text-xs text-gray-600"
+                    >
+                      <p className="font-medium">Call us at:</p>
+                      <p className="font-semibold text-gray-800">🇺🇸 +1 516-669-7420</p>
+                      <p className="font-semibold text-gray-800">🇸🇬 +65 8611 1900</p>
+                    </motion.div>
+                  )}
+                </div>
+              </motion.div>
+            );
+          })}
+        </motion.div>
+
+        {/* Additional note */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.4, duration: 0.5 }}
+          className="mt-12 text-center text-sm text-gray-500"
+        >
+          Additional taxes may apply.
+        </motion.p>
+      </div>
+    </section>
+  );
+}

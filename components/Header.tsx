@@ -1,0 +1,350 @@
+'use client';
+
+import { useEffect, useState, useRef } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
+import { Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp } from 'lucide-react';
+
+interface MenuItem {
+  name: string;
+  href: string;
+  icon?: React.ElementType;
+  flag?: string;
+  isScrollLink?: boolean;
+  description?: string;
+}
+
+const contactItems: MenuItem[] = [
+  { name: '+1 516-669-7420', href: 'tel:+15166697420', icon: Phone, flag: 'USA' },
+  { name: '+65 8611 1900', href: 'tel:+6586111900', icon: Phone, flag: '🇸🇬' },
+];
+
+const industriesItems: MenuItem[] = [
+  { name: 'Accounting and Tax', href: '/industries/accounting-and-tax', icon: Calculator, description: 'Save time and support your compliance requirements.' },
+  { name: 'Construction', href: '/industries/construction', icon: Hammer, description: 'Build digital agreement workflows.' },
+  { name: 'Education', href: '/industries/education', icon: GraduationCap, description: 'Speed up paperwork for students and staff.' },
+  //{ name: 'Financial Services', href: '/industries/financial-services', icon: DollarSign, description: 'Modernize financial services with digital agreements.' },
+  { name: 'Government', href: '/industries/government', icon: Building2, description: 'Reimagine government experiences.' },
+  { name: 'Healthcare', href: '/industries/healthcare', icon: Heart, description: 'Deliver a seamless patient journey across the care continuum.' },
+  //{ name: 'Human Resources', href: '/industries/human-resources', icon: Users, description: 'Invest in your people to empower your business.' },
+  //{ name: 'Insurance', href: '/industries/insurance', icon: Shield, description: 'Transform insurance with digital agreements.' },
+  //{ name: 'IT/Operations', href: '/industries/it-operations', icon: Laptop, description: 'Future-proof your company by investing in your technology.' },
+  //{ name: 'Legal', href: '/industries/legal', icon: Scale, description: 'Power your organization with seamless digital agreements.' },
+  //{ name: 'Life Sciences', href: '/industries/life-sciences', icon: Microscope, description: 'Operate more efficiently while meeting your compliance obligations.' },
+  //{ name: 'Manufacturing', href: '/industries/manufacturing', icon: Factory, description: 'Digitally transform contracting along the value chain.' },
+  //{ name: 'Nonprofit', href: '/industries/nonprofit', icon: HandHeart, description: 'Accelerate impact with automated processes.' },
+  //{ name: 'Procurement', href: '/industries/procurement', icon: ShoppingCart, description: 'Transform the source-to-pay process.' },
+  { name: 'Real Estate', href: '/industries/real-estate', icon: Home, description: 'Manage your real estate transactions all in one place.' },
+//  { name: 'Sales', href: '/industries/sales', icon: TrendingUp, description: 'Accelerate your sales cycle with digital agreements.' },
+  { name: 'Transportation', href: '/industries/transportation', icon: Truck, description: 'Streamline logistics and operations.' },
+  { name: 'Infrastructure', href: '/industries/infrastructure', icon: Briefcase, description: 'Build and manage infrastructure projects efficiently.' },
+  { name: 'Defense', href: '/industries/defense', icon: Shield, description: 'Secure and streamline defense operations.' },
+  { name: 'Marine', href: '/industries/marine', icon: Anchor, description: 'Navigate maritime operations with digital solutions.' },
+  { name: 'Oil & Gas', href: '/industries/oil-and-gas', icon: Fuel, description: 'Optimize energy sector operations.' },
+  { name: 'Hospitality', href: '/industries/hospitality', icon: Hotel, description: 'Enhance guest experiences with seamless workflows.' },
+];
+
+export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [showIndustries, setShowIndustries] = useState(false);
+  const [hoveredIndustries, setHoveredIndustries] = useState(false);
+  const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
+  const PRICING_PATH = '/pricing';
+  const BOOK_DEMO_PATH = '/request-a-demo';
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+
+    const handleClickOutside = (event: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setShowIndustries(false);
+        setHoveredIndustries(false);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    document.addEventListener('mousedown', handleClickOutside);
+
+    document.body.style.overflow = isMenuOpen ? 'hidden' : 'unset';
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.body.style.overflow = 'unset';
+      if (hoverTimeoutRef.current) {
+        clearTimeout(hoverTimeoutRef.current);
+      }
+    };
+  }, [isMenuOpen]);
+
+  const handleIndustriesMouseEnter = () => {
+    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+    setHoveredIndustries(true);
+    setShowIndustries(true);
+  };
+
+  const handleIndustriesMouseLeave = () => {
+    hoverTimeoutRef.current = setTimeout(() => {
+      setHoveredIndustries(false);
+      setShowIndustries(false);
+    }, 150);
+  };
+
+  const renderButton = (href: string, text: string, isPrimary = true, isExternal = false) => {
+    const buttonContent = (
+      <button
+        className={`relative w-full cursor-pointer rounded-lg px-4 py-2.5 text-sm font-bold text-white shadow-[0_0_12px_#8c45ff] transition-all duration-300 hover:shadow-[0_0_20px_#8c45ff] hover:scale-105 active:scale-95 lg:w-auto ${
+          isPrimary
+            ? 'bg-gradient-to-b from-[#190d2e] to-[#4a208a]'
+            : 'border border-white/40 bg-transparent'
+        }`}
+      >
+        {/* Glow & border effects */}
+        <div className="absolute inset-0">
+          <div className="absolute inset-0 rounded-lg border border-white/20 [mask-image:linear-gradient(to_bottom,black,transparent)]"></div>
+          <div className="absolute inset-0 rounded-lg border border-white/40 [mask-image:linear-gradient(to_top,transparent,black)]"></div>
+          <div className="absolute inset-0 rounded-lg shadow-[0_0_10px_rgb(140,69,255,.7)_inset]"></div>
+        </div>
+
+        <span className="relative z-10">{text}</span>
+      </button>
+    );
+
+    return isExternal ? (
+      <a
+        href={href}
+        className="w-full lg:w-auto"
+        onClick={() => setIsMenuOpen(false)}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {buttonContent}
+      </a>
+    ) : (
+      <Link href={href} className="w-full lg:w-auto" onClick={() => setIsMenuOpen(false)}>
+        {buttonContent}
+      </Link>
+    );
+  };
+
+  const toggleMenu = () => {
+    setIsMenuOpen((prev) => !prev);
+  };
+
+  const MOBILE_MENU_PADDING_TOP = 'pt-24';
+
+  return (
+    <>
+      <header
+        className={`fixed inset-x-0 top-0 z-50 py-3 transition-all duration-300 ${
+          scrolled || isMenuOpen
+            ? 'bg-gradient-to-r from-[#2c3e5f] via-[#4a3d6f] to-[#6b4c7f] backdrop-blur-xl'
+            : 'bg-gradient-to-r from-[#2c3e5f]/95 via-[#4a3d6f]/95 to-[#6b4c7f]/95 backdrop-blur-lg'
+        }`}
+      >
+        <div className="container mx-auto max-w-[1400px] px-4">
+          <div className="flex items-center gap-6">
+            <div
+              className={`flex flex-1 items-center justify-between rounded-2xl lg:border lg:border-white lg:p-2.5 ${
+                scrolled ? 'lg:backdrop-blur-xl' : 'lg:backdrop-blur-md'
+              }`}
+            >
+              {/* Logo */}
+              <div className="flex items-center">
+                <Link
+                  href="/"
+                  className="flex items-center rounded-lg px-1 py-1 transition-colors hover:bg-white/5 cursor-pointer"
+                  aria-label="Home"
+                >
+                  <Image
+                    src="/images/icononly_transparent_nobuffer.png"
+                    alt="Space Sign"
+                    width={24}
+                    height={24}
+                    className="h-6 w-6 object-contain"
+                  />
+                  <span className="ml-0.1 text-2xl font-bold text-white">PACE-SIGN</span>
+                </Link>
+              </div>
+
+              {/* Desktop: Industries Dropdown + Contact Numbers + Buttons */}
+              <div className="hidden items-center gap-4 lg:flex" ref={dropdownRef}>
+                {/* Industries Dropdown */}
+                <div
+  className="relative group"
+  onMouseEnter={handleIndustriesMouseEnter}
+  onMouseLeave={handleIndustriesMouseLeave}
+>
+  {/* Click navigates to /industries */}
+  <Link
+    href="/industries"
+    className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+    onClick={() => {
+      setShowIndustries(false);
+      setHoveredIndustries(false);
+    }}
+  >
+    Industries
+    <div className={`transition-transform duration-200 ${showIndustries ? 'rotate-180' : ''}`}>
+      <ChevronDown className="w-4 h-4" />
+    </div>
+    <span
+      className={`absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 ${
+        hoveredIndustries ? 'w-full' : 'w-0'
+      }`}
+    />
+  </Link>
+
+  {/* Hover dropdown (same as before) */}
+  {showIndustries && (
+    <div
+      className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
+      onMouseEnter={() => {
+        if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+      }}
+      onMouseLeave={handleIndustriesMouseLeave}
+      style={{
+        animation: 'dropdownEnter 0.2s ease-out',
+      }}
+    >
+      <div className="p-6">
+        <div className="grid grid-cols-3 gap-x-6 gap-y-2 max-h-[500px] overflow-y-auto">
+          {industriesItems.map((item) => (
+            <Link
+              key={item.name}
+              href={item.href}
+              className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 hover:border transition-colors cursor-pointer"
+              onClick={() => {
+                setShowIndustries(false);
+                setHoveredIndustries(false);
+              }}
+            >
+              {item.icon && (
+                <item.icon className="w-5 h-5 text-gray-500 group-hover:bg-violet-50 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
+              )}
+              <div>
+                <p className="text-sm font-semibold text-gray-900">{item.name}</p>
+                {item.description && (
+                  <p className="text-xs text-gray-500 mt-1 leading-snug">{item.description}</p>
+                )}
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  )}
+</div>
+
+
+                {/* Contact Numbers */}
+                {contactItems.map((item) => (
+                  <a
+                    key={item.name}
+                    href={item.href}
+                    className="flex items-center gap-2 text-white/70 transition-colors hover:text-white cursor-pointer"
+                  >
+                    {item.flag && <span className="text-sm">{item.flag}</span>}
+                    {item.icon && <item.icon className="h-4 w-4" />}
+                    <span className="text-sm">{item.name}</span>
+                  </a>
+                ))}
+
+                <div className="ml-2 flex items-center gap-3">
+                  {renderButton(PRICING_PATH, 'Pricing')}
+                  {renderButton(SIGN_IN_PATH, 'Sign In')}
+                  {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
+                </div>
+              </div>
+
+              {/* Mobile Menu Toggle */}
+              <div>
+                <button
+                  type="button"
+                  className="rounded-lg border border-white/15 bg-white/5 p-2 text-white backdrop-blur-sm transition-all hover:bg-white/10 active:scale-95 cursor-pointer lg:hidden"
+                  onClick={toggleMenu}
+                  aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+                  aria-expanded={isMenuOpen}
+                >
+                  {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Mobile Menu */}
+      {isMenuOpen && (
+        <div
+          className={`fixed inset-0 z-30 overflow-y-auto bg-gradient-to-br from-[#2c3e5f]/95 via-[#4a3d6f]/95 to-[#6b4c7f]/95 backdrop-blur-xl lg:hidden ${MOBILE_MENU_PADDING_TOP}`}
+        >
+          <div className="container px-4 py-6">
+            <nav className="space-y-6">
+              <Link
+                href="/"
+                className="block border-b border-white/10 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Home
+              </Link>
+
+              {/* Industries Section */}
+              <div className="border-b border-white/10 pb-4">
+                <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/60">
+                  Industries
+                </div>
+                <div className="space-y-2">
+                  {industriesItems.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-start gap-3 rounded-lg p-2 text-white/80 transition-colors hover:bg-white/10 hover:text-white cursor-pointer"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.icon && <item.icon className="h-4 w-4 flex-shrink-0 mt-0.5" />}
+                      <div className="flex-1">
+                        <span className="text-sm block font-medium">{item.name}</span>
+                        {item.description && (
+                          <span className="text-xs text-white/50 block mt-1">{item.description}</span>
+                        )}
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Contact Numbers */}
+              {contactItems.map((item) => (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className="flex w-full items-center gap-3 border-b border-white/10 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  {item.flag && <span className="text-sm">{item.flag}</span>}
+                  {item.icon && <item.icon className="h-5 w-5" />}
+                  {item.name}
+                </a>
+              ))}
+
+              <div className="mt-6 border-t border-white/10 pt-6">
+                <div className="flex flex-col gap-4">
+                  {renderButton(PRICING_PATH, 'Pricing')}
+                  {renderButton(SIGN_IN_PATH, 'Sign In')}
+                  {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
