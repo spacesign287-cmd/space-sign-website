@@ -1,8 +1,9 @@
 'use client';
 
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Briefcase, CheckCircle, Star, TrendingUp, Zap, Sparkles } from 'lucide-react';
+import { Briefcase, CheckCircle, Star, TrendingUp, Zap, Sparkles, Gift } from 'lucide-react';
 
 // Defines the structure for a single pricing tier
 interface Tier {
@@ -23,8 +24,29 @@ interface Tier {
   icon: React.ElementType;
 }
 
-// Defines the data for all four pricing tiers - SOFT PASTEL COLORS
+// Defines the data for all pricing tiers - SOFT PASTEL COLORS (including Free tier)
 const tiers: Tier[] = [
+  {
+    name: 'Free',
+    monthlyPrice: 0,
+    monthlyBilling: 0,
+    annualPrice: 0,
+    annualBilling: 0,
+    description: 'For casual signers. Free forever. Access Forever.',
+    features: [
+      '5 documents per month',
+      'Up to 10 recipients per document',
+      'No credit card required',
+    ],
+    isPrimary: false,
+    buttonText: 'Get started',
+    contactSales: false,
+    gradient: 'from-gray-50 via-slate-50 to-zinc-50',
+    borderColor: 'border-gray-200',
+    textColor: 'text-gray-800',
+    accentColor: 'text-gray-600',
+    icon: Gift,
+  },
   {
     name: 'Individual',
     monthlyPrice: 7,
@@ -168,6 +190,7 @@ const toggleVariants = {
 } as const;
 
 export default function Pricing() {
+  const router = useRouter();
   const [isAnnual, setIsAnnual] = useState(true);
 
   // Helper function to format price numbers
@@ -179,6 +202,61 @@ export default function Pricing() {
   // Calculate savings percentage
   const calculateSavings = (monthly: number, annual: number): number => {
     return Math.round(((monthly * 12 - annual) / (monthly * 12)) * 100);
+  };
+
+  // Handle button click with navigation
+  const handleButtonClick = (tier: Tier) => {
+    const name = tier.name.toLowerCase();
+
+    // Function to get the appropriate price ID
+    const getPriceId = () => {
+      switch (name) {
+        case 'free':
+          return 'FREE_SIGNUP';
+        case 'individual':
+          return isAnnual
+            ? process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_INDIVIDUAL_YEARLY
+            : process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_INDIVIDUAL_MONTHLY;
+        case 'lite':
+          return isAnnual
+            ? process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_LITE_YEARLY
+            : process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_LITE_MONTHLY;
+        case 'pro':
+          return isAnnual
+            ? process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_PRO_YEARLY
+            : process.env.NEXT_PUBLIC_STRIPE_PRICE_ID_PRO_MONTHLY;
+        case 'enterprise':
+          router.push('/request-a-demo');
+          return 'CONTACT';
+        default:
+          return undefined;
+      }
+    };
+
+    const priceId = getPriceId();
+
+    // Debug log
+    console.debug('[PricingSection] resolved priceId for', name, priceId);
+
+    // Handle Free tier
+    if (priceId === 'FREE_SIGNUP') {
+      router.push('https://sign.spaceaiapp.com/signin');
+      return;
+    }
+
+    // Handle Enterprise contact
+    if (priceId === 'CONTACT' || !priceId) {
+      console.warn('[PricingSection] Price ID missing or contact required for', name, priceId);
+      return;
+    }
+
+    // Navigate to checkout with price ID
+    try {
+      router.push(`https://sign.spaceaiapp.com/checkout?priceId=${encodeURIComponent(priceId)}`);
+    } catch (navErr) {
+      console.error('[PricingSection] Navigation to checkout failed', navErr);
+      router.push('https://sign.spaceaiapp.com/pricing');
+    }
   };
 
   return (
@@ -262,7 +340,7 @@ export default function Pricing() {
 
         {/* Pricing Grid */}
         <motion.div
-          className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
@@ -277,22 +355,20 @@ export default function Pricing() {
               typeof tier.monthlyPrice === 'number' && 
               typeof tier.annualBilling === 'number';
 
-            // Determine button link
-            const buttonLink = tier.contactSales 
-              ? '/request-a-demo'
-              : 'https://sign.spaceaiapp.com/signin';
-
             // Determine button styling
-            let buttonClasses = 'w-full py-3 rounded-xl font-bold transition-all duration-200';
+            let buttonClasses = 'w-full py-3 rounded-xl font-bold transition-all duration-200 cursor-pointer';
             if (tier.contactSales) {
               buttonClasses +=
-                ' bg-gray-100 text-gray-700 border-2 border-gray-300 hover:bg-gray-200';
+                ' bg-gray-100 text-gray-700 border-2 border-gray-300 hover:bg-gray-200 hover:border-gray-400';
+            } else if (tier.name === 'Free') {
+              buttonClasses +=
+                ' bg-gradient-to-r from-gray-500 to-slate-500 text-white shadow-lg shadow-gray-200 hover:from-gray-600 hover:to-slate-600';
             } else if (tier.isPrimary) {
               buttonClasses +=
-                ' bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg shadow-emerald-200';
+                ' bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg shadow-emerald-200 hover:from-emerald-600 hover:to-teal-600';
             } else {
               buttonClasses +=
-                ' bg-gradient-to-r from-purple-500 to-blue-500 text-white shadow-lg shadow-purple-200';
+                ' bg-gradient-to-r from-purple-500 to-blue-500 text-white shadow-lg shadow-purple-200 hover:from-purple-600 hover:to-blue-600';
             }
 
             return (
@@ -302,9 +378,9 @@ export default function Pricing() {
                 whileHover={{ 
                   scale: tier.isPrimary ? 1.05 : 1.02,
                   y: -5,
-                  transition: { duration: 0.3 }
+                  transition: { duration: 0.3, ease: 'easeOut' }
                 }}
-                className={`group relative overflow-hidden rounded-3xl border-2 bg-white p-8 shadow-xl ${tier.borderColor} ${
+                className={`group relative overflow-hidden rounded-3xl border-2 bg-white p-8 shadow-xl cursor-pointer ${tier.borderColor} ${
                   tier.isPrimary
                     ? 'scale-[1.05] border-emerald-300 shadow-emerald-200'
                     : ''
@@ -353,6 +429,11 @@ export default function Pricing() {
                       <span className={`text-3xl font-extrabold ${tier.textColor}`}>
                         Custom Pricing
                       </span>
+                    ) : tier.name === 'Free' ? (
+                      <div>
+                        <span className={`text-4xl font-extrabold ${tier.textColor}`}>$0</span>
+                        <p className="mt-2 text-sm text-gray-600">Free forever</p>
+                      </div>
                     ) : (
                       <div>
                         <AnimatePresence mode="wait">
@@ -421,18 +502,25 @@ export default function Pricing() {
                     ))}
                   </ul>
 
-                  {/* Button - Now with proper links */}
-                  <motion.a
-                    href={buttonLink}
-                    target={tier.contactSales ? '_self' : '_blank'}
-                    rel={tier.contactSales ? '' : 'noopener noreferrer'}
-                    className={buttonClasses + ' mt-6 block text-center'}
-                    whileHover={{ scale: 1.05 }}
+                  {/* Button with Navigation */}
+                  <motion.button
+                    onClick={() => handleButtonClick(tier)}
+                    className={buttonClasses + ' mt-6 cursor-pointer'}
+                    whileHover={{ 
+                      scale: 1.05,
+                      boxShadow: tier.isPrimary 
+                        ? '0 20px 40px -12px rgba(16, 185, 129, 0.4)'
+                        : tier.contactSales
+                        ? '0 20px 40px -12px rgba(107, 114, 128, 0.3)'
+                        : tier.name === 'Free'
+                        ? '0 20px 40px -12px rgba(107, 114, 128, 0.4)'
+                        : '0 20px 40px -12px rgba(168, 85, 247, 0.4)',
+                    }}
                     whileTap={{ scale: 0.95 }}
-                    transition={{ duration: 0.2 }}
+                    transition={{ duration: 0.2, ease: 'easeInOut' }}
                   >
                     {tier.buttonText}
-                  </motion.a>
+                  </motion.button>
 
                   {/* Contact Info for Enterprise */}
                   {tier.contactSales && (
