@@ -7,7 +7,7 @@ import FAQ from '@/components/SpaceSignFAQ'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'SPACE_SIGN',
+  title: 'SPACE-SIGN',
   description: 'Space Sign - The most secure and user-friendly digital e-signature platform. Sign documents electronically with confidence.',
   alternates: {
     canonical: '/',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <main className="overflow-x-hidden">
       <section className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4">
         <Hero/>
         <FeaturesShowcase/>

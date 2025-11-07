@@ -531,7 +531,7 @@ export default function Pricing() {
                       className="mt-3 space-y-1 text-center text-xs text-gray-600"
                     >
                       <p className="font-medium">Call us at:</p>
-                      <p className="font-semibold text-gray-800">🇺🇸 +1 516-669-7420</p>
+                      <p className="font-semibold text-gray-800">USA +1 916-969-0451</p>
                       <p className="font-semibold text-gray-800">🇸🇬 +65 8611 1900</p>
                     </motion.div>
                   )}

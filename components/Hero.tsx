@@ -25,18 +25,18 @@ export default function Hero() {
             </div>
 
             {/* Main Heading */}
-            <div className="space-y-2">
+            <div className="space-y-4">
               <h1 className="text-5xl font-bold leading-tight text-gray-900 sm:text-6xl lg:text-7xl tracking-tight">
-                <span className="bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-gray-600 via-gray-700 to-gray-800 bg-clip-text text-transparent">
                   SPAC
                 </span>
-                <span className="bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-purple-600 via-blue-600 to-blue-700 bg-clip-text text-transparent">
                   E-SIGN
                 </span>
               </h1>
 
-              {/* Powered By Logo Section */}
-              <div className="flex items-center gap-2 mt-2">
+              {/* Powered By Logo Section - Enhanced */}
+               <div className="flex items-center gap-2 mt-2">
                 <span className="text-sm font-semibold text-gray-500 tracking-wide">
                   Powered by
                 </span>

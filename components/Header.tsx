@@ -15,7 +15,7 @@ interface MenuItem {
 }
 
 const contactItems: MenuItem[] = [
-  { name: '+1 516-669-7420', href: 'tel:+15166697420', icon: Phone, flag: 'USA' },
+  { name: '+1 916-969-0451', href: 'tel:+19169690451', icon: Phone, flag: 'USA' },
   { name: '+65 8611 1900', href: 'tel:+6586111900', icon: Phone, flag: '🇸🇬' },
 ];
 

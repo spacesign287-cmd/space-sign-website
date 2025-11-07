@@ -1,5 +1,5 @@
-import { Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
-import Link from 'next/link'; // Import the Link component from Next.js
+import { Instagram, Linkedin, Twitter, Youtube, Github } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Footer() {
   return (
@@ -18,16 +18,20 @@ export default function Footer() {
             >
               <img
                 src="/images/icononly_transparent_nobuffer.png"
-                alt="Space Sign Logo" // Added "Logo" for better alt text
+                alt="Space Sign Logo"
                 className="h-6 w-6 object-contain"
               />
-              {/* Corrected the typo and adjusted margin */}
               <span className="ml-2 text-2xl font-bold text-white">SPACE-SIGN</span>
             </Link>
           </div>
 
           <p className="mb-6 max-w-md text-sm text-white/60">
             The most secure and user-friendly digital e-signature platform. Sign documents electronically with confidence.
+          </p>
+
+          {/* Address */}
+          <p className="mb-6 text-xs text-white/50">
+            2500 MARCONI AVE, STE 101, SACRAMENTO, CA 95821
           </p>
 
           {/* Social media icons */}
@@ -68,12 +72,41 @@ export default function Footer() {
             >
               <Linkedin className="h-5 w-5" />
             </a>
+            <a
+              href="https://github.com/pmspaceai7-wq/space-sign" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/50 transition-all hover:-translate-y-1 hover:text-white"
+              aria-label="GitHub"
+            >
+              <Github className="h-5 w-5" />
+            </a>
           </div>
         </div>
 
         {/* Legal section */}
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 md:flex-row">
-          <span className="text-xs text-white/40">©2025 SPACE-SIGN. All rights reserved.</span>
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
+          <p className="text-center text-xs text-white/40">
+            © 2025 SPACE-SIGN — Built with open-source software licensed under{' '}
+            <a 
+              href="https://www.gnu.org/licenses/agpl-3.0.html" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/60 underline transition-colors hover:text-white"
+            >
+              AGPL v3
+            </a>
+            . Source code available at{' '}
+            <a 
+              href="https://github.com/pmspaceai7-wq/space-sign" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/60 underline transition-colors hover:text-white"
+            >
+              GitHub
+            </a>
+            .
+          </p>
         </div>
       </div>
     </footer>
