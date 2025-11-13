@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://space-sign.com'), 
+  metadataBase: new URL('https://space-sign.ai'), 
   title: {
     default: 'Space Sign - Digital E-Signature Platform | Secure Electronic Signatures',
     template: '%s | Space Sign'
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://space-sign.com',
+    url: 'https://space-sign.ai',
     title: 'Space Sign - Digital E-Signature Platform',
     description: 'Fast, secure, and legally binding electronic signatures for your business. Streamline your document workflow with Space Sign.',
     siteName: 'Space Sign',
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
     google: 'EjPngu2aN6ikJ728KKOmDzK75VQDfeXi02-sUuPbXJw', 
   },
   alternates: {
-    canonical: 'https://space-sign.com',
+    canonical: 'https://space-sign.ai',
   },
   category: 'technology',
 }
@@ -103,8 +103,28 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#6366f1" />
+
+        <script
+  dangerouslySetInnerHTML={{
+    __html: `
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KCMVX75W');
+    `,
+  }}
+/>
       </head>
       <body className="antialiased">
+        <noscript
+  dangerouslySetInnerHTML={{
+    __html: `
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCMVX75W"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    `,
+  }}
+/>
       <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
           <Providers>
             <Header />
