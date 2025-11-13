@@ -37,7 +37,7 @@ export default function Footer() {
           {/* Social media icons */}
           <div className="flex gap-4">
             <a
-              href="https://x.com/pmspace0707" 
+              href="https://x.com/SpaceSign77" 
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/50 transition-all hover:-translate-y-1 hover:text-white"
@@ -46,7 +46,7 @@ export default function Footer() {
               <Twitter className="h-5 w-5" />
             </a>
             <a
-              href="https://www.instagram.com/space_ai77/" 
+              href="https://www.instagram.com/spacesign77/" 
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/50 transition-all hover:-translate-y-1 hover:text-white"
@@ -82,7 +82,17 @@ export default function Footer() {
               <Github className="h-5 w-5" />
             </a>
           </div>
+          <div className="flex gap-4 padding-top-4 mt-4">
+      <Link href="/termspolicy/terms" className="text-white/50 transition-all hover: hover:text-white">
+        Terms of Service
+      </Link>
+      <Link href="/termspolicy/privacypolicy" className="text-white/50 transition-all hover: hover:text-white">
+        Privacy Policy
+      </Link>
+    </div>
         </div>
+
+        
 
         {/* Legal section */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
