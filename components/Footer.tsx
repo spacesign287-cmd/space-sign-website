@@ -84,7 +84,7 @@ export default function Footer() {
           </div>
           <div className="flex gap-4 padding-top-4 mt-4">
       <Link href="/termspolicy/terms" className="text-white/50 transition-all hover: hover:text-white">
-        Terms & Conditions
+        Terms of Service
       </Link>
       <Link href="/termspolicy/privacypolicy" className="text-white/50 transition-all hover: hover:text-white">
         Privacy Policy
