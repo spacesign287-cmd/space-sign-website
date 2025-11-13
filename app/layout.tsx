@@ -4,7 +4,9 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { Providers } from './providers'
-// import Footer from '@/components/Footer' // We'll add this once you share footer code
+import { CopilotKit } from '@copilotkit/react-core' 
+import SpaceSignCopilot from '@/components/SpaceSignCopilot'
+import WhatsAppButton from '@/components/WhatsappButton'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -79,8 +81,8 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    //google: 'your-google-verification-code',
+ verification: {
+    google: 'EjPngu2aN6ikJ728KKOmDzK75VQDfeXi02-sUuPbXJw', 
   },
   alternates: {
     canonical: 'https://space-sign.com',
@@ -103,17 +105,15 @@ export default function RootLayout({
         <meta name="theme-color" content="#6366f1" />
       </head>
       <body className="antialiased">
-        <Providers>
-        <Header />
-        
-        {/* Main content wrapper with padding for fixed header */}
-        <div>
-          {children}
-        </div>
-        
-        <Footer />
-        {/* Uncomment this when you add Footer component */}
-        </Providers>
+      <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
+          <Providers>
+            <Header />
+            <div>{children}</div>
+            <SpaceSignCopilot/>
+            <WhatsAppButton/>
+            <Footer />
+          </Providers>
+        </CopilotKit>
       </body>
     </html>
   )
