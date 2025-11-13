@@ -115,6 +115,21 @@ export default function RootLayout({
     `,
   }}
 />
+ <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-G0SW8G4PWT"
+  ></script>
+
+  <script
+    dangerouslySetInnerHTML={{
+      __html: `
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-G0SW8G4PWT');
+      `,
+    }}
+  />
       </head>
       <body className="antialiased">
         <noscript
