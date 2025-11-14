@@ -138,8 +138,8 @@ export default function Government() {
                 <Image
                   src="/images/government.png"
                   alt="AI government document signing"
-                  width={700}
-                  height={500}
+                  width={600}
+                  height={600}
                   className="h-auto w-full object-cover"
                   priority
                 />

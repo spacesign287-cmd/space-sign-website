@@ -3,7 +3,8 @@
 import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp } from 'lucide-react';
+import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp } from 'lucide-react';
+
 
 interface MenuItem {
   name: string;
@@ -44,14 +45,28 @@ const industriesItems: MenuItem[] = [
   { name: 'Hospitality', href: '/industries/hospitality', icon: Hotel, description: 'Enhance guest experiences with seamless workflows.' },
 ];
 
+const productsMenuItems: { [key: string]: MenuItem[] } = {
+  Platform: [
+    { name: 'e-Signature', href: '/products/e-signature', icon: Signature, description: 'Send, sign and manage documents electronically with ease.' },
+    { name: 'e-Notarization', href: '/products/e-notarization', icon: Computer, description: 'Digitally notarize documents with convenience and security.' },
+    { name: 'Intelligent Agreement Management', href: '/products/iam', icon: TrendingUp, description: 'Optimize your agreement processes with AI-powered tools.' },
+  ],
+  Solutions:[
+    { name: 'Use Cases', href: '/industries', icon: Lamp, description: 'Pre-built workflows and templates for common business processes' },
+    { name: 'Comparison', href: '/products/comparison', icon: Laptop, description: 'Compare SpaceSign with other e-signature and digital notarization solutions' },
+  ],
+};
+
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [showIndustries, setShowIndustries] = useState(false);
   const [hoveredIndustries, setHoveredIndustries] = useState(false);
+  const [showProducts, setShowProducts] = useState(false);
+  const [hoveredProducts, setHoveredProducts] = useState(false);
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
-
+  const [activeProductCategory, setActiveProductCategory] = useState<string>('Platform');
   const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
   const PRICING_PATH = '/pricing';
   const BOOK_DEMO_PATH = '/request-a-demo';
@@ -87,12 +102,28 @@ export default function Header() {
     if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
     setHoveredIndustries(true);
     setShowIndustries(true);
+     setShowProducts(false);
+    setHoveredProducts(false);
   };
 
   const handleIndustriesMouseLeave = () => {
     hoverTimeoutRef.current = setTimeout(() => {
       setHoveredIndustries(false);
       setShowIndustries(false);
+    }, 150);
+  };
+  const handleProductsMouseEnter = () => {
+    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+    setHoveredProducts(true);
+    setShowProducts(true);
+    setShowIndustries(false);
+    setHoveredIndustries(false);
+  };
+
+  const handleProductsMouseLeave = () => {
+    hoverTimeoutRef.current = setTimeout(() => {
+      setHoveredProducts(false);
+      setShowProducts(false);
     }, 150);
   };
 
@@ -173,8 +204,97 @@ export default function Header() {
                 </Link>
               </div>
 
-              {/* Desktop: Industries Dropdown + Contact Numbers + Buttons */}
+              {/* Desktop: Products + Industries Dropdown + Contact Numbers + Buttons */}
               <div className="hidden items-center gap-4 lg:flex" ref={dropdownRef}>
+                
+                <div
+  className="relative group"
+  onMouseEnter={handleProductsMouseEnter}
+  onMouseLeave={handleProductsMouseLeave}
+>
+  {/* Click navigates to /products */}
+  <Link
+    href="/products/e-signature"
+    className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+    onClick={() => {
+      setShowProducts(false);
+      setHoveredProducts(false);
+    }}
+  >
+    Products
+    <div className={`transition-transform duration-200 ${showProducts ? 'rotate-180' : ''}`}>
+      <ChevronDown className="w-4 h-4" />
+    </div>
+    <span
+      className={`absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 ${
+        hoveredProducts ? 'w-full' : 'w-0'
+      }`}
+    />
+  </Link>
+
+  {/* Hover dropdown (same as before) */}
+ {showProducts && (
+    <div
+      className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
+      onMouseEnter={() => {
+        if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+      }}
+      onMouseLeave={handleProductsMouseLeave}
+      style={{
+        animation: 'dropdownEnter 0.2s ease-out',
+      }}
+    >
+      <div className="flex">
+        {/* Left: categories */}
+        <div className="w-[220px] flex-shrink-0 bg-[linear-gradient(180deg,#f7fbfe,#f1f7fb)] p-4 border-r border-gray-200">
+          <div className="space-y-1">
+            {Object.keys(productsMenuItems).map((category) => (
+              <button
+                key={category}
+                onMouseEnter={() => setActiveProductCategory(category)}
+                className={`w-full text-left px-3 py-2.5 rounded-md text-sm font-semibold transition-colors flex items-center justify-between ${
+                  activeProductCategory === category
+                    ? 'bg-violet-50 text-violet-700'
+                    : 'text-gray-600 hover:bg-gray-100'
+                }`}
+              >
+                <span>{category}</span>
+                <ChevronRight className={`w-4 h-4 transition-opacity duration-200 ${activeProductCategory === category ? 'opacity-100' : 'opacity-0'}`} />
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Right: items for active category */}
+        <div className="flex-1 p-6 bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)]">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-4">
+            {productsMenuItems[activeProductCategory]?.map((item: MenuItem) => (
+              <Link
+                key={item.name}
+                href={item.href}
+                className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 hover:border transition-colors"
+                onClick={() => {
+                  setShowProducts(false);
+                  setHoveredProducts(false);
+                }}
+              >
+                {item.icon && (
+                  <item.icon className="w-5 h-5 text-gray-500 group-hover:bg-violet-50 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
+                )}
+                <div>
+                  <p className="text-sm font-semibold text-gray-900">{item.name}</p>
+                  {item.description && (
+                    <p className="text-xs text-gray-500 mt-1 leading-snug">{item.description}</p>
+                  )}
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  )}
+</div>
                 {/* Industries Dropdown */}
                 <div
   className="relative group"
@@ -295,6 +415,37 @@ export default function Header() {
                 Home
               </Link>
 
+              {/* Products Section */}
+              <div className="border-b border-white/10 pb-4">
+                <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/60">
+                  Products
+                </div>
+                <div className="space-y-4">
+                  {Object.entries(productsMenuItems).map(([category, items]) => (
+                    <div key={category} className="pb-2">
+                      <div className="mb-2 text-sm font-semibold text-white/80">{category}</div>
+                      <div className="space-y-2">
+                        {items.map((item: MenuItem) => (
+                          <Link
+                            key={item.name}
+                            href={item.href}
+                            className="flex items-start gap-3 rounded-lg p-2 text-white/80 transition-colors hover:bg-white/10 hover:text-white cursor-pointer"
+                            onClick={() => setIsMenuOpen(false)}
+                          >
+                            {item.icon && <item.icon className="h-4 w-4 flex-shrink-0 mt-0.5" />}
+                            <div className="flex-1">
+                              <span className="text-sm block font-medium">{item.name}</span>
+                              {item.description && (
+                                <span className="text-xs text-white/50 block mt-1">{item.description}</span>
+                              )}
+                            </div>
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
               {/* Industries Section */}
               <div className="border-b border-white/10 pb-4">
                 <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/60">
