@@ -4,6 +4,7 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { Providers } from './providers'
+import Script from 'next/script';
 // import Footer from '@/components/Footer' // We'll add this once you share footer code
 
 const geistSans = Geist({
@@ -101,6 +102,18 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#6366f1" />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-JN6D5W6FNR"
+          strategy="afterInteractive"
+        />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-JN6D5W6FNR');
+          `}
+        </Script>
       </head>
       <body className="antialiased">
         <Providers>
