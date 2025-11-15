@@ -300,7 +300,7 @@ export default function DemoRequest() {
                       className={`block w-full rounded-lg border-2 ${
                         errors.company ? 'border-red-500' : 'border-gray-200'
                       } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
-                      placeholder="Acme Corporation"
+                      placeholder="company name"
                     />
                     {errors.company && (
                       <p className="mt-1 text-xs text-red-500">{errors.company}</p>
