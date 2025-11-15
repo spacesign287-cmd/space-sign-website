@@ -89,9 +89,7 @@ export default function Cookies() {
                   </div>
                   <ToggleSwitch on={pref.enabled} onChange={() => togglePref(pref.title)} label={pref.title} />
                 </div>
-                <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-500">
-                  {pref.enabled ? 'Enabled' : 'Disabled'}
-                </p>
+                
               </div>
             ))}
           </div>
