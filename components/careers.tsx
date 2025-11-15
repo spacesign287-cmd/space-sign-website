@@ -7,10 +7,6 @@ import {
 export default function Careers() {
   return (
     <section className="relative min-h-screen overflow-hidden">
-      {/* Background */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-b from-white via-[#373B6B0F] to-white" />
-      </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 sm:px-10 lg:px-14 pt-28 pb-24 space-y-20">
         {/* Hero */}

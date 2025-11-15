@@ -8,11 +8,7 @@ import Image from 'next/image';
 export default function AboutUs() {
   return (
     <section className="relative min-h-screen overflow-hidden">
-      {/* Layered gradient / mesh background */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-b from-white via-[#373B6B0F] to-white" />
-      </div>
-
+    
       <div className="relative z-10 mx-auto max-w-7xl px-6 sm:px-10 lg:px-14 pt-28 pb-24 space-y-20">
         {/* Hero */}
         <header className="text-center space-y-8">
@@ -136,19 +132,6 @@ export default function AboutUs() {
                 </div>
               </div>
             ))}
-          </div>
-        </Section>
-
-        {/* History */}
-        <Section heading="A short history">
-          <p className="mt-4 text-sm leading-relaxed text-gray-700 max-w-3xl">
-            Space‑SIGN began as an internal solution at SpaceAi to replace cumbersome paperwork in pilot schools and field programs.
-            After dramatic time savings and fewer errors, we launched Space‑SIGN publicly — now helping education, infrastructure, and inspection teams modernize signing workflows.
-          </p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-3">
-            <Timeline year="2023" label="Internal prototype" />
-            <Timeline year="2024" label="Pilot expansion" />
-            <Timeline year="2025" label="Public platform" />
           </div>
         </Section>
 
