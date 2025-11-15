@@ -4,6 +4,8 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { Providers } from './providers'
+import Script from 'next/script';
+// import Footer from '@/components/Footer' // We'll add this once you share footer code
 import { CopilotKit } from '@copilotkit/react-core' 
 import SpaceSignCopilot from '@/components/SpaceSignCopilot'
 import WhatsAppButton from '@/components/WhatsappButton'
