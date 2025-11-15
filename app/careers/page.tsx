@@ -10,5 +10,9 @@ export const metadata: Metadata = {
 };
 
 export default function CareersPage() {
-    return <Careers />;
+     return (
+      <main className="min-h-screen grid-pattern-bg">
+        <Careers />
+      </main>
+    );
 }
