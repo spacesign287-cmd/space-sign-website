@@ -208,6 +208,67 @@ export default function IntelligentAgreementManagement() {
         </div>
       </section>
 
+      {/* SHOWCASE SECTION */}
+      <section className="py-12 bg-gradient-to-br from-indigo-50 to-white border-t border-gray-100">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 items-center lg:grid-cols-2">
+            <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
+              <div className="inline-flex items-center gap-2 rounded-full bg-indigo-100 px-3 py-1.5 mb-4">
+                <Sparkles className="h-4 w-4 text-indigo-700" />
+                <span className="text-xs font-bold text-indigo-700 uppercase tracking-wide">Real AI Interaction</span>
+              </div>
+
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+                Experience the Power of AI-Driven Document Intelligence
+              </h2>
+
+              <p className="text-lg text-gray-600 mb-6">
+                Imagine chatting with your contracts like you would with a legal expert. Our AI analyzes documents in real-time, extracting key clauses, obligations, and risks while answering your questions instantly. This screenshot shows a live interaction where the AI identifies critical renewal dates, flags potential issues, and provides actionable insights—all from a simple conversation.
+              </p>
+
+              <div className="space-y-4">
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-gray-900">Instant Insights</div>
+                    <div className="text-sm text-gray-600">Get answers to complex questions without manual review.</div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-gray-900">Risk Detection</div>
+                    <div className="text-sm text-gray-600">Automatically highlight non-standard clauses and hidden obligations.</div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-gray-900">Efficiency Boost</div>
+                    <div className="text-sm text-gray-600">Reduce review time from hours to minutes with AI assistance.</div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }} className="relative">
+              <div className="rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
+                <Image
+                  src="/images/showcase.jpg"
+                  alt="AI chatting with contract document - showcasing Intelligent Agreement Management effectiveness"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                  priority
+                />
+              </div>
+
+          
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURES */}
       <section className="py-10 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
