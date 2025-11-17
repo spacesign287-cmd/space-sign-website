@@ -1,13 +1,9 @@
-# Allow all crawlers
+# *
 User-agent: *
 Allow: /
 
-# Disallow admin or private pages (if any)
-Disallow: /api/
-Disallow: /admin/
+# Host
+Host: https://space-sign.ai
 
-# Sitemap location
-Sitemap: https://spacesign.com/sitemap.xml
-
-# Crawl-delay (optional, for polite crawling)
-Crawl-delay: 1
+# Sitemaps
+Sitemap: https://space-sign.ai/sitemap.xml

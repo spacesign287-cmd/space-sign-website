@@ -29,11 +29,11 @@ const industriesItems: MenuItem[] = [
   { name: 'Healthcare', href: '/industries/healthcare', icon: Heart, description: 'Deliver a seamless patient journey across the care continuum.' },
   //{ name: 'Human Resources', href: '/industries/human-resources', icon: Users, description: 'Invest in your people to empower your business.' },
   //{ name: 'Insurance', href: '/industries/insurance', icon: Shield, description: 'Transform insurance with digital agreements.' },
-  //{ name: 'IT/Operations', href: '/industries/it-operations', icon: Laptop, description: 'Future-proof your company by investing in your technology.' },
-  //{ name: 'Legal', href: '/industries/legal', icon: Scale, description: 'Power your organization with seamless digital agreements.' },
-  //{ name: 'Life Sciences', href: '/industries/life-sciences', icon: Microscope, description: 'Operate more efficiently while meeting your compliance obligations.' },
+  { name: 'IT/Operations', href: '/industries/it-operations', icon: Laptop, description: 'Future-proof your company by investing in your technology.' },
+  { name: 'Legal', href: '/industries/legal', icon: Scale, description: 'Power your organization with seamless digital agreements.' },
+  { name: 'Life Sciences', href: '/industries/life-sciences', icon: Microscope, description: 'Operate more efficiently while meeting your compliance obligations.' },
   //{ name: 'Manufacturing', href: '/industries/manufacturing', icon: Factory, description: 'Digitally transform contracting along the value chain.' },
-  //{ name: 'Nonprofit', href: '/industries/nonprofit', icon: HandHeart, description: 'Accelerate impact with automated processes.' },
+  { name: 'Nonprofit', href: '/industries/nonprofit', icon: HandHeart, description: 'Accelerate impact with automated processes.' },
   //{ name: 'Procurement', href: '/industries/procurement', icon: ShoppingCart, description: 'Transform the source-to-pay process.' },
   { name: 'Real Estate', href: '/industries/real-estate', icon: Home, description: 'Manage your real estate transactions all in one place.' },
 //  { name: 'Sales', href: '/industries/sales', icon: TrendingUp, description: 'Accelerate your sales cycle with digital agreements.' },
@@ -324,7 +324,7 @@ export default function Header() {
   {/* Hover dropdown (same as before) */}
   {showIndustries && (
     <div
-      className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
+      className="absolute top-full left-0 mt-2 w-[900px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
       onMouseEnter={() => {
         if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
       }}
@@ -334,7 +334,7 @@ export default function Header() {
       }}
     >
       <div className="p-6">
-        <div className="grid grid-cols-3 gap-x-6 gap-y-2 max-h-[500px] overflow-y-auto">
+        <div className="grid grid-cols-4 gap-x-6 gap-y-2 max-h-[500px] overflow-y-auto">
           {industriesItems.map((item) => (
             <Link
               key={item.name}
