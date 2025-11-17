@@ -185,7 +185,7 @@ export default function IndustriesList({ industries }: IndustriesListProps) {
       whileInView="visible"
       viewport={{ once: true, amount: 0.05 }}
     >
-      {industries.map((item) => {
+      {industries.map((item, index) => {
         const imageSrc = `/images/${item.slug}.png`;
         const Icon = iconMap[item.slug];
         const gradient = gradientMap[item.slug] || 'from-gray-50 to-gray-100';
@@ -198,7 +198,7 @@ export default function IndustriesList({ industries }: IndustriesListProps) {
         }
 
         return (
-          <motion.div key={item.name} variants={itemVariants} className="h-full">
+          <motion.div key={item.name} variants={itemVariants} className={`h-full ${industries.length % 4 === 2 && index === industries.length - 2 ? 'xl:col-start-2' : ''}`}>
             <Link
               href={item.href}
               className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border-2 bg-white shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${borderColor}`}
