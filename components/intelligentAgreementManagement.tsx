@@ -269,6 +269,27 @@ export default function IntelligentAgreementManagement() {
         </div>
       </section>
 
+      {/* GIF SHOWCASE */}
+      <section className="py-12 bg-white border-t border-gray-100">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl font-bold text-gray-900">Experience the Workflow</h2>
+            <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
+              Watch how our intelligent forms streamline document processing and automation.
+            </p>
+          </div>
+          <div className="flex justify-center">
+            <div className="rounded-2xl overflow-hidden shadow-2xl max-w-4xl">
+              <img
+                src="/gifs/forms.gif"
+                alt="Intelligent forms workflow animation"
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURES */}
       <section className="py-10 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
