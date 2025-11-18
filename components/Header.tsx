@@ -208,19 +208,19 @@ export default function Header() {
               <div className="hidden items-center gap-4 lg:flex" ref={dropdownRef}>
                 
                 <div
-  className="relative group"
-  onMouseEnter={handleProductsMouseEnter}
-  onMouseLeave={handleProductsMouseLeave}
->
-  {/* Click navigates to /products */}
-  <Link
+    className="relative group"
+    onMouseEnter={handleProductsMouseEnter}
+    onMouseLeave={handleProductsMouseLeave}
+    >
+    {/* Click navigates to /products */}
+   <Link
     href="/products/e-signature"
     className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
     onClick={() => {
       setShowProducts(false);
       setHoveredProducts(false);
     }}
-  >
+   >
     Products
     <div className={`transition-transform duration-200 ${showProducts ? 'rotate-180' : ''}`}>
       <ChevronDown className="w-4 h-4" />
@@ -230,23 +230,20 @@ export default function Header() {
         hoveredProducts ? 'w-full' : 'w-0'
       }`}
     />
-  </Link>
+   </Link>
 
-  {/* Hover dropdown (same as before) */}
- {showProducts && (
+   {/* Hover dropdown (same as before) */}
+   {showProducts && (
     <div
-      className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
+      className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-white shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
       onMouseEnter={() => {
         if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
       }}
       onMouseLeave={handleProductsMouseLeave}
-      style={{
-        animation: 'dropdownEnter 0.2s ease-out',
-      }}
     >
       <div className="flex">
         {/* Left: categories */}
-        <div className="w-[220px] flex-shrink-0 bg-[linear-gradient(180deg,#f7fbfe,#f1f7fb)] p-4 border-r border-gray-200">
+        <div className="w-[220px] flex-shrink-0 bg-white p-4 border-r border-gray-200">
           <div className="space-y-1">
             {Object.keys(productsMenuItems).map((category) => (
               <button
@@ -266,7 +263,7 @@ export default function Header() {
         </div>
 
         {/* Right: items for active category */}
-        <div className="flex-1 p-6 bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)]">
+        <div className="flex-1 p-6 bg-white">
           <div className="grid grid-cols-2 gap-x-6 gap-y-4">
             {productsMenuItems[activeProductCategory]?.map((item: MenuItem) => (
               <Link
@@ -293,23 +290,23 @@ export default function Header() {
         </div>
       </div>
     </div>
-  )}
-</div>
+    )}
+   </div>
                 {/* Industries Dropdown */}
                 <div
-  className="relative group"
-  onMouseEnter={handleIndustriesMouseEnter}
-  onMouseLeave={handleIndustriesMouseLeave}
->
-  {/* Click navigates to /industries */}
-  <Link
+   className="relative group"
+    onMouseEnter={handleIndustriesMouseEnter}
+     onMouseLeave={handleIndustriesMouseLeave}
+    >
+   {/* Click navigates to /industries */}
+   <Link
     href="/industries"
     className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
     onClick={() => {
       setShowIndustries(false);
       setHoveredIndustries(false);
     }}
-  >
+    >
     Industries
     <div className={`transition-transform duration-200 ${showIndustries ? 'rotate-180' : ''}`}>
       <ChevronDown className="w-4 h-4" />
@@ -319,19 +316,16 @@ export default function Header() {
         hoveredIndustries ? 'w-full' : 'w-0'
       }`}
     />
-  </Link>
+    </Link>
 
-  {/* Hover dropdown (same as before) */}
-  {showIndustries && (
+   {/* Hover dropdown (same as before) */}
+   {showIndustries && (
     <div
-      className="absolute top-full left-0 mt-2 w-[900px] max-w-screen-lg rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden animate-dropdown-enter"
+      className="absolute top-full left-0 mt-2 w-[900px] max-w-screen-lg rounded-2xl bg-white shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
       onMouseEnter={() => {
         if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
       }}
       onMouseLeave={handleIndustriesMouseLeave}
-      style={{
-        animation: 'dropdownEnter 0.2s ease-out',
-      }}
     >
       <div className="p-6">
         <div className="grid grid-cols-4 gap-x-6 gap-y-2 max-h-[500px] overflow-y-auto">
@@ -359,9 +353,20 @@ export default function Header() {
         </div>
       </div>
     </div>
-  )}
-</div>
+      )}  
+                </div>
 
+
+                {/* Enterprise Link */}
+                <div>
+                  <Link
+                    href="/enterprise"
+                    className="group flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+                  >
+                    Enterprise
+                    <span className="absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 w-0 group-hover:w-full" />
+                  </Link>
+                </div>
 
                 {/* Contact Numbers */}
                 {contactItems.map((item) => (
@@ -471,9 +476,19 @@ export default function Header() {
                 </div>
               </div>
 
+              {/* Enterprise Link */}
+              <div className="border-b border-white/10 pb-4">
+                <Link
+                  href="/enterprise"
+                  className="block py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Enterprise
+                </Link>
+              </div>
+
               {/* Contact Numbers */}
-              {contactItems.map((item) => (
-                <a
+              {contactItems.map((item) => <a
                   key={item.name}
                   href={item.href}
                   className="flex w-full items-center gap-3 border-b border-white/10 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
@@ -482,8 +497,7 @@ export default function Header() {
                   {item.flag && <span className="text-sm">{item.flag}</span>}
                   {item.icon && <item.icon className="h-5 w-5" />}
                   {item.name}
-                </a>
-              ))}
+                </a>)}
 
               <div className="mt-6 border-t border-white/10 pt-6">
                 <div className="flex flex-col gap-4">

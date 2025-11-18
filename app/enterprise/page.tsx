@@ -1,0 +1,14 @@
+import EnterprisePage from "@/components/EnterprisePage";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Enterprise Solutions | Space Sign',
+  description: 'Fully customized e-signature and document management solutions for large organizations with complex compliance needs. Dedicated support, advanced integrations, and enterprise-grade security.',
+  alternates: {
+    canonical: '/enterprise',
+  },
+};
+
+export default function Enterprise() {
+  return <EnterprisePage />;
+}
