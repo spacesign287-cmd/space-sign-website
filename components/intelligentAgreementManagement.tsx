@@ -281,7 +281,7 @@ export default function IntelligentAgreementManagement() {
           <div className="flex justify-center">
             <div className="rounded-2xl overflow-hidden shadow-2xl max-w-4xl">
               <img
-                src="/gifs/forms.gif"
+                src="/gifs/sign.mp4"
                 alt="Intelligent forms workflow animation"
                 className="w-full h-auto object-cover"
               />
