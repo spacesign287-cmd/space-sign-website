@@ -262,14 +262,12 @@ export default function IntelligentAgreementManagement() {
                   priority
                 />
               </div>
-
-          
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* GIF SHOWCASE */}
+      {/* VIDEO SHOWCASE (Fixed) */}
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8">
@@ -279,12 +277,18 @@ export default function IntelligentAgreementManagement() {
             </p>
           </div>
           <div className="flex justify-center">
-            <div className="rounded-2xl overflow-hidden shadow-2xl max-w-4xl">
-              <img
-                src="/gifs/sign.mp4"
-                alt="Intelligent forms workflow animation"
+            <div className="rounded-2xl overflow-hidden shadow-2xl max-w-4xl border border-gray-100">
+              {/* Replaced img with video tag for correct mp4 playback */}
+              <video
                 className="w-full h-auto object-cover"
-              />
+                autoPlay
+                loop
+                muted
+                playsInline
+              >
+                <source src="/gifs/sign.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>
@@ -342,10 +346,6 @@ export default function IntelligentAgreementManagement() {
                   </div>
                   <h4 className="text-lg font-semibold text-gray-900">{s.title}</h4>
                   <p className="text-gray-600 mt-2 text-sm">{s.desc}</p>
-                  {i === 1 && (
-                    <div className="mt-4">
-                    </div>
-                  )}
                 </motion.div>
               );
             })}
