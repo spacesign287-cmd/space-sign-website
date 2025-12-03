@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import AILayerShowcase from '@/components/AILayerShowcase';
 
 export default function ENotarization() {
   const features = [
@@ -207,6 +208,17 @@ export default function ENotarization() {
           </div>
         </div>
       </section>
+
+      <AILayerShowcase
+        title="AI assurance for every notarization"
+        description="SpaceSign’s Document Chat and Analysis stack reviews power-of-attorney packets, validates signer statements, and lets notaries answer audit questions instantly with cited responses."
+        bullets={[
+          'Chat-with-Analysis exposes anomalies discovered during ID checks.',
+          'Search Result Highlighting helps compliance teams prove precedent across past notarizations.',
+        ]}
+        align="left"
+        className="bg-white"
+      />
 
       {/* FEATURES */}
       <section className="py-12 border-t border-gray-100 bg-white">

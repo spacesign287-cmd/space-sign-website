@@ -14,6 +14,7 @@ import {
   Shield,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import AILayerShowcase from '@/components/AILayerShowcase';
 
 export default function ESignature() {
   const features = [
@@ -278,6 +279,17 @@ export default function ESignature() {
           </div>
         </div>
       </section>
+
+      <AILayerShowcase
+        title="AI co-pilot for every signature packet"
+        description="Launch Document Chat and Document Analysis directly from a signing workspace to interrogate term sheets, collect risk flags, and answer stakeholder questions before the document is routed."
+        bullets={[
+          'Chat-with-Analysis keeps approvers aligned without forwarding PDFs.',
+          'Search Result Highlighting inside the agreement repository spots policy mismatches instantly.',
+        ]}
+        align="left"
+        className="bg-gray-50"
+      />
 
       {/* TRUST & INTEGRATIONS */}
       <section className="py-12 bg-white border-t border-gray-100">

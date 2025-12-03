@@ -110,6 +110,37 @@ const comparisonRows: ComparisonRow[] = [
     SignageSpace: 'Cost-sensitive users wanting 100% app-based control and no hardware',
   },
 ];
+
+const aiComparisonRows: ComparisonRow[] = [
+  {
+    dimension: 'Document Chat',
+    spacesign: 'Native copilot with citations, workspace context, and sharable threads',
+    Yodeck: 'Not offered',
+    OptiSigns: 'Not offered',
+    SignageSpace: 'Not offered',
+  },
+  {
+    dimension: 'Document Analysis',
+    spacesign: 'Clause extraction, risk flags, renewal insights sent to owners automatically',
+    Yodeck: 'Basic analytics (non-document)',
+    OptiSigns: 'Template analytics only',
+    SignageSpace: 'None',
+  },
+  {
+    dimension: 'Chat-with-Analysis',
+    spacesign: 'Follow-up questions on AI findings with audit-ready history',
+    Yodeck: 'None',
+    OptiSigns: 'None',
+    SignageSpace: 'None',
+  },
+  {
+    dimension: 'Search Result Highlighting',
+    spacesign: 'Repository search shows instant keyword hits + AI summaries',
+    Yodeck: 'Static search (no AI)',
+    OptiSigns: 'Basic keyword search',
+    SignageSpace: 'Manual filtering only',
+  },
+];
 export default function Comparison(): JSX.Element {
   return (
     <div className="min-h-screen bg-white grid-pattern-bg">
@@ -241,6 +272,83 @@ export default function Comparison(): JSX.Element {
             <span className="inline-flex items-center gap-2">
               <span className="h-3 w-3 rounded-full bg-slate-300" /> Competitor benchmarks (public data)
             </span>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-gray-50">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 text-center">
+            <h2 className="text-3xl font-bold text-gray-900">AI workflow comparison</h2>
+            <p className="mt-2 text-gray-600 max-w-3xl mx-auto">
+              SpaceSign layers Document Chat, Document Analysis, Chat-with-Analysis, and Search Result Highlighting across every agreement. Here’s how that stacks up against traditional signage providers.
+            </p>
+          </div>
+
+          <div className="overflow-hidden rounded-3xl border border-gray-100 shadow-xl bg-white">
+            <div className="overflow-x-auto">
+              <table className="min-w-full text-sm">
+                <thead>
+                  <tr className="bg-slate-900 text-left text-xs font-semibold uppercase tracking-wide text-white/80">
+                    <th className="px-6 py-4 w-48">AI capability</th>
+                    {competitorColumns.map((col) => (
+                      <th key={`ai-${col.key}`} className="px-6 py-4">
+                        <div className="flex items-center gap-2">
+                          <span className="h-2 w-2 rounded-full bg-white/60" />
+                          {col.label}
+                        </div>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  {aiComparisonRows.map((row, rowIdx) => (
+                    <tr key={`ai-${row.dimension}`} className={rowIdx % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                      <td className="px-6 py-5 text-sm font-semibold text-slate-700 align-top">
+                        {row.dimension}
+                      </td>
+                      {competitorColumns.map((col) => {
+                        const value = row[col.key];
+                        const isSpaceSign = col.key === 'spacesign';
+                        return (
+                          <td
+                            key={`ai-${row.dimension}-${col.key}`}
+                            className={`px-6 py-5 align-top text-sm leading-relaxed ${
+                              isSpaceSign ? 'bg-indigo-50 text-indigo-900 font-semibold' : 'text-slate-600'
+                            }`}
+                          >
+                            {isSpaceSign && (
+                              <span className="mb-2 inline-flex items-center gap-1 rounded-full bg-indigo-100 px-2.5 py-1 text-xs font-semibold text-indigo-700">
+                                <Sparkles className="h-3.5 w-3.5" />
+                                AI advantage
+                              </span>
+                            )}
+                            <span>{value}</span>
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-center">
+            <Link
+              href="/request-a-demo"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 px-6 py-3 text-base font-semibold text-white shadow-lg"
+            >
+              Book a demo
+            </Link>
+            <Link
+              href="https://sign.spaceaiapp.com/signin"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 px-6 py-3 text-base font-semibold text-gray-800 hover:bg-gray-50"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Try SpaceSign
+            </Link>
           </div>
         </div>
       </section>

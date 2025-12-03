@@ -3,6 +3,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
+import AILayerShowcase from '@/components/AILayerShowcase';
 import {
   Building2,
   Users,
@@ -250,6 +251,17 @@ export default function EnterprisePage() {
           </div>
         </div>
       </section>
+
+      <AILayerShowcase
+        title="Enterprise AI layer for every workflow"
+        description="Document Chat keeps business units aligned, Document Analysis feeds governance dashboards, Chat-with-Analysis accelerates escalations, and Search Result Highlighting gives risk teams instant proof—all inside SpaceSign."
+        align="left"
+        bullets={[
+          'Map AI privileges to your existing IAM groups and hold auditable logs.',
+          'Expose AI findings via API/webhooks so downstream systems stay in sync.',
+        ]}
+        className="bg-gray-50"
+      />
 
       {/* FEATURES */}
       <section className="py-20 bg-white">

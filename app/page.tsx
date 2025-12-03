@@ -4,6 +4,7 @@ import Hero from '@/components/Hero'
 import Integrations from '@/components/Integrations'
 import IntegrationSignature from '@/components/IntegrationSignature'
 import FAQ from '@/components/SpaceSignFAQ'
+import AILayerShowcase from '@/components/AILayerShowcase'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -22,6 +23,16 @@ export default function Home() {
         <FeaturesShowcase/>
         <Features/>
         <IntegrationSignature/>
+        <AILayerShowcase
+          title="AI copilots for every agreement"
+          description="Document Chat, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
+          bullets={[
+            'Securely reference every message with audit-ready citations.',
+            'Surface blockers before handoffs with automated risk insights.',
+            'Launch the AI experience directly from any deal room or template.',
+          ]}
+          align="left"
+        />
         <Integrations/>
         <FAQ/>
       </section>
