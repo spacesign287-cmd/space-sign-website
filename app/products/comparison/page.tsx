@@ -1,8 +1,9 @@
 import Comparison from "@/components/comparison";
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
-  title: 'Comparison | Space Sign',
-  description: 'Compare Space Sign with other e-signature solutions to see why we are the best choice for your document signing needs.',
+  title: 'Space Sign vs Docusign & Alternatives | Cheaper & Better eSignature Solutions',
+  description: 'Compare Space Sign with Docusign, Adobe Sign, and other e-signature platforms. Find cheaper alternatives, better features, and why teams choose Space Sign for secure document signing.',
+  keywords: 'docusign pricing, docusign alternatives, docusign competitors, better than docusign, cheaper alternative to docusign',
   alternates: {
     canonical: '/products/comparison',
   },
