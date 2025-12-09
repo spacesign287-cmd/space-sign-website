@@ -9,11 +9,30 @@ import BrandFAQ from '@/components/BrandFAQ'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'SPACE-SIGN',
-  description: 'Space Sign - The most secure and user-friendly digital e-signature platform. Sign documents electronically with confidence.',
+  title: 'Best Electronic Signature Software for Business | SpaceSign',
+  description: 'The leading digital signature software for enterprise & SMBs. Secure online contract signing made easy. Start your free trial of the best eSignature platform.',
+  // Best practice: duplicate this for OpenGraph (social media)
+  openGraph: {
+    title: 'Best Electronic Signature Software for Business | SpaceSign',
+    description: 'The leading digital signature software for enterprise & SMBs. Secure online contract signing made easy.',
+  },
   alternates: {
     canonical: '/',
   },
+  keywords: [
+    'e-signature',
+    'digital signature',
+    'electronic signature',
+    'document signing',
+    'online signature',
+    'Space Sign',
+    'secure signing',
+    'digital signing platform',
+    'esign software',
+    'contract signing',
+    'paperless signing',
+    'remote signing'
+  ],
 }
 
 export default function Home() {
