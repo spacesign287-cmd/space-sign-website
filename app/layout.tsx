@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     default: 'Space Sign - Digital E-Signature Platform | Secure Electronic Signatures',
     template: '%s | Space Sign'
   },
-  description: 'Space Sign is a powerful digital e-signature platform that makes signing documents fast, secure, and legally binding. Sign documents from anywhere with our cloud-based solution.',
+  description: 'Space Sign is an AI contract analysis and e-signature platform for digital agreements—not a physical signage company. Detect risk, surface clause insights, and sign securely in one workspace.',
   keywords: [
     'e-signature',
     'digital signature',
@@ -134,6 +134,55 @@ export default function RootLayout({
   />
       </head>
       <body className="antialiased">
+        <Script id="spacesign-ld" type="application/ld+json" strategy="afterInteractive">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'Space Sign',
+            url: 'https://space-sign.ai',
+            legalName: 'Space Sign Inc.',
+            logo: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+            description:
+              'Space Sign is an AI contract intelligence and e-signature SaaS platform that delivers document chat, risk detection, and unlimited signing for SMBs and agencies.',
+            sameAs: [
+              'https://space-sign.ai/aboutus',
+              'https://sign.spaceaiapp.com',
+            ],
+            contactPoint: [
+              {
+                '@type': 'ContactPoint',
+                contactType: 'sales',
+                email: 'info@spaceaiapp.com',
+                telephone: '+65 8611 1900',
+                areaServed: 'Global',
+                availableLanguage: ['en'],
+              },
+            ],
+            brand: {
+              '@type': 'SoftwareApplication',
+              name: 'Space Sign',
+              applicationCategory: 'BusinessApplication',
+              operatingSystem: 'Web',
+              softwareVersion: '2025.12',
+              featureList: [
+                'AI Document Chat',
+                'Risk Assessment',
+                'Clause Extraction',
+                'Search Result Highlighting',
+              ],
+              offers: {
+                '@type': 'Offer',
+                price: '0',
+                priceCurrency: 'USD',
+                url: 'https://space-sign.ai/pricing',
+              },
+              description:
+                'Space Sign combines AI analysis and e-signatures so teams can surface redlines, understand indemnification, and sign with confidence.',
+              url: 'https://space-sign.ai',
+              image: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+            },
+          })}
+        </Script>
         <noscript
   dangerouslySetInnerHTML={{
     __html: `

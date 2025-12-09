@@ -5,6 +5,7 @@ import Integrations from '@/components/Integrations'
 import IntegrationSignature from '@/components/IntegrationSignature'
 import FAQ from '@/components/SpaceSignFAQ'
 import AILayerShowcase from '@/components/AILayerShowcase'
+import BrandFAQ from '@/components/BrandFAQ'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -20,6 +21,7 @@ export default function Home() {
     <main className="overflow-x-hidden">
       <section className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4">
         <Hero/>
+        <BrandFAQ/>
         <FeaturesShowcase/>
         <Features/>
         <IntegrationSignature/>
