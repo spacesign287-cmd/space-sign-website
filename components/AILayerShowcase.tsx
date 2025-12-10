@@ -50,7 +50,7 @@ const defaultFeatures = [
 ];
 
 export default function AILayerShowcase({
-  eyebrow = "AI COPILOT",
+  eyebrow = "SpacE-Sign AI",
   title,
   description,
   bullets = [],

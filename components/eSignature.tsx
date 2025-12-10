@@ -279,7 +279,7 @@ export default function ESignature() {
       </section>
 
       <AILayerShowcase
-        title="AI co-pilot for every signature packet"
+        title="SpacE-Sign AI for every signature packet"
         description="Launch Document Chat and Document Analysis directly from a signing workspace to interrogate term sheets, collect risk flags, and answer stakeholder questions before the document is routed."
         bullets={[
           'Chat-with-Analysis keeps approvers aligned without forwarding PDFs.',

@@ -45,7 +45,7 @@ export default function Home() {
         <Features/>
         <IntegrationSignature/>
         <AILayerShowcase
-          title="AI copilots for every agreement"
+          title="SpacE-Sign AI for every agreement"
           description="Document Chat, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
           bullets={[
             'Securely reference every message with audit-ready citations.',

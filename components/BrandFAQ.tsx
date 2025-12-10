@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is Space Sign?",
     answer:
-      "Space Sign is a secure e-signature and agreement automation platform that adds AI copilots for Document Chat, clause analysis, and repository-wide insights.",
+      "Space Sign is a secure e-signature and agreement automation platform that adds SpacE-Sign AI for Document Chat, clause analysis, and repository-wide insights.",
   },
   {
     question: "Is Space Sign different from traditional signage companies?",
