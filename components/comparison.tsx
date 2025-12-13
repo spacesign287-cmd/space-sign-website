@@ -55,59 +55,90 @@ const featuresList: { id: string; title: string; blurb: string; icon: any }[] = 
   },
 ];
 
-type CompetitorKey = 'spacesign' | 'Yodeck' | 'OptiSigns' | 'SignageSpace';
+type CompetitorKey = 'spacesign' | 'docusign' | 'adobesign' | 'hellosign';
 type ComparisonRow = { dimension: string } & Record<CompetitorKey, string>;
 
 const competitorColumns: { key: CompetitorKey; label: string; accent?: string }[] = [
   { key: 'spacesign', label: 'SpaceSign', accent: 'bg-indigo-600' },
-  { key: 'Yodeck', label: 'Yodeck' },
-  { key: 'OptiSigns', label: 'OptiSigns' },
-  { key: 'SignageSpace', label: 'Signage Space' },
+  { key: 'docusign', label: 'DocuSign' },
+  { key: 'adobesign', label: 'Adobe Sign' },
+  { key: 'hellosign', label: 'HelloSign' },
 ];
 
-// new data pulled from the PDF tables
+// Comparison data for e-signature platforms
 const comparisonRows: ComparisonRow[] = [
   {
     dimension: 'Core USP',
-    spacesign: 'Easiest setup & fastest deployment',
-    Yodeck: 'Free screen forever + pre-configured hardware',
-    OptiSigns: 'Most apps, templates, and features (4000+)',
-    SignageSpace: 'No player hardware — 100% free app-based',
+    spacesign: 'AI-powered document intelligence with seamless e-signatures',
+    docusign: 'Industry leader with comprehensive compliance features',
+    adobesign: 'Integrated with Adobe ecosystem and PDF tools',
+    hellosign: 'Simple, user-friendly interface for quick signatures',
   },
   {
-    dimension: 'GTM Model',
-    spacesign: 'Freemium PLG with instant upgrade paths',
-    Yodeck: 'Freemium PLG',
-    OptiSigns: 'Freemium PLG',
-    SignageSpace: 'Freemium PLG',
+    dimension: 'Pricing Model',
+    spacesign: 'Freemium with transparent, affordable tiers',
+    docusign: 'Complex tiered pricing with hidden fees',
+    adobesign: 'Subscription-based, often bundled with Adobe products',
+    hellosign: 'Straightforward pricing with free tier limits',
   },
   {
-    dimension: 'Target Niche',
-    spacesign: 'Restaurants, retail, corporate offices (focused SMB)',
-    Yodeck: 'All SMBs, resellers',
-    OptiSigns: 'Retail, corporate, restaurants',
-    SignageSpace: 'All SMBs (general)',
+    dimension: 'Target Users',
+    spacesign: 'SMBs to Enterprise teams needing AI automation',
+    docusign: 'Large enterprises and regulated industries',
+    adobesign: 'Creative professionals and document-heavy workflows',
+    hellosign: 'Small teams and freelancers',
   },
   {
     dimension: 'Setup & Onboarding',
-    spacesign: '🚀 One-minute setup via streamlined mobile/web app',
-    Yodeck: 'Easy with Raspberry Pi, but requires hardware purchase/wait time',
-    OptiSigns: 'Generally easy, yet feature volume can create complexity',
-    SignageSpace: 'Simple app-based; users bring their own device/hardware',
+    spacesign: '🚀 Instant setup with guided onboarding',
+    docusign: 'Complex setup requiring IT involvement',
+    adobesign: 'Easy if you have Adobe account, otherwise involved',
+    hellosign: 'Simple and quick to get started',
   },
   {
-    dimension: 'Monetization Clarity',
-    spacesign: '💰 Clear, feature-gated SaaS tiers (screen count + advanced scheduling)',
-    Yodeck: 'Hardware sales + SaaS tiers (mixed hardware/software pricing)',
-    OptiSigns: 'Feature-gated SaaS tiers (clear for software)',
-    SignageSpace: 'Unclear from data (likely SaaS or advertising)',
+    dimension: 'AI Features',
+    spacesign: 'Advanced AI chat, analysis, and automation',
+    docusign: 'Basic AI for form filling and routing',
+    adobesign: 'AI for document recognition and workflows',
+    hellosign: 'Limited AI, mostly manual processes',
   },
   {
     dimension: 'Best For…',
-    spacesign: 'SMBs seeking a fast, reliable, user-friendly solution without technical overhead',
-    Yodeck: 'Teams that need a guaranteed free first screen and deep scheduling options',
-    OptiSigns: 'Power users demanding maximum apps and integrations',
-    SignageSpace: 'Cost-sensitive users wanting 100% app-based control and no hardware',
+    spacesign: 'Teams wanting smarter, faster document workflows',
+    docusign: 'Organizations needing maximum compliance and features',
+    adobesign: 'Users already in Adobe ecosystem',
+    hellosign: 'Simple use cases with minimal complexity',
+  },
+];
+
+const aiComparisonRows: ComparisonRow[] = [
+  {
+    dimension: 'Document Chat',
+    spacesign: 'Native copilot with citations, workspace context, and sharable threads',
+    docusign: 'Basic chat features with limited AI',
+    adobesign: 'Integrated with Adobe Sensei AI for basic assistance',
+    hellosign: 'No AI chat capabilities',
+  },
+  {
+    dimension: 'Document Analysis',
+    spacesign: 'Clause extraction, risk flags, renewal insights sent to owners automatically',
+    docusign: 'Advanced analysis with CLM features (premium)',
+    adobesign: 'AI-powered document recognition and form filling',
+    hellosign: 'Basic template analytics',
+  },
+  {
+    dimension: 'Chat-with-Analysis',
+    spacesign: 'Follow-up questions on AI findings with audit-ready history',
+    docusign: 'Limited conversational AI in premium tiers',
+    adobesign: 'Basic AI workflows and suggestions',
+    hellosign: 'None',
+  },
+  {
+    dimension: 'Search Result Highlighting',
+    spacesign: 'Repository search shows instant keyword hits + AI summaries',
+    docusign: 'Advanced search with filters and tagging',
+    adobesign: 'Adobe-integrated search across documents',
+    hellosign: 'Basic keyword search only',
   },
 ];
 export default function Comparison(): JSX.Element {
@@ -163,16 +194,16 @@ export default function Comparison(): JSX.Element {
      <section className="py-3">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-3xl font-bold text-gray-900">Digital signage comparison</h2>
+            <h2 className="text-3xl font-bold text-gray-900">E-signature platform comparison</h2>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              Direct line-of-sight on what matters: setup speed, go-to-market motion, clarity of pricing, and who each platform truly serves.
+              Direct comparison of features, pricing, and capabilities: Find the cheaper, better alternative to DocuSign and other e-signature solutions.
             </p>
           </div>
 
           <div className="overflow-hidden rounded-3xl border border-gray-100 shadow-xl">
             <div className="bg-gradient-to-r from-slate-700 to-purple-800 px-6 py-4 text-white">
               <p className="mt-2 text-lg font-semibold text-white text-center">
-                SpaceSign vs. leading signage stacks
+                SpaceSign vs. leading e-signature platforms
               </p>
             </div>
 
@@ -241,6 +272,83 @@ export default function Comparison(): JSX.Element {
             <span className="inline-flex items-center gap-2">
               <span className="h-3 w-3 rounded-full bg-slate-300" /> Competitor benchmarks (public data)
             </span>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-gray-50">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 text-center">
+            <h2 className="text-3xl font-bold text-gray-900">AI workflow comparison</h2>
+            <p className="mt-2 text-gray-600 max-w-3xl mx-auto">
+              SpaceSign layers Document Chat, Document Analysis, Chat-with-Analysis, and Search Result Highlighting across every agreement. Here's how our advanced AI capabilities compare with other e-signature platforms.
+            </p>
+          </div>
+
+          <div className="overflow-hidden rounded-3xl border border-gray-100 shadow-xl bg-white">
+            <div className="overflow-x-auto">
+              <table className="min-w-full text-sm">
+                <thead>
+                  <tr className="bg-slate-900 text-left text-xs font-semibold uppercase tracking-wide text-white/80">
+                    <th className="px-6 py-4 w-48">AI capability</th>
+                    {competitorColumns.map((col) => (
+                      <th key={`ai-${col.key}`} className="px-6 py-4">
+                        <div className="flex items-center gap-2">
+                          <span className="h-2 w-2 rounded-full bg-white/60" />
+                          {col.label}
+                        </div>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  {aiComparisonRows.map((row, rowIdx) => (
+                    <tr key={`ai-${row.dimension}`} className={rowIdx % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                      <td className="px-6 py-5 text-sm font-semibold text-slate-700 align-top">
+                        {row.dimension}
+                      </td>
+                      {competitorColumns.map((col) => {
+                        const value = row[col.key];
+                        const isSpaceSign = col.key === 'spacesign';
+                        return (
+                          <td
+                            key={`ai-${row.dimension}-${col.key}`}
+                            className={`px-6 py-5 align-top text-sm leading-relaxed ${
+                              isSpaceSign ? 'bg-indigo-50 text-indigo-900 font-semibold' : 'text-slate-600'
+                            }`}
+                          >
+                            {isSpaceSign && (
+                              <span className="mb-2 inline-flex items-center gap-1 rounded-full bg-indigo-100 px-2.5 py-1 text-xs font-semibold text-indigo-700">
+                                <Sparkles className="h-3.5 w-3.5" />
+                                AI advantage
+                              </span>
+                            )}
+                            <span>{value}</span>
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-center">
+            <Link
+              href="/request-a-demo"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 px-6 py-3 text-base font-semibold text-white shadow-lg"
+            >
+              Book a demo
+            </Link>
+            <Link
+              href="https://sign.spaceaiapp.com/signin"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 px-6 py-3 text-base font-semibold text-gray-800 hover:bg-gray-50"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Try SpaceSign
+            </Link>
           </div>
         </div>
       </section>

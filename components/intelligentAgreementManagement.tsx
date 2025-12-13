@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
+import AILayerShowcase from '@/components/AILayerShowcase';
 import {
   Brain,
   Zap,
@@ -207,6 +208,18 @@ export default function IntelligentAgreementManagement() {
           </div>
         </div>
       </section>
+
+      <AILayerShowcase
+        title="Document intelligence that answers back"
+        description="Run Document Analysis the moment contracts land, explore every insight through Document Chat, keep drilling in with Chat-with-Analysis, and surface results in global search with AI highlights."
+        variant="dark"
+        align="left"
+        bullets={[
+          'Security inherits IAM access controls and immutable audit trails.',
+          'Responses cite underlying clauses so legal can trust every summary.',
+        ]}
+        className="mt-0"
+      />
 
       {/* SHOWCASE SECTION */}
       <section className="py-12 bg-gradient-to-br from-indigo-50 to-white border-t border-gray-100">

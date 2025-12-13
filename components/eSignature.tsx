@@ -14,14 +14,15 @@ import {
   Shield,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import AILayerShowcase from '@/components/AILayerShowcase';
 
 export default function ESignature() {
   const features = [
     {
       icon: Signature,
-      title: 'Fast, legally binding eSignatures',
+      title: 'Handwritten Signature Generator & PDF Signing',
       description:
-        'Prepare, send and collect signatures across any device — legally valid and audit-ready.',
+        'Create digital signatures online with our advanced handwritten signature generator. Draw signatures and sign PDFs instantly — legally valid and audit-ready across all devices.',
       color: 'from-purple-600 to-indigo-600',
     },
     {
@@ -84,13 +85,11 @@ export default function ESignature() {
               </div>
 
               <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
-                Easily send and sign documents — secure, fast, and fully auditable
+                Handwritten Signature Generator & PDF Signing Online — Secure e-Signatures Made Easy
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
-                Make your business faster, simpler, and more cost-efficient with electronic
-                signature solutions built for teams of any size. Save time, reduce hard costs,
-                and delight your signers with an intuitive signing experience.
+                Create digital signatures with our advanced handwritten signature generator. Draw signatures and sign PDFs online instantly. Legal electronic signatures for modern businesses — fast, secure, and fully auditable.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -278,6 +277,17 @@ export default function ESignature() {
           </div>
         </div>
       </section>
+
+      <AILayerShowcase
+        title="SpacE-Sign AI for every signature packet"
+        description="Launch Document Chat and Document Analysis directly from a signing workspace to interrogate term sheets, collect risk flags, and answer stakeholder questions before the document is routed."
+        bullets={[
+          'Chat-with-Analysis keeps approvers aligned without forwarding PDFs.',
+          'Search Result Highlighting inside the agreement repository spots policy mismatches instantly.',
+        ]}
+        align="left"
+        className="bg-gray-50"
+      />
 
       {/* TRUST & INTEGRATIONS */}
       <section className="py-12 bg-white border-t border-gray-100">
