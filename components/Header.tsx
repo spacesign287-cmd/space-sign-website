@@ -194,13 +194,13 @@ export default function Header() {
                   aria-label="Home"
                 >
                   <Image
-                    src="/images/icononly_transparent_nobuffer.png"
+                    src="/images/logo.jpg"
                     alt="Space Sign"
-                    width={24}
-                    height={24}
-                    className="h-6 w-6 object-contain"
+                    width={40}
+                    height={40}
+                    className="h-10 w-10 object-contain"
                   />
-                  <span className="ml-0.1 text-2xl font-bold text-white">PACE-SIGN</span>
+                  <span className="ml-0.1 text-2xl font-bold text-white">SPACE-SIGN</span>
                 </Link>
               </div>
 

@@ -1,5 +1,6 @@
 import { Instagram, Linkedin, Twitter, Youtube, Github } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -16,10 +17,12 @@ export default function Footer() {
               className="flex items-center rounded-lg px-1 py-1 transition-colors hover:bg-white/5"
               aria-label="Space Sign Home"
             >
-              <img
-                src="/images/icononly_transparent_nobuffer.png"
+              <Image
+                src="/images/logo.jpg"
                 alt="Space Sign Logo"
-                className="h-6 w-6 object-contain"
+                width={40}
+                height={40}
+                className="h-10 w-10 object-contain"
               />
               <span className="ml-2 text-2xl font-bold text-white">SPACE-SIGN</span>
             </Link>
