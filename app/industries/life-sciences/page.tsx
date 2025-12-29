@@ -2,7 +2,7 @@ import LifeScience from '@/components/LifeScience';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Accelerate Life Sciences with Intelligent Agreements | SpaceSign',
+  title: 'Life Sciences Contract Signing | SpaceSign',
   description:
     'Fast-track life sciences innovation with AI-driven contracts. Automate research agreements, trials, and compliance for breakthrough discoveries.',
   alternates: {

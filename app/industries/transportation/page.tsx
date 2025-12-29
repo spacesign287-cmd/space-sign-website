@@ -2,7 +2,7 @@ import Transportation from '@/components/Transportation';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'AI Document Signing for Transportation | SpaceSign',
+  title: 'Transportation eSignature Tool | SpaceSign',
   description:
     "Optimize logistics and transport operations with SpaceSign's AI-powered eSignature workflows. Automate approvals, ensure compliance, and gain actionable delivery insights.",
   alternates: {

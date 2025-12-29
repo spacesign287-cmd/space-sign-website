@@ -98,9 +98,9 @@ export default function Procurement() {
 
               <h1 className="mb-3 text-5xl font-extrabold leading-tight text-gray-900 sm:text-6xl">
                 <span className="bg-gradient-to-r from-indigo-600 to-blue-500 bg-clip-text text-transparent">
-                  SPACESIGN:
+                  AI-Driven Contracts
                 </span>{' '}
-                Revolutionize Procurement with AI-Driven Contracts
+                for Procurement | SpaceSign
               </h1>
 
               <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">
