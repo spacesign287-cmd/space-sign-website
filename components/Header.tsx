@@ -368,6 +368,17 @@ export default function Header() {
                   </Link>
                 </div>
 
+                {/* Blog Link */}
+                <div>
+                  <Link
+                    href="/blog"
+                    className="group flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+                  >
+                    Blog
+                    <span className="absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 w-0 group-hover:w-full" />
+                  </Link>
+                </div>
+
                 {/* Contact Numbers */}
                 {contactItems.map((item) => (
                   <a
@@ -484,6 +495,17 @@ export default function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Enterprise
+                </Link>
+              </div>
+
+              {/* Blog Link */}
+              <div className="border-b border-white/10 pb-4">
+                <Link
+                  href="/blog"
+                  className="block py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Blog
                 </Link>
               </div>
 
