@@ -153,8 +153,8 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         </div>
         
         <div className="container relative z-10 mx-auto max-w-4xl px-6">
-          {/* Back Link */}
-          <Link 
+          {/* Back to blogs Link */}
+          <Link  
             href="/blog" 
             className="inline-flex items-center gap-2 pr-5 text-purple-200 hover:text-white transition-colors mb-8"
           >
