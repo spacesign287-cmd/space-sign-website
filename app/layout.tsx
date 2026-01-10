@@ -86,7 +86,7 @@ export const metadata: Metadata = {
  verification: {
     google:'Bj_a0I5I5NXBoN-8hcQo9-3CMWPg3KjoDTzSjsuGhUM', 
     other: {
-      'ahrefs-site-verification': '51fb8d240ff746e66dbf8d4acbbe0b8508e913ae5227fa71048e08c9141cf939',
+      'ahrefs-site-verification':'51fb8d240ff746e66dbf8d4acbbe0b8508e913ae5227fa71048e08c9141cf939',
     },
   },
   alternates: {
