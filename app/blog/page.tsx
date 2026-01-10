@@ -24,6 +24,7 @@ export const metadata: Metadata = {
         type: 'website',
     },
 };
+//blog  page
 
 export default function BlogPage() {
     return (
