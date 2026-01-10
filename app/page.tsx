@@ -31,7 +31,11 @@ export const metadata: Metadata = {
     'esign software',
     'contract signing',
     'paperless signing',
-    'remote signing'
+    'remote signing',
+    'legally binding signatures',
+    'workflow automation',
+    'document management',
+    'free e-signature trial',
   ],
 }
 
