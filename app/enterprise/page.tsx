@@ -1,4 +1,5 @@
 import EnterprisePage from "@/components/EnterprisePage";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -10,5 +11,9 @@ export const metadata: Metadata = {
 };
 
 export default function Enterprise() {
-  return <EnterprisePage />;
+  return (
+    <EnglishWrapper>
+      <EnterprisePage />
+    </EnglishWrapper>
+  );
 }

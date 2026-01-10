@@ -1,5 +1,6 @@
 
 import OilAndGas from '@/components/OilandGas';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -13,8 +14,10 @@ export const metadata: Metadata = {
 
 export default function OilAndGasPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <OilAndGas />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <OilAndGas />
+      </main>
+    </EnglishWrapper>
   );
 }

@@ -6,6 +6,7 @@ import IntegrationSignature from '@/components/IntegrationSignature'
 import FAQ from '@/components/SpaceSignFAQ'
 import AILayerShowcase from '@/components/AILayerShowcase'
 import BrandFAQ from '@/components/BrandFAQ'
+import EnglishWrapper from '@/components/EnglishWrapper'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -41,26 +42,28 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="overflow-x-hidden">
-      <section className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4">
-        <Hero/>
-        <BrandFAQ/>
-        <FeaturesShowcase/>
-        <Features/>
-        <IntegrationSignature/>
-        <AILayerShowcase
-          title="SpacE-Sign AI for every agreement"
-          description="Document Chat, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
-          bullets={[
-            'Securely reference every message with audit-ready citations.',
-            'Surface blockers before handoffs with automated risk insights.',
-            'Launch the AI experience directly from any deal room or template.',
-          ]}
-          align="left"
-        />
-        <Integrations/>
-        <FAQ/>
-      </section>
-    </main>
+    <EnglishWrapper>
+      <main className="overflow-x-hidden">
+        <section className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4">
+          <Hero/>
+          <BrandFAQ/>
+          <FeaturesShowcase/>
+          <Features/>
+          <IntegrationSignature/>
+          <AILayerShowcase
+            title="SpacE-Sign AI for every agreement"
+            description="Document Chat, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
+            bullets={[
+              'Securely reference every message with audit-ready citations.',
+              'Surface blockers before handoffs with automated risk insights.',
+              'Launch the AI experience directly from any deal room or template.',
+            ]}
+            align="left"
+          />
+          <Integrations/>
+          <FAQ/>
+        </section>
+      </main>
+    </EnglishWrapper>
   )
 }

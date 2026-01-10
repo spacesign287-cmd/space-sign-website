@@ -1,4 +1,5 @@
 import Legal from '@/components/Legal';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -12,8 +13,10 @@ export const metadata: Metadata = {
 
 export default function LegalPage() {
   return (
-    <main className="min-h-screen bg-white">
-      <Legal />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen bg-white">
+        <Legal />
+      </main>
+    </EnglishWrapper>
   );
 }

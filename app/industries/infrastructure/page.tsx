@@ -1,4 +1,5 @@
 import Infrastructure from '@/components/Infrastructure';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -12,8 +13,10 @@ export const metadata: Metadata = {
 
 export default function InfrastructurePage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <Infrastructure />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <Infrastructure />
+      </main>
+    </EnglishWrapper>
   );
 }

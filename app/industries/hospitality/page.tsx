@@ -1,4 +1,5 @@
 import Hospitality from '@/components/Hospitality';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -12,8 +13,10 @@ export const metadata: Metadata = {
 
 export default function HospitalityPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <Hospitality />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <Hospitality />
+      </main>
+    </EnglishWrapper>
   );
 }

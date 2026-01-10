@@ -1,5 +1,6 @@
 
 import PrivacyPolicy from "@/components/PrivacyPolicy";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Privacy Policy | Space Sign',
@@ -12,8 +13,10 @@ export default function TermsPage() {
 
 
   return (
-    <main className="min-h-screen grid-pattern-bg">
-        <PrivacyPolicy />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+          <PrivacyPolicy />
+      </main>
+    </EnglishWrapper>
   );
 }

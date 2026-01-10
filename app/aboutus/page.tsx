@@ -1,4 +1,5 @@
 import AboutUs from "@/components/aboutUs";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -10,8 +11,10 @@ export const metadata: Metadata = {
 };
 export default function AboutUsPage() {
     return (
-        <main className="min-h-screen grid-pattern-bg">
-            <AboutUs />
-        </main>
+        <EnglishWrapper>
+            <main className="min-h-screen grid-pattern-bg">
+                <AboutUs />
+            </main>
+        </EnglishWrapper>
     );
 }

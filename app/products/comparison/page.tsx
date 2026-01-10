@@ -1,4 +1,5 @@
 import Comparison from "@/components/comparison";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: '#1 Space Sign vs Docusign & Alternatives | Cheaper & Better eSignature Solutions',
@@ -10,8 +11,10 @@ export const metadata: Metadata = {
 };
 export default function ComparisonPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-        <Comparison />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+          <Comparison />
+      </main>
+    </EnglishWrapper>
   );
 }

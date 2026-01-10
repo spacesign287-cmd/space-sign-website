@@ -1,4 +1,5 @@
 import ESignature from "@/components/eSignature";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -11,8 +12,10 @@ export const metadata: Metadata = {
 };
 export default function ESignaturePage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-        <ESignature />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+          <ESignature />
+      </main>
+    </EnglishWrapper>
   );
 }

@@ -1,4 +1,5 @@
 import DocuSignComparison from "@/components/DocuSignComparison";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -18,8 +19,10 @@ export const metadata: Metadata = {
 
 export default function DocuSignVsPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <DocuSignComparison />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <DocuSignComparison />
+      </main>
+    </EnglishWrapper>
   );
 }

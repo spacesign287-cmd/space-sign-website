@@ -1,4 +1,5 @@
 import BlogListing from "@/components/BlogListing";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -28,8 +29,10 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
     return (
-        <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
-            <BlogListing />
-        </main>
+        <EnglishWrapper>
+            <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+                <BlogListing />
+            </main>
+        </EnglishWrapper>
     );
 }

@@ -196,11 +196,9 @@ export default function RootLayout({
 />
       <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
           <Providers>
-            <Header />
             <div>{children}</div>
             <SpaceSignCopilot/>
             <WhatsAppButton/>
-            <Footer />
           </Providers>
         </CopilotKit>
       </body>
