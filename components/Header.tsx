@@ -55,6 +55,7 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
   Solutions:[
     { name: 'Use Cases', href: '/industries', icon: Lamp, description: 'Pre-built workflows and templates for common business processes' },
     { name: 'Comparison', href: '/products/comparison', icon: Laptop, description: 'Compare SpaceSign with other e-signature and digital notarization solutions' },
+    { name: 'vs DocuSign', href: '/vs/docusign', icon: Laptop, description: 'Space Sign vs DocuSign: Better AI, lower cost comparison' },
   ],
 };
 

@@ -231,6 +231,71 @@ export default function Construction() {
           </div>
         </div>
       </section>
+
+      {/* RESOURCES SECTION */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Construction Industry Resources
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Expert insights on e-signatures, change orders, and construction technology
+            </p>
+          </div>
+
+          <div className="grid gap-8 md:grid-cols-2">
+            <Link href="/blog/legal-validity-esignatures-construction" className="group">
+              <motion.div
+                whileHover={{ y: -4 }}
+                className="rounded-2xl border border-gray-200 bg-white p-8 shadow-md hover:shadow-xl transition-all"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="p-3 rounded-xl bg-amber-100">
+                    <ShieldCheck className="h-8 w-8 text-amber-600" />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">
+                      Legal Validity of E-Signatures in Construction
+                    </h3>
+                    <p className="text-gray-600 mb-4">
+                      Complete 2026 guide covering ESIGN Act, UETA, change orders, lien waivers, and state-specific regulations.
+                    </p>
+                    <div className="flex items-center gap-2 text-sm text-orange-600 font-semibold">
+                      Read Article →
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            </Link>
+
+            <Link href="/blog/automating-change-orders-construction" className="group">
+              <motion.div
+                whileHover={{ y: -4 }}
+                className="rounded-2xl border border-gray-200 bg-white p-8 shadow-md hover:shadow-xl transition-all"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="p-3 rounded-xl bg-blue-100">
+                    <Clock className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">
+                      Automating Change Orders: Save 80% of Admin Time
+                    </h3>
+                    <p className="text-gray-600 mb-4">
+                      Cut change order approval from days to hours with automated workflows and AI-powered e-signatures.
+                    </p>
+                    <div className="flex items-center gap-2 text-sm text-orange-600 font-semibold">
+                      Read Article →
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <Integrations/>
 
     </div>
