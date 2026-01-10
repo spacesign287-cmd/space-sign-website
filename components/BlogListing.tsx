@@ -89,6 +89,38 @@ const blogPosts = [
   },
   {
     id: 6,
+    slug: 'legal-validity-esignatures-construction',
+    title: 'Legal Validity of E-Signatures in Construction: Complete 2026 Guide',
+    excerpt: 'Are e-signatures legally binding for construction contracts, change orders, and lien waivers? Comprehensive analysis of ESIGN Act, UETA, and state-specific regulations for construction professionals.',
+    category: 'Industry',
+    categoryColor: 'bg-amber-100 text-amber-700',
+    author: 'Marcus Sullivan',
+    authorRole: 'Construction Legal Advisor',
+    date: 'Jan 10, 2026',
+    readTime: '14 min read',
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80',
+    featured: true,
+    tags: ['Construction', 'Legal', 'Compliance', 'Contracts', 'Change Orders'],
+    icon: Building2,
+  },
+  {
+    id: 7,
+    slug: 'automating-change-orders-construction',
+    title: 'Automating Change Orders in Construction: Save 80% of Admin Time',
+    excerpt: 'Stop chasing signatures for change orders. Learn how leading contractors automate change order workflows with AI-powered e-signatures, cutting approval time from days to hours.',
+    category: 'Industry',
+    categoryColor: 'bg-amber-100 text-amber-700',
+    author: 'Rachel Martinez',
+    authorRole: 'Construction Tech Specialist',
+    date: 'Jan 10, 2026',
+    readTime: '12 min read',
+    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80',
+    featured: true,
+    tags: ['Construction', 'Automation', 'Change Orders', 'Workflow', 'Efficiency'],
+    icon: Workflow,
+  },
+  {
+    id: 8,
     slug: 'api-integration-best-practices',
     title: 'E-Signature API Integration: Best Practices for Developers',
     excerpt: 'Learn how to integrate Space Sign\'s REST API into your applications. Includes code examples, webhook handling, and error management strategies.',
@@ -104,7 +136,7 @@ const blogPosts = [
     icon: Code,
   },
   {
-    id: 7,
+    id: 9,
     slug: 'healthcare-hipaa-esignatures',
     title: 'HIPAA-Compliant E-Signatures for Healthcare Organizations',
     excerpt: 'How healthcare providers can implement secure, HIPAA-compliant digital signatures for patient consent forms, treatment authorizations, and medical records.',
@@ -120,7 +152,7 @@ const blogPosts = [
     icon: Building2,
   },
   {
-    id: 8,
+    id: 10,
     slug: 'real-estate-digital-transformation',
     title: 'Digital Transformation in Real Estate: Beyond E-Signatures',
     excerpt: 'How real estate professionals are using AI-powered document analysis and automated workflows to close deals faster and reduce errors.',
@@ -136,7 +168,7 @@ const blogPosts = [
     icon: Building2,
   },
   {
-    id: 9,
+    id: 11,
     slug: 'document-chat-ai-guide',
     title: 'Document Chat: Ask Questions, Get Instant Answers from Your Contracts',
     excerpt: 'Space Sign\'s Document Chat feature lets you converse with your contracts. Ask "What are the termination clauses?" and get instant, accurate answers.',
@@ -152,7 +184,7 @@ const blogPosts = [
     icon: Cpu,
   },
   {
-    id: 10,
+    id: 12,
     slug: 'zero-knowledge-proofs-signatures',
     title: 'Zero-Knowledge Proofs: The Future of Private E-Signatures',
     excerpt: 'Explore how zero-knowledge cryptography enables document signing without revealing sensitive information. A deep dive into privacy-preserving signature technology.',
@@ -168,7 +200,7 @@ const blogPosts = [
     icon: Lock,
   },
   {
-    id: 11,
+    id: 13,
     slug: 'workflow-automation-templates',
     title: '10 Workflow Templates That Will Transform Your Document Process',
     excerpt: 'Pre-built workflow templates for sales contracts, HR onboarding, vendor agreements, and more. Copy these workflows and start automating today.',
@@ -184,7 +216,7 @@ const blogPosts = [
     icon: Workflow,
   },
   {
-    id: 12,
+    id: 14,
     slug: 'gdpr-data-residency-guide',
     title: 'GDPR & Data Residency: Why Self-Hosting Matters for EU Companies',
     excerpt: 'European companies face strict data localization requirements. Learn how self-hosted e-signatures ensure GDPR compliance and keep data within EU borders.',
@@ -200,7 +232,7 @@ const blogPosts = [
     icon: Globe,
   },
   {
-    id: 13,
+    id: 15,
     slug: 'mobile-signing-best-practices',
     title: 'Mobile-First Signing: Optimizing E-Signatures for Smartphones',
     excerpt: '67% of documents are now signed on mobile devices. Learn UX best practices, touch optimization, and accessibility considerations for mobile signing.',
@@ -216,7 +248,7 @@ const blogPosts = [
     icon: Smartphone,
   },
   {
-    id: 14,
+    id: 16,
     slug: 'legal-tech-2026-trends',
     title: 'Legal Tech Trends 2026: AI, Blockchain, and the Future of Contracts',
     excerpt: 'From smart contracts to AI-powered due diligence, explore the technologies reshaping the legal industry and what they mean for e-signatures.',
@@ -232,7 +264,7 @@ const blogPosts = [
     icon: Scale,
   },
   {
-    id: 15,
+    id: 17,
     slug: 'kubernetes-deployment-guide',
     title: 'Enterprise Kubernetes Deployment for Space Sign',
     excerpt: 'Advanced guide to deploying Space Sign on Kubernetes with high availability, auto-scaling, and zero-downtime updates. Includes Helm charts and manifests.',
@@ -248,7 +280,7 @@ const blogPosts = [
     icon: Cloud,
   },
   {
-    id: 16,
+    id: 18,
     slug: 'soc2-certification-guide',
     title: 'Achieving SOC 2 Compliance with Open-Source E-Signatures',
     excerpt: 'A practical guide to meeting SOC 2 requirements using Space Sign. Covers audit preparation, control implementation, and evidence collection.',
@@ -264,7 +296,7 @@ const blogPosts = [
     icon: Shield,
   },
   {
-    id: 17,
+    id: 19,
     slug: 'contract-analytics-dashboard',
     title: 'Building a Contract Analytics Dashboard with Space Sign API',
     excerpt: 'Create powerful visualizations of your contract data. Track signing velocity, identify bottlenecks, and measure team performance with custom dashboards.',
@@ -280,7 +312,7 @@ const blogPosts = [
     icon: TrendingUp,
   },
   {
-    id: 18,
+    id: 20,
     slug: 'electronic-notarization-guide',
     title: 'Remote Online Notarization (RON): Complete 2026 Guide',
     excerpt: 'Everything you need to know about electronic notarization. State-by-state legality, technology requirements, and best practices for remote notarization.',
@@ -296,7 +328,7 @@ const blogPosts = [
     icon: PenTool,
   },
   {
-    id: 19,
+    id: 21,
     slug: 'financial-services-esignatures',
     title: 'E-Signatures in Financial Services: Compliance & Best Practices',
     excerpt: 'From loan applications to investment agreements, learn how banks and financial institutions implement compliant digital signatures at scale.',
@@ -312,7 +344,7 @@ const blogPosts = [
     icon: Building2,
   },
   {
-    id: 20,
+    id: 22,
     slug: 'ai-auto-tagging-explained',
     title: 'How AI Auto-Tagging Works: The Technology Behind Smart Signatures',
     excerpt: 'Deep dive into the machine learning models that power automatic signature field detection. Understand NLP, computer vision, and document understanding AI.',
@@ -655,7 +687,7 @@ export default function BlogListing() {
         <div className="container mx-auto max-w-7xl px-6">
           <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Popular Topics</h2>
           <div className="flex flex-wrap justify-center gap-3">
-            {['E-Signature', 'AI Document Analysis', 'Self-Hosting', 'Compliance', 'API Integration', 'HIPAA', 'eIDAS', 'DocuSign Alternative', 'Open Source', 'Security', 'Templates', 'Automation', 'Real Estate', 'Healthcare', 'Legal Tech'].map((topic) => (
+            {['E-Signature', 'AI Document Analysis', 'Self-Hosting', 'Compliance', 'API Integration', 'HIPAA', 'eIDAS', 'DocuSign Alternative', 'Open Source', 'Security', 'Templates', 'Automation', 'Construction', 'Real Estate', 'Healthcare', 'Legal Tech', 'Change Orders'].map((topic) => (
               <button
                 key={topic}
                 onClick={() => setSearchQuery(topic)}
