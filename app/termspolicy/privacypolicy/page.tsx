@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy | Space Sign',
   description: 'Read the Privacy Policy for Space Sign to understand how we collect, use, and protect your information.',
   alternates: {
-    canonical: '/termspolicy/privacy-policy',
+    canonical: '/termspolicy/privacypolicy',
 }
 }
 export default function TermsPage() {

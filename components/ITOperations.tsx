@@ -98,9 +98,9 @@ export default function ITOperations() {
 
               <h1 className="mb-3 text-5xl font-extrabold leading-tight text-gray-900 sm:text-6xl">
                 <span className="bg-gradient-to-r from-green-600 to-teal-500 bg-clip-text text-transparent">
-                  SPACESIGN:
+                  Smart Contracts
                 </span>{' '}
-                Streamline IT Operations with Smart Contracts
+                for IT Operations | SpaceSign
               </h1>
 
               <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">

@@ -3,7 +3,7 @@
 import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp } from 'lucide-react';
+import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles } from 'lucide-react';
 
 
 interface MenuItem {
@@ -50,6 +50,7 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
     { name: 'e-Signature', href: '/products/e-signature', icon: Signature, description: 'Send, sign and manage documents electronically with ease.' },
     { name: 'e-Notarization', href: '/products/e-notarization', icon: Computer, description: 'Digitally notarize documents with convenience and security.' },
     { name: 'Intelligent Agreement Management', href: '/products/iam', icon: TrendingUp, description: 'Optimize your agreement processes with AI-powered tools.' },
+    { name: 'AI Document Intelligence', href: '/products/ai-document-intelligence', icon: Sparkles, description: 'Extract metadata, chat with docs, analyze clauses with PACE AI.' },
   ],
   Solutions:[
     { name: 'Use Cases', href: '/industries', icon: Lamp, description: 'Pre-built workflows and templates for common business processes' },
@@ -368,6 +369,17 @@ export default function Header() {
                   </Link>
                 </div>
 
+                {/* Blog Link */}
+                <div>
+                  <Link
+                    href="/blog"
+                    className="group flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+                  >
+                    Blog
+                    <span className="absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 w-0 group-hover:w-full" />
+                  </Link>
+                </div>
+
                 {/* Contact Numbers */}
                 {contactItems.map((item) => (
                   <a
@@ -484,6 +496,17 @@ export default function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Enterprise
+                </Link>
+              </div>
+
+              {/* Blog Link */}
+              <div className="border-b border-white/10 pb-4">
+                <Link
+                  href="/blog"
+                  className="block py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Blog
                 </Link>
               </div>
 

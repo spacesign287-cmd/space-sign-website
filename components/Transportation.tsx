@@ -98,9 +98,9 @@ export default function Transportation() {
 
               <h1 className="mb-3 text-5xl font-extrabold leading-tight text-gray-900 sm:text-6xl">
                 <span className="bg-gradient-to-r from-blue-600 to-orange-500 bg-clip-text text-transparent">
-                  Smart eSign & AI Workflow
+                  AI Document Signing
                 </span>{' '}
-                for Transportation
+                for Transportation | SpaceSign
               </h1>
 
               <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">

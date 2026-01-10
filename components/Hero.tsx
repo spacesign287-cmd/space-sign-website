@@ -19,9 +19,9 @@ export default function Hero() {
           {/* Left Content */}
           <div className="space-y-8 lg:pt-12">
             {/* Brand Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full bg-purple-100/80 backdrop-blur-sm px-4 py-2 text-sm font-medium text-purple-700 shadow-sm">
-              <Shield className="h-4 w-4" />
-              <span>Enterprise-Grade Security</span>
+            <div className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-purple-100/80 to-blue-100/80 backdrop-blur-sm px-4 py-2 text-sm font-medium text-purple-700 shadow-sm border border-purple-200/50">
+              <span className="flex h-2 w-2 rounded-full bg-green-500 animate-pulse"></span>
+              <span>100% Open Source • Self-Hostable • AI-Powered</span>
             </div>
 
             {/* Main Heading */}
@@ -54,23 +54,25 @@ export default function Hero() {
             </div>
 
             {/* Sub Heading */}
-            <h2 className="text-2xl sm:text-3xl font-semibold text-gray-700 leading-snug mt-4">
-              Digital Signatures.
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 leading-snug mt-4">
+              E-Signatures That Think.
               <br />
-              Effortless. Secure. Compliant.
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">AI That Acts.</span>
             </h2>
 
             <p className="max-w-xl text-lg leading-relaxed text-gray-600 mt-2">
-              Transform your document workflow with legally binding e-signatures.
-              Built for enterprises, designed for everyone—from startups to Fortune 500 companies.
+              Auto-tag signature fields. Chat with your documents. Analyze contracts instantly. 
+              The only e-signature platform that's, 
+              <span className="font-semibold text-gray-900">fully self-hostable</span>, and 
+              <span className="font-semibold text-gray-900">powered by AI</span>—with zero vendor lock-in.
             </p>
 
             {/* Feature Pills */}
             <div className="flex flex-wrap gap-3 pt-4">
               {[
-                { icon: Zap, text: "Lightning Fast", color: "text-purple-600" },
-                { icon: FileCheck, text: "Legally Binding", color: "text-blue-600" },
-                { icon: Shield, text: "Bank-Level Security", color: "text-green-600" },
+                { icon: Zap, text: "AI Auto-Tagging", color: "text-purple-600" },
+                { icon: FileCheck, text: "Document Chat & Analysis", color: "text-blue-600" },
+                { icon: Shield, text: "Self-Host Anywhere", color: "text-green-600" },
               ].map((f, i) => (
                 <div
                   key={i}
@@ -88,12 +90,31 @@ export default function Hero() {
                 href="https://sign.spaceaiapp.com/signin"
                 className="group flex items-center gap-2 px-8 py-3.5 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:shadow-purple-500/50 hover:scale-105 cursor-pointer"
               >
-                Start Free Trial
+                Start Signing Free
                 <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </a>
-              <button className="px-8 py-3.5 bg-white/70 backdrop-blur-sm text-gray-700 font-semibold rounded-full border-2 border-gray-300/70 hover:border-purple-600 hover:text-purple-600 hover:bg-white/90 transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer">
-                View Demo
-              </button>
+              <a
+                href="/request-a-demo"
+                className="px-8 py-3.5 bg-white/70 backdrop-blur-sm text-gray-700 font-semibold rounded-full border-2 border-gray-300/70 hover:border-purple-600 hover:text-purple-600 hover:bg-white/90 transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+              >
+                Watch Demo →
+              </a>
+            </div>
+
+            {/* Trust Indicators */}
+            <div className="flex items-center gap-6 pt-4 text-sm text-gray-500">
+              <div className="flex items-center gap-2">
+                <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                <span>Open Source</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Shield className="h-4 w-4" />
+                <span>SOC 2 Ready</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <FileCheck className="h-4 w-4" />
+                <span>eIDAS & ESIGN Compliant</span>
+              </div>
             </div>
           </div>
 

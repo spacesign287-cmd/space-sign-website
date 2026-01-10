@@ -100,9 +100,9 @@ export default function AccountingTax() {
 
               <h1 className="mb-3 text-5xl font-extrabold leading-tight text-gray-900 sm:text-6xl">
                 <span className="bg-gradient-to-r from-indigo-600 to-blue-600 bg-clip-text text-transparent">
-                  SpaceSign for Accounting & Tax:
+                  AI eSignature
                 </span>{' '}
-                Secure, AI-Powered eSignatures
+                for Accounting & Tax | SpaceSign
               </h1>
 
               <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">

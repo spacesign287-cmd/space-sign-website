@@ -76,6 +76,9 @@ export default function Footer() {
                 <Link href="/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
                   About Us
                 </Link>
+                <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
+                  Blog
+                </Link>
                 <Link href="/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
                   Contact
                 </Link>
