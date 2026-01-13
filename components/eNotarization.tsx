@@ -20,48 +20,48 @@ export default function ENotarization() {
   const features = [
     {
       icon: Video,
-      title: 'Remote notary sessions',
+      title: 'AI-Enhanced Remote Online Notarization (RON)',
       description:
-        'Conduct secure, live notarizations with real-time audio/video and recorded evidence for full legal compliance.',
+        'Advanced online notary services with AI document analysis, secure video sessions, and licensed notaries available 24/7. RON-compliant with real-time identity verification and recorded evidence.',
       color: 'from-indigo-600 to-sky-600',
     },
     {
       icon: Shield,
-      title: 'Tamper-evident records',
+      title: 'Secure Digital Notary Platform',
       description:
-        'Every notarization includes cryptographic seals and auditable logs so documents remain provably unchanged.',
+        'Enterprise-grade online notary security with tamper-evident digital seals, cryptographic protection, and comprehensive audit trails for full legal compliance across all jurisdictions.',
       color: 'from-slate-700 to-blue-700',
     },
     {
       icon: Lock,
-      title: 'Identity verification',
+      title: '24/7 Online Notary Identity Verification',
       description:
-        'Multi-factor signer verification (ID checks, knowledge checks, biometric options) to meet jurisdictional rules.',
+        'Advanced signer verification for online notarization including government ID checks, knowledge-based authentication, and biometric verification to meet all state RON requirements.',
       color: 'from-emerald-500 to-teal-500',
     },
     {
       icon: Zap,
-      title: 'Automated notarization workflows',
+      title: 'Automated Online Notarization Workflow',
       description:
-        'Route documents to notaries, schedule sessions, and issue completed notarized packages automatically.',
+        'Streamlined digital notary process with automated scheduling, document routing, and instant notarized document delivery. Reduce notarization time from days to minutes.',
       color: 'from-purple-500 to-pink-500',
     },
   ];
 
   const steps = [
     {
-      title: 'Schedule & verify',
-      desc: 'Pick a session time, verify signer identity with secure checks before the session starts.',
+      title: 'Schedule & verify identity',
+      desc: 'Book your online notarization session and complete secure identity verification with government ID and knowledge-based authentication.',
       icon: Clock,
     },
     {
-      title: 'Live notarization',
-      desc: 'Join a live notarization session with video, signers and notary present — recording and audit trail included.',
+      title: 'Connect with licensed notary',
+      desc: 'Join a secure video call with a licensed notary for remote online notarization (RON) with full session recording and legal compliance.',
       icon: Video,
     },
     {
-      title: 'Seal & deliver',
-      desc: 'Document is sealed, timestamped, and delivered to all parties. Store in secure vault or export.',
+      title: 'Receive notarized documents',
+      desc: 'Get your digitally notarized documents instantly with tamper-evident seals, timestamps, and legal certificates. Store securely or download.',
       icon: CheckCircle,
     },
   ];
@@ -80,17 +80,16 @@ export default function ENotarization() {
               <div className="inline-flex items-center gap-2 rounded-full bg-indigo-100 px-3 py-1.5 mb-4">
                 <Video className="h-4 w-4 text-indigo-700" />
                 <span className="text-xs font-bold text-indigo-700 uppercase tracking-wide">
-                  SpaceSign eNotarization
+                  Online Notary Services
                 </span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
-                Notarize documents remotely — secure, compliant, and simple
+                Online Notary Services & Remote Digital Notarization Platform
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
-                Replace slow, in-person notarizations with a legal-grade remote experience. Verify identities,
-                record sessions, and deliver tamper-proof documents — all in one platform.
+                Leading online notary services with AI-powered document analysis and Remote Online Notarization (RON). Get documents notarized 24/7 by licensed notaries through secure video sessions. RON-compliant with full legal validity.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -224,9 +223,9 @@ export default function ENotarization() {
       <section className="py-12 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-3xl font-bold text-gray-900">Trusted eNotarization features</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Advanced Online Notary Service Features</h2>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              Everything needed to run compliant and efficient notarizations remotely.
+              Everything needed for secure, compliant remote online notarization (RON) with AI-powered document analysis.
             </p>
           </div>
 
@@ -284,12 +283,80 @@ export default function ENotarization() {
         </div>
       </section>
 
+      {/* ONLINE NOTARY SERVICES FAQ SECTION */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900">Online Notary Services FAQ</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Common questions about remote online notarization (RON) and our AI-powered digital notary platform.
+            </p>
+          </div>
+
+          <div className="space-y-8">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                What is Remote Online Notarization (RON)?
+              </h3>
+              <p className="text-gray-600">
+                Remote Online Notarization (RON) allows you to get documents notarized online through a secure video call with a licensed notary. It's legally valid, fully compliant with state regulations, and eliminates the need for in-person meetings.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Are online notarizations legally binding in all states?
+              </h3>
+              <p className="text-gray-600">
+                Yes, online notarizations performed through SpaceSign are legally binding and accepted in all 50 states. Our RON platform complies with state-specific requirements and provides tamper-evident digital records with full audit trails.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                How does AI enhance the online notarization process?
+              </h3>
+              <p className="text-gray-600">
+                SpaceSign AI analyzes documents before notarization to identify required signatures, detect potential issues, and ensure all necessary elements are present. This reduces delays and ensures a smooth notarization process.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                What types of documents can be notarized online?
+              </h3>
+              <p className="text-gray-600">
+                Most documents can be notarized online including power of attorney forms, real estate documents, legal affidavits, business contracts, loan documents, and personal agreements. Some states may have restrictions on specific document types like wills.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                How long does an online notarization session take?
+              </h3>
+              <p className="text-gray-600">
+                Most online notarization sessions take 5-15 minutes to complete. The process includes identity verification, document review with the notary, signing, and receiving your notarized documents instantly.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Is online notarization secure and private?
+              </h3>
+              <p className="text-gray-600">
+                Absolutely. SpaceSign uses bank-level encryption, secure video technology, and tamper-evident digital seals. All notarization sessions are recorded and stored securely for compliance, and your personal information is protected with enterprise-grade security.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* INTEGRATIONS */}
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-3xl font-bold text-gray-900">Integrations & trust</h2>
-            <p className="mt-2 text-gray-600 max-w-2xl mx-auto">Connect notarizations to your existing systems for secure storage and workflows.</p>
+            <h2 className="text-3xl font-bold text-gray-900">Trusted Online Notary Platform with Seamless Integrations</h2>
+            <p className="mt-2 text-gray-600 max-w-2xl mx-auto">Connect our online notary services to your existing business systems for streamlined document workflows.</p>
           </div>
 
           <Integrations />
@@ -302,8 +369,8 @@ export default function ENotarization() {
           <div className="rounded-2xl bg-gradient-to-r from-red-600 to-pink-600 text-white p-8 shadow-2xl">
             <div className="grid gap-6 md:grid-cols-2 items-center">
               <div>
-                <h3 className="text-2xl font-bold">Ready to notarize remotely with confidence?</h3>
-                <p className="mt-2 text-white/90">Start a free trial or pick a plan — get legal-grade notarizations fast and secure.</p>
+                <h3 className="text-2xl font-bold">Ready to experience AI-powered online notary services?</h3>
+                <p className="mt-2 text-white/90">Join thousands using SpaceSign's remote online notarization platform. Get documents notarized by licensed notaries 24/7 with full legal validity.</p>
               </div>
 
               <div className="flex items-center justify-end gap-3">
@@ -313,14 +380,14 @@ export default function ENotarization() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-white/10 border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition"
                 >
-                  Start for Free
+                  Start Notarization
                 </Link>
 
                 <Link
                   href="/pricing"
                   className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-red-600 hover:scale-[1.02] transition-transform"
                 >
-                  View Pricing
+                  View Pricing Plans
                 </Link>
               </div>
             </div>
