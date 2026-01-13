@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Intelligent Agreement Management | Space Sign',
-  description: 'Discover Space Sign's intelligent agreement management solutions for streamlined contract lifecycle management and enhanced document workflows.',
+  description: `'Discover Space Sign's intelligent agreement management solutions for streamlined contract lifecycle management and enhanced document workflows.'`,
   alternates: {
     canonical: '/products/iam',
   },
