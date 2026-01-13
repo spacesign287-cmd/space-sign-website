@@ -1,4 +1,4 @@
-import IntelligentAgreementManagement from '@/components/chinese/intelligentAgreementManagement';
+import IntelligentAgreementManagement from '@/components/german/intelligentAgreementManagement';
 
 export const metadata = {
     title: 'Intelligentes Vertragsmanagement | Space Sign',

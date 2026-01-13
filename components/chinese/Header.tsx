@@ -3,6 +3,7 @@
 import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles } from 'lucide-react';
 
 
@@ -54,6 +55,7 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
 };
 
 export default function ChineseHeader() {
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [showIndustries, setShowIndustries] = useState(false);
@@ -66,6 +68,14 @@ export default function ChineseHeader() {
   const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
   const PRICING_PATH = '/chinese/pricing';
   const BOOK_DEMO_PATH = '/chinese/request-a-demo';
+
+  // Helper function to check if a path is active
+  const isActivePath = (href: string) => {
+    if (!pathname) return false;
+    if (pathname === href) return true;
+    if (href !== '/' && href !== '/chinese' && pathname.startsWith(href)) return true;
+    return false;
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -262,27 +272,30 @@ export default function ChineseHeader() {
                         {/* Right: items for active category */}
                         <div className="flex-1 p-6 bg-white">
                           <div className="grid grid-cols-2 gap-x-6 gap-y-4">
-                            {productsMenuItems[activeProductCategory]?.map((item: MenuItem) => (
+                            {productsMenuItems[activeProductCategory]?.map((item: MenuItem) => {
+                              const isActive = isActivePath(item.href);
+                              return (
                               <Link
                                 key={item.name}
                                 href={item.href}
-                                className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 hover:border transition-colors"
+                                className={`group flex items-start gap-4 p-3 rounded-lg transition-colors ${isActive ? 'bg-violet-100 border-l-4 border-violet-600' : 'hover:bg-blue-100/75 hover:border'}`}
                                 onClick={() => {
                                   setShowProducts(false);
                                   setHoveredProducts(false);
                                 }}
                               >
                                 {item.icon && (
-                                  <item.icon className="w-5 h-5 text-gray-500 group-hover:bg-violet-50 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
+                                  <item.icon className={`w-5 h-5 flex-shrink-0 mt-0.5 ${isActive ? 'text-violet-600' : 'text-gray-500 group-hover:text-violet-600'}`} />
                                 )}
                                 <div>
-                                  <p className="text-sm font-semibold text-gray-900">{item.name}</p>
+                                  <p className={`text-sm font-semibold ${isActive ? 'text-violet-700' : 'text-gray-900'}`}>{item.name}</p>
                                   {item.description && (
-                                    <p className="text-xs text-gray-500 mt-1 leading-snug">{item.description}</p>
+                                    <p className={`text-xs mt-1 leading-snug ${isActive ? 'text-violet-600' : 'text-gray-500'}`}>{item.description}</p>
                                   )}
                                 </div>
                               </Link>
-                            ))}
+                              );
+                            })}
                           </div>
                         </div>
                       </div>
@@ -326,27 +339,30 @@ export default function ChineseHeader() {
                     >
                       <div className="p-6">
                         <div className="grid grid-cols-4 gap-x-6 gap-y-2 max-h-[500px] overflow-y-auto">
-                          {industriesItems.map((item) => (
+                          {industriesItems.map((item) => {
+                            const isActive = isActivePath(item.href);
+                            return (
                             <Link
                               key={item.name}
                               href={item.href}
-                              className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 hover:border transition-colors cursor-pointer"
+                              className={`group flex items-start gap-4 p-3 rounded-lg transition-colors cursor-pointer ${isActive ? 'bg-violet-100 border-l-4 border-violet-600' : 'hover:bg-blue-100/75 hover:border'}`}
                               onClick={() => {
                                 setShowIndustries(false);
                                 setHoveredIndustries(false);
                               }}
                             >
                               {item.icon && (
-                                <item.icon className="w-5 h-5 text-gray-500 group-hover:bg-violet-50 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
+                                <item.icon className={`w-5 h-5 flex-shrink-0 mt-0.5 ${isActive ? 'text-violet-600' : 'text-gray-500 group-hover:text-violet-600'}`} />
                               )}
                               <div>
-                                <p className="text-sm font-semibold text-gray-900">{item.name}</p>
+                                <p className={`text-sm font-semibold ${isActive ? 'text-violet-700' : 'text-gray-900'}`}>{item.name}</p>
                                 {item.description && (
-                                  <p className="text-xs text-gray-500 mt-1 leading-snug">{item.description}</p>
+                                  <p className={`text-xs mt-1 leading-snug ${isActive ? 'text-violet-600' : 'text-gray-500'}`}>{item.description}</p>
                                 )}
                               </div>
                             </Link>
-                          ))}
+                            );
+                          })}
                         </div>
                       </div>
                     </div>

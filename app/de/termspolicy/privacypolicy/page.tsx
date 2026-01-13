@@ -1,4 +1,4 @@
-import PrivacyPolicy from '@/components/chinese/PrivacyPolicy';
+import PrivacyPolicy from '@/components/german/PrivacyPolicy';
 
 export const metadata = {
     title: 'Datenschutzerklärung | Space Sign',

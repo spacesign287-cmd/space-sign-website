@@ -1,4 +1,4 @@
-import TermsAndConditions from '@/components/chinese/TermsAndConditions';
+import TermsAndConditions from '@/components/german/TermsAndConditions';
 
 export const metadata = {
     title: 'Nutzungsbedingungen | Space Sign',

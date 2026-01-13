@@ -1,4 +1,4 @@
-import Careers from '@/components/chinese/careers';
+import Careers from '@/components/german/careers';
 
 export const metadata = {
     title: 'Karriere | Space Sign',

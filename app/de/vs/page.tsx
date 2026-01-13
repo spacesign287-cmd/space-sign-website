@@ -1,4 +1,4 @@
-import Comparison from '@/components/chinese/comparison';
+import Comparison from '@/components/german/comparison';
 
 export const metadata = {
     title: 'E-Signatur-Vergleich | Space Sign',

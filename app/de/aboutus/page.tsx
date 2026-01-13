@@ -1,4 +1,4 @@
-import AboutUs from '@/components/chinese/aboutUs';
+import AboutUs from '@/components/german/aboutUs';
 
 export const metadata = {
     title: 'Über uns | Space Sign',
