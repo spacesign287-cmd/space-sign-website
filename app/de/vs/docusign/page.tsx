@@ -1,4 +1,4 @@
-import DocuSignComparison from '@/components/chinese/DocuSignComparison';
+import DocuSignComparison from '@/components/german/DocuSignComparison';
 
 export const metadata = {
     title: 'Space Sign vs DocuSign | Space Sign',

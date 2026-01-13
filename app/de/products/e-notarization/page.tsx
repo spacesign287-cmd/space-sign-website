@@ -1,4 +1,4 @@
-import ENotarization from '@/components/chinese/eNotarization';
+import ENotarization from '@/components/german/eNotarization';
 
 export const metadata = {
     title: 'E-Notarisierung | Space Sign',

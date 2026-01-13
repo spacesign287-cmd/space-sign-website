@@ -1,4 +1,4 @@
-import AIDocumentIntelligence from '@/components/chinese/AIDocumentIntelligence';
+import AIDocumentIntelligence from '@/components/german/AIDocumentIntelligence';
 
 export const metadata = {
     title: 'KI-Dokumentenintelligenz | Space Sign',

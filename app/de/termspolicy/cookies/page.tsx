@@ -1,4 +1,4 @@
-import CookiesPolicy from '@/components/chinese/cookies';
+import CookiesPolicy from '@/components/german/cookies';
 
 export const metadata = {
     title: 'Cookie-Richtlinie | Space Sign',

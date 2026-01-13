@@ -1,4 +1,4 @@
-import DemoRequestForm from '@/components/chinese/DemoRequestForm';
+import DemoRequestForm from '@/components/german/DemoRequestForm';
 
 export const metadata = {
     title: 'Demo anfordern | Space Sign',

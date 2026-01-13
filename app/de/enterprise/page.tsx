@@ -1,4 +1,4 @@
-import EnterprisePage from '@/components/chinese/EnterprisePage';
+import EnterprisePage from '@/components/german/EnterprisePage';
 
 export const metadata = {
     title: 'Enterprise | Space Sign',
