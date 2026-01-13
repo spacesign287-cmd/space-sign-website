@@ -1,5 +1,6 @@
 // import BlogPost from "@/components/BlogPost";
 import BlogPost from '@/components/BlogPost';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 // This would typically come from a CMS or database
@@ -7806,22 +7807,26 @@ export default async function BlogPostPage({ params }: Props) {
 
   if (!post) {
     return (
-      <main className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-4xl font-bold text-gray-900 mb-4">Post Not Found</h1>
-          <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
-          <a href="/blog" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
-            Back to Blog
-          </a>
-        </div>
-      </main>
+      <EnglishWrapper>
+        <main className="min-h-screen bg-gray-50 flex items-center justify-center">
+          <div className="text-center">
+            <h1 className="text-4xl font-bold text-gray-900 mb-4">Post Not Found</h1>
+            <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
+            <a href="/blog" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
+              Back to Blog
+            </a>
+          </div>
+        </main>
+      </EnglishWrapper>
     );
   }
 
   return (
-    <main className="min-h-screen bg-white">
-      <BlogPost post={post} slug={slug} />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen bg-white">
+        <BlogPost post={post} slug={slug} />
+      </main>
+    </EnglishWrapper>
   );
 }
 

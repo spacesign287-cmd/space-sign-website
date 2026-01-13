@@ -1,4 +1,5 @@
 import DemoRequest from '@/components/DemoRequestForm';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -12,9 +13,11 @@ export const metadata: Metadata = {
 
 export default function RequestDemoPage() {
   return (
-    // We use grid-pattern-bg just like your homepage and pricing page
-    <main className="min-h-screen grid-pattern-bg">
-      <DemoRequest />
-    </main>
+    <EnglishWrapper>
+      {/* We use grid-pattern-bg just like your homepage and pricing page */}
+      <main className="min-h-screen grid-pattern-bg">
+        <DemoRequest />
+      </main>
+    </EnglishWrapper>
   );
 }

@@ -1,4 +1,5 @@
 import Defense from '@/components/Defense';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -12,8 +13,10 @@ export const metadata: Metadata = {
 
 export default function DefensePage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <Defense />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <Defense />
+      </main>
+    </EnglishWrapper>
   );
 }

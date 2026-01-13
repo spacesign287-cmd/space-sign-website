@@ -1,5 +1,6 @@
 
 import TermsAndConditions from "@/components/TermsAndConditions";
+import EnglishWrapper from '@/components/EnglishWrapper';
 
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
@@ -13,8 +14,10 @@ export default function TermsPage() {
 
 
   return (
-    <main className="min-h-screen grid-pattern-bg">
-        <TermsAndConditions />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+          <TermsAndConditions />
+      </main>
+    </EnglishWrapper>
   );
 }

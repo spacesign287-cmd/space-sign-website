@@ -55,24 +55,23 @@ export default function Hero() {
 
             {/* Sub Heading */}
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 leading-snug mt-4">
-              E-Signatures That Think.
+              AI Contract Analysis & Electronic Signatures.
               <br />
-              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">AI That Acts.</span>
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Document Intelligence That Works.</span>
             </h2>
 
             <p className="max-w-xl text-lg leading-relaxed text-gray-600 mt-2">
-              Auto-tag signature fields. Chat with your documents. Analyze contracts instantly. 
-              The only e-signature platform that's, 
-              <span className="font-semibold text-gray-900">fully self-hostable</span>, and 
-              <span className="font-semibold text-gray-900">powered by AI</span>—with zero vendor lock-in.
+              The only AI-powered contract analysis and digital signature platform with intelligent document chat, automated risk detection, and secure electronic signing. 
+              <span className="font-semibold text-gray-900">Fully self-hostable</span> with 
+              <span className="font-semibold text-gray-900">zero vendor lock-in</span>.
             </p>
 
             {/* Feature Pills */}
             <div className="flex flex-wrap gap-3 pt-4">
               {[
-                { icon: Zap, text: "AI Auto-Tagging", color: "text-purple-600" },
-                { icon: FileCheck, text: "Document Chat & Analysis", color: "text-blue-600" },
-                { icon: Shield, text: "Self-Host Anywhere", color: "text-green-600" },
+                { icon: Zap, text: "AI Contract Analysis", color: "text-purple-600" },
+                { icon: FileCheck, text: "Document Intelligence & Chat", color: "text-blue-600" },
+                { icon: Shield, text: "Secure Digital Signatures", color: "text-green-600" },
               ].map((f, i) => (
                 <div
                   key={i}

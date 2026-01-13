@@ -20,30 +20,30 @@ export default function ESignature() {
   const features = [
     {
       icon: Signature,
-      title: 'Handwritten Signature Generator & PDF Signing',
+      title: 'AI-Powered Electronic Signature Platform',
       description:
-        'Create digital signatures online with our advanced handwritten signature generator. Draw signatures and sign PDFs instantly — legally valid and audit-ready across all devices.',
+        'Advanced electronic signature software with AI contract analysis. Create legally binding digital signatures while analyzing document risks, extracting clauses, and ensuring compliance across all business workflows.',
       color: 'from-purple-600 to-indigo-600',
     },
     {
       icon: Lock,
-      title: 'Enterprise-grade security',
+      title: 'Secure Digital Signature Solution',
       description:
-        'Encryption, tamper-evident audit trails, and advanced signer authentication to protect every agreement.',
+        'Enterprise-grade electronic signature security with end-to-end encryption, tamper-evident audit trails, and advanced signer authentication. HIPAA, SOC 2, and eIDAS compliant.',
       color: 'from-sky-600 to-blue-700',
     },
     {
       icon: Zap,
-      title: 'Automate approval workflows',
+      title: 'Automated Electronic Signature Workflow',
       description:
-        'Create conditional routing, reminders, and automated steps so agreements move faster with less manual work.',
+        'Streamline your electronic signature process with automated routing, conditional approvals, and smart reminders. Reduce document turnaround time by up to 80%.',
       color: 'from-emerald-500 to-teal-500',
     },
     {
       icon: FileText,
-      title: 'Templates & bulk sends',
+      title: 'Bulk Electronic Signature & Templates',
       description:
-        'Save templates for repeatable agreements and send to many recipients with a single action.',
+        'Send electronic signature requests to multiple recipients simultaneously. Save reusable templates for common agreements and scale your document workflow efficiently.',
       color: 'from-pink-500 to-rose-500',
     },
   ];
@@ -80,16 +80,16 @@ export default function ESignature() {
               <div className="inline-flex items-center gap-2 rounded-full bg-purple-100 px-3 py-1.5 mb-4">
                 <Signature className="h-4 w-4 text-purple-700" />
                 <span className="text-xs font-bold text-purple-700 uppercase tracking-wide">
-                  SpaceSign eSignature
+                  Electronic Signature Software
                 </span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
-                e-Signature & PDF Signing Software | SpaceSign
+                Electronic Signature Software with AI Contract Analysis
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
-                Create digital signatures with our advanced handwritten signature generator. Draw signatures and sign PDFs online instantly. Legal electronic signatures for modern businesses — fast, secure, and fully auditable.
+                Leading electronic signature software with AI-powered contract intelligence. Create secure, legally binding digital signatures, analyze documents with AI, and streamline your workflow. Perfect for businesses requiring both e-signature and contract analysis capabilities.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -250,9 +250,9 @@ export default function ESignature() {
       <section className="py-12 bg-gray-50">
         <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-2xl font-bold text-gray-900">How eSignature works</h2>
+            <h2 className="text-2xl font-bold text-gray-900">How Electronic Signature Software Works</h2>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              Simple steps to go from draft to signed agreement.
+              Simple steps to create legally binding electronic signatures with AI contract analysis.
             </p>
           </div>
 
@@ -293,13 +293,72 @@ export default function ESignature() {
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-3xl font-bold text-gray-900">Trusted by teams and integrated with your tools</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Trusted Electronic Signature Platform with Seamless Integrations</h2>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              Connect SpaceSign to the apps you already use to keep data flowing smoothly.
+              Connect SpaceSign's electronic signature software to your existing business tools and workflow systems.
             </p>
           </div>
 
           <Integrations />
+        </div>
+      </section>
+
+      {/* ELECTRONIC SIGNATURE FAQ SECTION */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900">Electronic Signature Software FAQ</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Common questions about our AI-powered electronic signature platform and digital document signing.
+            </p>
+          </div>
+
+          <div className="space-y-8">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                What makes SpaceSign different from other electronic signature software?
+              </h3>
+              <p className="text-gray-600">
+                SpaceSign combines AI-powered contract analysis with secure electronic signatures. Unlike traditional e-signature platforms, we offer document chat, risk detection, clause extraction, and intelligent contract insights alongside legally binding digital signatures.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Are SpaceSign electronic signatures legally binding?
+              </h3>
+              <p className="text-gray-600">
+                Yes, our electronic signatures are legally binding and compliant with global regulations including eIDAS (EU), ESIGN Act (US), UETA, and PIPEDA (Canada). All signatures include tamper-evident seals and comprehensive audit trails for legal validity.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Can I integrate SpaceSign with my existing business software?
+              </h3>
+              <p className="text-gray-600">
+                Absolutely. SpaceSign offers API integration and connects with popular CRM systems, document management platforms, and business workflow tools. Our flexible integration options ensure seamless adoption into your existing processes.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Is the electronic signature software HIPAA and SOC 2 compliant?
+              </h3>
+              <p className="text-gray-600">
+                Yes, SpaceSign meets enterprise-grade security standards including HIPAA compliance for healthcare organizations and SOC 2 certification. We use end-to-end encryption, secure data storage, and maintain strict access controls to protect sensitive documents.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                How does bulk electronic signature functionality work?
+              </h3>
+              <p className="text-gray-600">
+                Our bulk electronic signature feature allows you to send the same document to multiple recipients simultaneously or send different documents to multiple signers with a single action. Perfect for HR onboarding, vendor agreements, and mass contract distribution.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -309,10 +368,9 @@ export default function ESignature() {
           <div className="rounded-2xl bg-gradient-to-r from-red-600 to-pink-600 text-white p-8 shadow-2xl">
             <div className="grid gap-6 md:grid-cols-2 items-center">
               <div>
-                <h3 className="text-2xl font-bold">Ready to modernize how you sign agreements?</h3>
+                <h3 className="text-2xl font-bold">Ready to experience AI-powered electronic signatures?</h3>
                 <p className="mt-2 text-white/90">
-                  Start a free trial or explore plans built for teams of all sizes. Move faster, save money,
-                  and keep agreements secure and compliant.
+                  Join thousands of businesses using SpaceSign's electronic signature software. Start your free trial today and discover the power of AI contract analysis combined with secure digital signing.
                 </p>
               </div>
 
@@ -323,14 +381,14 @@ export default function ESignature() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-white/10 border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition"
                 >
-                  Start for Free
+                  Start Free Trial
                 </Link>
 
                 <Link
                   href="/pricing"
                   className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-red-600 hover:scale-[1.02] transition-transform"
                 >
-                  View Pricing
+                  View Pricing Plans
                 </Link>
               </div>
             </div>

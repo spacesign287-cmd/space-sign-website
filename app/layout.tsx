@@ -23,23 +23,31 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://space-sign.ai'), 
   title: {
-    default: 'Space Sign - Digital E-Signature Platform | Secure Electronic Signatures',
-    template: '%s | Space Sign'
+    default: 'SpaceSign - AI Contract Analysis & Electronic Signature Platform',
+    template: '%s | SpaceSign'
   },
-  description: 'Space Sign is an AI contract analysis and e-signature platform for digital agreements—not a physical signage company. Detect risk, surface clause insights, and sign securely in one workspace.',
+  description: 'AI-powered contract intelligence and digital signature platform. Analyze documents with AI, detect risks, extract clauses, and sign securely. Free trial for SMBs & enterprises.',
   keywords: [
-    'e-signature',
-    'digital signature',
-    'electronic signature',
-    'document signing',
-    'online signature',
+    // Primary AI + e-signature keywords
+    'AI contract analysis software',
+    'electronic signature platform',
+    'digital signature software', 
+    'contract management system',
+    'document automation tool',
+    'AI document intelligence',
+    'contract risk detection',
+    'clause extraction software',
+    // Brand terms
+    'SpaceSign',
     'Space Sign',
-    'secure signing',
-    'digital signing platform',
-    'esign software',
-    'contract signing',
-    'paperless signing',
-    'remote signing'
+    'Space Sign AI',
+    // Secondary keywords
+    'secure online signatures',
+    'digital contract signing',
+    'AI contract review',
+    'document chat AI',
+    'automated document workflow',
+    'contract intelligence platform',
   ],
   authors: [{ name: 'Space AI' }],
   creator: 'Space Sign',
@@ -140,17 +148,58 @@ export default function RootLayout({
         <Script id="spacesign-ld" type="application/ld+json" strategy="afterInteractive">
           {JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'Organization',
-            name: 'Space Sign',
+            '@type': ['Organization', 'SoftwareApplication'],
+            name: 'SpaceSign',
+            alternateName: 'Space Sign AI',
             url: 'https://space-sign.ai',
             legalName: 'Space Sign Inc.',
             logo: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
             description:
-              'Space Sign is an AI contract intelligence and e-signature SaaS platform that delivers document chat, risk detection, and unlimited signing for SMBs and agencies.',
+              'AI-powered contract analysis and electronic signature platform that delivers document chat, risk detection, clause insights, and unlimited signing for SMBs and enterprises.',
             sameAs: [
               'https://space-sign.ai/aboutus',
               'https://sign.spaceaiapp.com',
             ],
+            applicationCategory: ['BusinessApplication', 'ProductivityApplication'],
+            operatingSystem: 'Web-based',
+            softwareVersion: '2025.12',
+            releaseDate: '2024-01-01',
+            author: {
+              '@type': 'Organization',
+              name: 'Space AI Inc.',
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'Space AI Inc.',
+            },
+            featureList: [
+              'AI Contract Analysis',
+              'Electronic Signature',
+              'Document Chat AI',
+              'Risk Assessment & Detection',
+              'Clause Extraction & Insights',
+              'Search Result Highlighting',
+              'Contract Intelligence',
+              'Digital Document Workflow',
+              'Secure Online Signing',
+              'Automated Document Processing',
+            ],
+            keywords: 'AI contract analysis, electronic signature platform, digital signature software, contract management, document automation, AI document intelligence',
+            aggregateRating: {
+              '@type': 'AggregateRating',
+              ratingValue: '4.8',
+              bestRating: '5',
+              ratingCount: '150',
+            },
+            offers: {
+              '@type': 'Offer',
+              price: '0',
+              priceCurrency: 'USD',
+              priceValidUntil: '2025-12-31',
+              availability: 'https://schema.org/InStock',
+              url: 'https://space-sign.ai/pricing',
+              description: 'Free trial available with premium plans starting at affordable rates',
+            },
             contactPoint: [
               {
                 '@type': 'ContactPoint',
@@ -158,31 +207,32 @@ export default function RootLayout({
                 email: 'info@spaceaiapp.com',
                 telephone: '+65 8611 1900',
                 areaServed: 'Global',
+                availableLanguage: ['en', 'zh', 'ja'],
+              },
+              {
+                '@type': 'ContactPoint',
+                contactType: 'customer service',
+                email: 'support@spaceaiapp.com',
+                areaServed: 'Global',
                 availableLanguage: ['en'],
               },
             ],
             brand: {
+              '@type': 'Brand',
+              name: 'SpaceSign',
+              logo: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+            },
+            mainEntity: {
               '@type': 'SoftwareApplication',
-              name: 'Space Sign',
-              applicationCategory: 'BusinessApplication',
+              name: 'SpaceSign AI Platform',
+              applicationCategory: 'Contract Management Software',
               operatingSystem: 'Web',
-              softwareVersion: '2025.12',
-              featureList: [
-                'AI Document Chat',
-                'Risk Assessment',
-                'Clause Extraction',
-                'Search Result Highlighting',
-              ],
-              offers: {
-                '@type': 'Offer',
-                price: '0',
-                priceCurrency: 'USD',
-                url: 'https://space-sign.ai/pricing',
-              },
-              description:
-                'Space Sign combines AI analysis and e-signatures so teams can surface redlines, understand indemnification, and sign with confidence.',
+              description: 'AI-powered contract intelligence and electronic signature platform combining document chat, risk assessment, and secure digital signing.',
               url: 'https://space-sign.ai',
               image: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+              downloadUrl: 'https://space-sign.ai',
+              softwareRequirements: 'Web Browser',
+              permissions: 'Document Management, Electronic Signatures',
             },
           })}
         </Script>
@@ -196,11 +246,9 @@ export default function RootLayout({
 />
       <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
           <Providers>
-            <Header />
             <div>{children}</div>
             <SpaceSignCopilot/>
             <WhatsAppButton/>
-            <Footer />
           </Providers>
         </CopilotKit>
       </body>

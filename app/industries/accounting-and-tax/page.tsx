@@ -1,5 +1,6 @@
 
 import AccountingTax from '@/components/AccountingTaxSection';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -13,8 +14,10 @@ export const metadata: Metadata = {
 
 export default function AccountingTaxPage() {
   return (
-    <main className="min-h-screen bg-white">
-      <AccountingTax/>
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen bg-white">
+        <AccountingTax/>
+      </main>
+    </EnglishWrapper>
   );
 }

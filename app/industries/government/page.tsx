@@ -1,5 +1,6 @@
 
 import Government from '@/components/government';
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -13,8 +14,10 @@ export const metadata: Metadata = {
 
 export default function GovernmentPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <Government />
-    </main>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <Government />
+      </main>
+    </EnglishWrapper>
   );
 }

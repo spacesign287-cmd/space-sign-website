@@ -2,6 +2,7 @@
 
 import type { Metadata } from 'next';
 import IndustriesList from '@/components/IndustriesList';
+import EnglishWrapper from '@/components/EnglishWrapper';
 
 // SEO Metadata for the page
 export const metadata: Metadata = {
@@ -155,31 +156,33 @@ const industriesItems = [
 
 export default function IndustriesPage() {
   return (
-    <main className="min-h-screen grid-pattern-bg">
-      <div className="container relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 pt-24 pb-12 md:pt-32 md:pb-20">
-        {/* Header */}
-        <div className="mx-auto mb-16 max-w-3xl text-center">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-purple-100 px-4 py-2">
-            <svg className="h-4 w-4 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-            </svg>
-            <span className="text-sm font-semibold text-purple-600">INDUSTRY SOLUTIONS</span>
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <div className="container relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 pt-24 pb-12 md:pt-32 md:pb-20">
+          {/* Header */}
+          <div className="mx-auto mb-16 max-w-3xl text-center">
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-purple-100 px-4 py-2">
+              <svg className="h-4 w-4 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+              <span className="text-sm font-semibold text-purple-600">INDUSTRY SOLUTIONS</span>
+            </div>
+            <h1 className="mb-4 text-4xl font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
+              Solutions for{' '}
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                Every Industry
+              </span>
+            </h1>
+            <p className="text-lg text-gray-600">
+              Space Sign is built to meet the unique challenges and compliance needs of your
+              sector. Discover how we can help you streamline agreements.
+            </p>
           </div>
-          <h1 className="mb-4 text-4xl font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
-            Solutions for{' '}
-            <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
-              Every Industry
-            </span>
-          </h1>
-          <p className="text-lg text-gray-600">
-            Space Sign is built to meet the unique challenges and compliance needs of your
-            sector. Discover how we can help you streamline agreements.
-          </p>
-        </div>
 
-        {/* Pass the simple data prop */}
-        <IndustriesList industries={industriesItems} />
-      </div>
-    </main>
+          {/* Pass the simple data prop */}
+          <IndustriesList industries={industriesItems} />
+        </div>
+      </main>
+    </EnglishWrapper>
   );
 }

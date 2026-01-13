@@ -1,4 +1,5 @@
 import Careers from "@/components/careers";
+import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -11,8 +12,10 @@ export const metadata: Metadata = {
 
 export default function CareersPage() {
      return (
-      <main className="min-h-screen grid-pattern-bg">
-        <Careers />
-      </main>
+      <EnglishWrapper>
+        <main className="min-h-screen grid-pattern-bg">
+          <Careers />
+        </main>
+      </EnglishWrapper>
     );
 }
