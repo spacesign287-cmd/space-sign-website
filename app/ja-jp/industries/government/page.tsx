@@ -1,4 +1,4 @@
-import Government from '@/components/chinese/Government';
+import Government from '@/components/chinese/government';
 
 export const metadata = {
     title: '政府機関の体験を再構築 | SpaceSign',

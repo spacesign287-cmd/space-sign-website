@@ -212,7 +212,7 @@ export default function ChineseENotarization() {
           '智能提醒缺失的签名字段。',
           '实时验证文档完整性。',
         ]}
-        align="right"
+        align="left"
       />
 
       {/* 集成 */}

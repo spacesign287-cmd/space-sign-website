@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Cookies from "@/components/chinese/Cookies";
+import Cookies from "@/components/chinese/cookies";
 
 export const metadata: Metadata = {
     title: "Cookieポリシー | SPACE‑SIGN",
