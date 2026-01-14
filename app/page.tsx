@@ -12,7 +12,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
   description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace. Free trial available for SMBs & enterprises.',
-  // Best practice: duplicate this for OpenGraph (social media)
+  
   openGraph: {
     title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
     description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace.',
