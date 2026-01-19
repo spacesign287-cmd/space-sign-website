@@ -57,7 +57,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
   const handleShare = (platform: 'twitter' | 'linkedin') => {
     const url = encodeURIComponent(window.location.href);
     const title = encodeURIComponent(post.title);
-    
+
     if (platform === 'twitter') {
       window.open(`https://twitter.com/intent/tweet?text=${title}&url=${url}`, '_blank');
     } else {
@@ -145,38 +145,38 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         {!post.image && (
           <div className="absolute inset-0 bg-gradient-to-br from-purple-900 via-purple-800 to-blue-900"></div>
         )}
-        
+
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0" style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
           }} />
         </div>
-        
-        <div className="container relative z-10 mx-auto max-w-4xl px-6">
+
+        <div className="container relative z-10 mx-auto max-w-6xl mt-10 px-6">
           {/* Back to blogs Link */}
-          <Link  
-            href="/blog" 
+          <Link
+            href="/blog"
             className="inline-flex items-center gap-2 pr-5 text-purple-200 hover:text-white transition-colors mb-8"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to Blog
           </Link>
-          
+
           {/* Category */}
           <span className={`inline-block px-3 py-1 rounded-full text-sm font-medium ${getCategoryColor(post.category)} mb-6`}>
             {post.category}
           </span>
-          
+
           {/* Title */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
             {post.title}
           </h1>
-          
+
           {/* Description */}
           <p className="text-xl text-purple-200 mb-8 leading-relaxed">
             {post.description}
           </p>
-          
+
           {/* Meta Info */}
           <div className="flex flex-wrap items-center gap-6 text-purple-200">
             <div className="flex items-center gap-3">
@@ -188,7 +188,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
                 <p className="text-sm text-purple-300">{post.authorRole}</p>
               </div>
             </div>
-            
+
             <div className="flex items-center gap-4 text-sm">
               <span className="flex items-center gap-1">
                 <Calendar className="h-4 w-4" />
@@ -204,13 +204,13 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
       </header>
 
       {/* Content */}
-      <div className="container mx-auto max-w-4xl px-6 py-12">
-        <div className="grid lg:grid-cols-[1fr_200px] gap-12">
+      <div className="container mx-auto max-w-6xl px-6 py-12">
+        <div className="grid lg:grid-cols-[1fr_240px] gap-12">
           {/* Main Content */}
           <div className="prose prose-lg max-w-none">
             {renderContent(post.content)}
           </div>
-          
+
           {/* Sidebar */}
           <aside className="hidden lg:block">
             <div className="sticky top-24 space-y-8">
@@ -244,7 +244,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
                   </button>
                 </div>
               </div>
-              
+
               {/* Tags */}
               <div className="bg-gray-50 rounded-xl p-5">
                 <h4 className="font-semibold text-gray-900 mb-4 flex items-center gap-2">
@@ -301,7 +301,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
             <BookOpen className="h-6 w-6" />
             Related Articles
           </h2>
-          
+
           <div className="grid md:grid-cols-3 gap-8">
             {relatedPosts.map((relatedPost) => (
               <Link key={relatedPost.slug} href={`/blog/${relatedPost.slug}`} className="group">
@@ -331,7 +331,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
               </Link>
             ))}
           </div>
-          
+
           <div className="text-center mt-12">
             <Link
               href="/blog"
