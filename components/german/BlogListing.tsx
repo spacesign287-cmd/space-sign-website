@@ -8,9 +8,9 @@ import { Search, Calendar, Clock, ArrowRight, Tag, TrendingUp, BookOpen, Zap, Sh
 const blogPosts = [
     {
         id: 1,
-        slug: 'why-open-source-e-signatures-matter',
-        title: 'Warum Open-Source E-Signaturen für Unternehmenssicherheit wichtig sind',
-        excerpt: 'Erfahren Sie, warum führende Unternehmen Open-Source E-Signatur-Plattformen gegenüber proprietären Lösungen wählen. Verstehen Sie Transparenz, Auditierbarkeit und echte Datensouveränität.',
+        slug: 'enterprise-security-esignatures',
+        title: 'Warum Enterprise-Sicherheit für E-Signaturen wichtig ist',
+        excerpt: 'Erfahren Sie, warum führende Unternehmen sichere E-Signatur-Plattformen mit Transparenz und Datensouveränität wählen.',
         category: 'Sicherheit',
         categoryColor: 'bg-red-100 text-red-700',
         author: 'Sarah Chen',
@@ -19,7 +19,7 @@ const blogPosts = [
         readTime: '8 Min. Lesezeit',
         image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80',
         featured: true,
-        tags: ['Open Source', 'Sicherheit', 'Enterprise', 'Compliance'],
+        tags: ['Sicherheit', 'Enterprise', 'Compliance', 'Datenschutz'],
         icon: Shield,
     },
     {
@@ -40,9 +40,9 @@ const blogPosts = [
     },
     {
         id: 3,
-        slug: 'self-hosting-guide-docker',
-        title: 'Vollständige Anleitung: Self-Hosting Ihrer E-Signatur-Plattform mit Docker',
-        excerpt: 'Schritt-für-Schritt-Tutorial zur Bereitstellung von Space Sign auf Ihrer eigenen Infrastruktur in weniger als 10 Minuten. Ideal für Organisationen, die vollständige Datenkontrolle und DSGVO-Compliance benötigen.',
+        slug: 'cloud-deployment-guide',
+        title: 'Vollständige Anleitung: Cloud-Bereitstellung Ihrer E-Signatur-Plattform',
+        excerpt: 'Schritt-für-Schritt-Tutorial zur Bereitstellung von Space Sign auf sicherer Cloud-Infrastruktur. Ideal für Organisationen, die Datenkontrolle und DSGVO-Compliance benötigen.',
         category: 'Tutorial',
         categoryColor: 'bg-blue-100 text-blue-700',
         author: 'Alex Kumar',
@@ -51,7 +51,7 @@ const blogPosts = [
         readTime: '15 Min. Lesezeit',
         image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
         featured: false,
-        tags: ['Self-Hosting', 'Docker', 'Tutorial', 'DevOps'],
+        tags: ['Cloud', 'Bereitstellung', 'Tutorial', 'DevOps'],
         icon: Database,
     },
     {
@@ -74,7 +74,7 @@ const blogPosts = [
         id: 5,
         slug: 'docusign-alternative-comparison',
         title: 'Space Sign vs DocuSign vs Adobe Sign: Vergleich 2026',
-        excerpt: 'Ehrlicher, detaillierter Vergleich der führenden E-Signatur-Plattformen. Erfahren Sie, wo Space Sign mit Open-Source-Transparenz, KI-Funktionen und Self-Hosting-Fähigkeiten glänzt.',
+        excerpt: 'Ehrlicher, detaillierter Vergleich der führenden E-Signatur-Plattformen. Erfahren Sie, wo Space Sign mit Enterprise-Sicherheit, KI-Funktionen und Cloud-Fähigkeiten glänzt.',
         category: 'Vergleich',
         categoryColor: 'bg-orange-100 text-orange-700',
         author: 'David Park',
@@ -219,8 +219,8 @@ export default function GermanBlogListing() {
                                 key={category.name}
                                 onClick={() => setSelectedCategory(category.name)}
                                 className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-300 ${selectedCategory === category.name
-                                        ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
-                                        : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
+                                    ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
+                                    : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
                                     }`}
                             >
                                 <category.icon className="h-4 w-4" />
@@ -449,7 +449,7 @@ export default function GermanBlogListing() {
                 <div className="container mx-auto max-w-7xl px-6">
                     <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Beliebte Themen</h2>
                     <div className="flex flex-wrap justify-center gap-3">
-                        {['E-Signatur', 'KI-Dokumentenanalyse', 'Self-Hosting', 'Compliance', 'API-Integration', 'HIPAA', 'eIDAS', 'DocuSign-Alternative', 'Open Source', 'Sicherheit', 'Vorlagen', 'Automatisierung', 'Bauwesen', 'Immobilien', 'Gesundheitswesen', 'LegalTech', 'Änderungsaufträge'].map((topic) => (
+                        {['E-Signatur', 'KI-Dokumentenanalyse', 'Cloud-Sicherheit', 'Compliance', 'API-Integration', 'HIPAA', 'eIDAS', 'DocuSign-Alternative', 'Enterprise-Sicherheit', 'Sicherheit', 'Vorlagen', 'Automatisierung', 'Bauwesen', 'Immobilien', 'Gesundheitswesen', 'LegalTech', 'Änderungsaufträge'].map((topic) => (
                             <button
                                 key={topic}
                                 onClick={() => setSearchQuery(topic)}

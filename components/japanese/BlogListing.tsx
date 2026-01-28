@@ -9,9 +9,9 @@ import { Search, Calendar, Clock, ArrowRight, Tag, TrendingUp, BookOpen, Zap, Sh
 const blogPosts = [
     {
         id: 1,
-        slug: 'why-open-source-e-signatures-matter',
-        title: 'オープンソース電子署名が企業セキュリティに重要な理由',
-        excerpt: 'なぜ先進企業がプロプライエタリソリューションではなくオープンソースの電子署名プラットフォームを選ぶのかを解説。透明性、監査可能性、真のデータ主権について学びましょう。',
+        slug: 'enterprise-security-esignatures',
+        title: 'エンタープライズセキュリティが電子署名に重要な理由',
+        excerpt: 'なぜ先進企業が透明性とデータ主権を備えた安全な電子署名プラットフォームを選ぶのかを解説。',
         category: 'セキュリティ',
         categoryColor: 'bg-red-100 text-red-700',
         author: 'Sarah Chen',
@@ -20,7 +20,7 @@ const blogPosts = [
         readTime: '8分で読める',
         image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80',
         featured: true,
-        tags: ['オープンソース', 'セキュリティ', 'エンタープライズ', 'コンプライアンス'],
+        tags: ['セキュリティ', 'エンタープライズ', 'コンプライアンス', 'データ保護'],
         icon: Shield,
     },
     {
@@ -41,9 +41,9 @@ const blogPosts = [
     },
     {
         id: 3,
-        slug: 'self-hosting-guide-docker',
-        title: '完全ガイド：Dockerで電子署名プラットフォームをセルフホスト',
-        excerpt: '10分以内に自社インフラにSpace Signをデプロイするステップバイステップチュートリアル。完全なデータ制御とGDPRコンプライアンスが必要な組織に最適。',
+        slug: 'cloud-deployment-guide',
+        title: '完全ガイド：クラウドで電子署名プラットフォームをデプロイ',
+        excerpt: 'セキュアなクラウドインフラにSpace Signをデプロイするステップバイステップチュートリアル。データ制御とGDPRコンプライアンスが必要な組織に最適。',
         category: 'チュートリアル',
         categoryColor: 'bg-blue-100 text-blue-700',
         author: 'Alex Kumar',
@@ -52,7 +52,7 @@ const blogPosts = [
         readTime: '15分で読める',
         image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
         featured: false,
-        tags: ['セルフホスト', 'Docker', 'チュートリアル', 'DevOps'],
+        tags: ['クラウド', 'デプロイ', 'チュートリアル', 'DevOps'],
         icon: Database,
     },
     {
@@ -75,7 +75,7 @@ const blogPosts = [
         id: 5,
         slug: 'docusign-alternative-comparison',
         title: 'Space Sign vs DocuSign vs Adobe Sign：2026年比較',
-        excerpt: 'トップ電子署名プラットフォームの正直で詳細な比較。オープンソースの透明性、AI機能、セルフホスト機能でSpace Signがどう優れているかをご覧ください。',
+        excerpt: 'トップ電子署名プラットフォームの正直で詳細な比較。エンタープライズセキュリティ、AI機能、クラウド機能でSpace Signがどう優れているかをご覧ください。',
         category: '比較',
         categoryColor: 'bg-orange-100 text-orange-700',
         author: 'David Park',
@@ -222,8 +222,8 @@ export default function JapaneseBlogListing() {
                                 key={category.name}
                                 onClick={() => setSelectedCategory(category.name)}
                                 className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-300 ${selectedCategory === category.name
-                                        ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
-                                        : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
+                                    ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
+                                    : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
                                     }`}
                             >
                                 <category.icon className="h-4 w-4" />
@@ -452,7 +452,7 @@ export default function JapaneseBlogListing() {
                 <div className="container mx-auto max-w-7xl px-6">
                     <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">人気のトピック</h2>
                     <div className="flex flex-wrap justify-center gap-3">
-                        {['電子署名', 'AIドキュメント分析', 'セルフホスト', 'コンプライアンス', 'API統合', 'HIPAA', 'eIDAS', 'DocuSign代替', 'オープンソース', 'セキュリティ', 'テンプレート', '自動化', '建設', '不動産', 'ヘルスケア', 'リーガルテック', '変更注文'].map((topic) => (
+                        {['電子署名', 'AIドキュメント分析', 'クラウドセキュリティ', 'コンプライアンス', 'API統合', 'HIPAA', 'eIDAS', 'DocuSign代替', 'エンタープライズセキュリティ', 'セキュリティ', 'テンプレート', '自動化', '建設', '不動産', 'ヘルスケア', 'リーガルテック', '変更注文'].map((topic) => (
                             <button
                                 key={topic}
                                 onClick={() => setSearchQuery(topic)}

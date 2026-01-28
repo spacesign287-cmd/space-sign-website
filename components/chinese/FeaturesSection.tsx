@@ -16,7 +16,7 @@ export default function ChineseFeatures() {
       icon: Cloud,
       title: '灵活的部署选项',
       description:
-        '选择您的设置方式以获得完全控制。从我们的开源仓库自托管，或利用我们完全托管的云解决方案。',
+        '利用我们完全托管的企业级云解决方案，获得完全控制和安全保障。',
       gradient: 'from-blue-50 to-blue-100/50',
       borderColor: 'border-blue-200/60',
       iconColor: 'text-blue-600',

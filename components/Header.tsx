@@ -48,8 +48,10 @@ const industriesItems: MenuItem[] = [
 
 const productsMenuItems: { [key: string]: MenuItem[] } = {
   Platform: [
-    { name: 'e-Signature', href: '/products/e-signature', icon: Signature, description: 'Send, sign and manage documents electronically with ease.' },
-    { name: 'e-Notarization', href: '/products/e-notarization', icon: Computer, description: 'Digitally notarize documents with convenience and security.' },
+    { name: 'Digital Signature Software', href: '/digital-signature-software', icon: Signature, description: 'Best digital signature software with AI-powered contract analysis.' },
+    { name: 'Electronic Signature Platform', href: '/electronic-signature-software', icon: Signature, description: 'Send, sign and manage documents electronically with ease.' },
+    { name: 'eSign PDF Tool', href: '/esign-pdf', icon: Signature, description: 'Free online PDF signing tool. Upload, sign, download in 30 seconds.' },
+    { name: 'Online Notary Services', href: '/online-notary-services', icon: Computer, description: 'Remote online notarization (RON) with licensed notaries 24/7.' },
     { name: 'Intelligent Agreement Management', href: '/products/iam', icon: TrendingUp, description: 'Optimize your agreement processes with AI-powered tools.' },
     { name: 'AI Document Intelligence', href: '/products/ai-document-intelligence', icon: Sparkles, description: 'Extract metadata, chat with docs, analyze clauses with PACE AI.' },
   ],
@@ -83,7 +85,12 @@ export default function Header() {
     // For paths that might have trailing slashes or sub-routes
     if (href !== '/' && pathname.startsWith(href)) return true;
     // Special case for e-signature (multiple URLs point to same page)
-    if (href === '/products/e-signature' && pathname === '/electronic-signature-software') return true;
+    if (href === '/products/e-signature' && (pathname === '/electronic-signature-software' || pathname === '/digital-signature-software')) return true;
+    if (href === '/electronic-signature-software' && pathname === '/digital-signature-software') return true;
+    if (href === '/digital-signature-software' && pathname === '/electronic-signature-software') return true;
+    // Special case for notary services
+    if (href === '/products/e-notarization' && pathname === '/online-notary-services') return true;
+    if (href === '/online-notary-services' && pathname === '/products/e-notarization') return true;
     return false;
   };
 

@@ -62,8 +62,8 @@ export default function Footer() {
                   <Link href="/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
                     e-Signature
                   </Link>
-                  <Link href="/digital-signature-software" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Digital Signature Software
+                  <Link href="/esign-pdf" className="text-sm text-white/50 transition-colors hover:text-white">
+                    eSign PDF Tool
                   </Link>
                   <Link href="/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
                     e-Notarization
@@ -109,25 +109,7 @@ export default function Footer() {
         {/* Legal section */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
           <p className="text-center text-xs text-white/40">
-            © 2025 SPACE-SIGN — Built with open-source software licensed under{' '}
-            <a
-              href="https://www.gnu.org/licenses/agpl-3.0.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white/60 underline transition-colors hover:text-white"
-            >
-              AGPL v3
-            </a>
-            . Source code available at{' '}
-            <a
-              href="https://github.com/pmspaceai7-wq/space-sign"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white/60 underline transition-colors hover:text-white"
-            >
-              GitHub
-            </a>
-            .
+            © 2025 SPACE-SIGN — Enterprise-Grade E-Signature Platform.
           </p>
         </div>
       </div>

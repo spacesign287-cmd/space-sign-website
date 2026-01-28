@@ -16,7 +16,7 @@ export default function Features() {
       icon: Cloud,
       title: 'Flexible Bereitstellungsoptionen',
       description:
-        'Wählen Sie Ihr Setup für maximale Kontrolle. Self-Hosting aus unserem Open-Source-Repository oder nutzen Sie unsere vollständig verwaltete Cloud-Lösung.',
+        'Erleben Sie ultimative Flexibilität mit unserer vollständig verwalteten, enterprise-tauglichen Cloud-Lösung für nahtlose Skalierbarkeit und Kontrolle.',
       gradient: 'from-blue-50 to-blue-100/50',
       borderColor: 'border-blue-200/60',
       iconColor: 'text-blue-600',

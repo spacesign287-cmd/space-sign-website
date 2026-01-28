@@ -122,25 +122,7 @@ export default function JapaneseFooter() {
                 {/* Legal section */}
                 <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
                     <p className="text-center text-xs text-white/40">
-                        © 2025 SPACE-SIGN — オープンソースソフトウェアで構築、{' '}
-                        <a
-                            href="https://www.gnu.org/licenses/agpl-3.0.html"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-white/60 underline transition-colors hover:text-white"
-                        >
-                            AGPL v3
-                        </a>
-                        ライセンス。ソースコードは{' '}
-                        <a
-                            href="https://github.com/pmspaceai7-wq/space-sign"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-white/60 underline transition-colors hover:text-white"
-                        >
-                            GitHub
-                        </a>
-                        で入手できます。
+                        © 2025 SPACE-SIGN — エンタープライズグレードの電子署名プラットフォーム
                     </p>
                 </div>
             </div>

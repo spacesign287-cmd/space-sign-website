@@ -23,8 +23,8 @@ interface BlogPostProps {
 // Related posts data (would come from CMS in production)
 const relatedPosts = [
   {
-    slug: 'self-hosting-guide-docker',
-    title: 'Complete Guide: Self-Host Your E-Signature Platform with Docker',
+    slug: 'cloud-deployment-guide',
+    title: 'Complete Guide: Deploying E-Signature Platform on Cloud',
     category: 'Tutorials',
     readTime: '15 min read',
     image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
@@ -275,7 +275,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
             Ready to Try Space Sign?
           </h2>
           <p className="text-lg text-purple-100 mb-8">
-            Experience the power of open-source, AI-powered e-signatures.
+            Experience the power of enterprise-grade, AI-powered e-signatures.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
