@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 
 const WhatsAppButton = () => {
-  const whatsappNumber = "+6586111900";
+  const whatsappNumber = "+17652713686";
   const queryMessage =
     "Hello! I am interested in your enterprise automation services.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
