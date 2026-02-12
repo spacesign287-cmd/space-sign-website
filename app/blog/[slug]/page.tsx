@@ -1,6 +1,8 @@
 // import BlogPost from "@/components/BlogPost";
 import BlogPost from '@/components/BlogPost';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnglishWrapper from '@/components/EnglishWrapper';
+import Script from 'next/script';
 import type { Metadata } from 'next';
 import { blogPostsData } from '../blogData';
 
@@ -60,9 +62,63 @@ export default async function BlogPostPage({ params }: Props) {
     );
   }
 
+  // Calculate word count for Article schema
+  const wordCount = post.content.split(/\s+/).filter(word => word.length > 0).length;
+
+  // Article JSON-LD schema
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.description,
+    "image": post.image || "https://space-sign.ai/images/spacesign-og-image.jpg",
+    "datePublished": post.date,
+    "dateModified": post.lastModified || post.date,
+    "author": {
+      "@type": "Person",
+      "name": post.author,
+      "jobTitle": post.authorRole
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SpaceSign",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://space-sign.ai/images/icononly_transparent_nobuffer.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://space-sign.ai/blog/${slug}`
+    },
+    "wordCount": wordCount,
+    "keywords": post.keywords.join(', '),
+    "articleSection": post.category,
+    "articleBody": post.content.substring(0, 500) + "..."
+  };
+
   return (
     <EnglishWrapper>
       <main className="min-h-screen bg-white">
+        {/* Breadcrumb Schema */}
+        <BreadcrumbSchema
+          items={[
+            { name: 'Home', url: 'https://space-sign.ai/' },
+            { name: 'Blog', url: 'https://space-sign.ai/blog' },
+            { name: post.title, url: `https://space-sign.ai/blog/${slug}` }
+          ]}
+        />
+
+        {/* Article Schema */}
+        <Script
+          id="article-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(articleSchema)
+          }}
+        />
+
         <BlogPost post={post} slug={slug} />
       </main>
     </EnglishWrapper>

@@ -7,6 +7,7 @@ import FAQ from '@/components/SpaceSignFAQ'
 import AILayerShowcase from '@/components/AILayerShowcase'
 import BrandFAQ from '@/components/BrandFAQ'
 import EnglishWrapper from '@/components/EnglishWrapper'
+import Script from 'next/script'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -140,6 +141,69 @@ export default function Home() {
             <FAQ/>
           </section>
         </section>
+
+        {/* FAQPage JSON-LD Schema */}
+        <Script
+          id="faq-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How secure is Space Sign for my documents?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Space Sign prioritizes top-tier security. We utilize end-to-end encryption for all documents and data, secure authentication protocols, and adhere to industry best practices to protect your information and ensure document integrity."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Space Sign comply with e-signature regulations?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Absolutely. Space Sign is designed to be compliant with major global e-signature laws and regulations, including ESIGN Act, UETA, and eIDAS, ensuring the legal validity and enforceability of your signed documents."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I integrate Space Sign with my existing business tools?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Space Sign is built for seamless integration into your tech stack. Connect with countless services via Zapier, build custom workflows using webhooks, or leverage our powerful and flexible API for bespoke solutions."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What happens if I need to cancel or modify a sent document?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "As a sender, you have full control. You can easily delete sent documents, invalidate signing links, and remove recipients if they haven't signed yet. Our platform ensures flexibility throughout the document lifecycle."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Space Sign suitable for both small businesses and enterprises?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Space Sign is designed for scalability. From solo entrepreneurs and small teams needing efficient e-signing to large enterprises requiring advanced integrations and compliance, our platform adapts to your needs."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What kind of support does Space Sign offer?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer comprehensive support including an extensive knowledge base, video tutorials, and direct support channels. For premium plans, dedicated account management and priority support are available."
+                  }
+                }
+              ]
+            })
+          }}
+        />
       </main>
     </EnglishWrapper>
   )

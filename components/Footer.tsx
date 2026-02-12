@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="container relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
         {/* Top section: brand + company */}
         <div className="mb-16 flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
-
+          
           {/* Left: brand/info/social */}
           <div className="max-w-md">
             <Link
@@ -28,7 +28,7 @@ export default function Footer() {
             </Link>
 
             <p className="mt-6 max-w-md text-sm text-white/60">
-              The most secure and user-friendly digital e-signature platform. Sign documents electronically with confidence.
+              Secure, AI-powered electronic signature software and digital contract analysis platform. Sign documents electronically with confidence and compliance.
             </p>
             <p className="mt-6 text-xs text-white/50">
               2500 MARCONI AVE, STE 101, SACRAMENTO, CA 95821
@@ -54,62 +54,80 @@ export default function Footer() {
           </div>
 
           {/* Right: company links */}
-          <div className="w-full md:flex-1">
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
-              <div>
-                <h2 className="text-m font-bold text-white/80">Products</h2>
-                <div className="mt-3 flex flex-col gap-3">
-                  <Link href="/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
-                    e-Signature
-                  </Link>
-                  <Link href="/esign-pdf" className="text-sm text-white/50 transition-colors hover:text-white">
-                    eSign PDF Tool
-                  </Link>
-                  <Link href="/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
-                    e-Notarization
-                  </Link>
-                  <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Intelligent Agreement Management
-                  </Link>
-                </div>
+           <div className="w-full md:flex-1">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+            <div>
+              <h2 className="text-m font-bold text-white/80">Products</h2>
+              <div className="mt-3 flex flex-col gap-3">
+                <Link href="/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
+                  e-Signature
+                </Link>
+                <Link href="/esign-pdf" className="text-sm text-white/50 transition-colors hover:text-white">
+                  eSign PDF Tool
+                </Link>
+                <Link href="/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
+                  e-Notarization
+                </Link>
+                <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
+                  Intelligent Agreement Management
+                </Link>
               </div>
-              <div>
-                <h2 className="text-m font-bold text-white/80">Company</h2>
-                <div className="mt-3 flex flex-col gap-3">
-                  <Link href="/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
-                    About Us
-                  </Link>
-                  <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Blog
-                  </Link>
-                  <Link href="/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Contact
-                  </Link>
-                  <Link href="/careers" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Careers
-                  </Link>
-                </div>
+            </div>
+            <div>
+              <h2 className="text-m font-bold text-white/80">Company</h2>
+              <div className="mt-3 flex flex-col gap-3">
+                <Link href="/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
+                  About Us
+                </Link>
+                <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
+                  Blog
+                </Link>
+                <Link href="/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
+                  Contact
+                </Link>
+                <Link href="/careers" className="text-sm text-white/50 transition-colors hover:text-white">
+                  Careers
+                </Link>
               </div>
             </div>
           </div>
         </div>
-        <div className="mt-3 flex justify-center items-center gap-4">
-          <Link href="/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
-            Terms of Service
+        </div>
+   <div className="mt-3 flex justify-center items-center gap-4">
+         <Link href="/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
+           Terms of Service
           </Link>
           <Link href="/termspolicy/privacypolicy" className="text-white/50 transition-colors hover:text-white">
-            Privacy Policy
+           Privacy Policy
           </Link>
           <Link href="/termspolicy/cookies" className="text-white/50 transition-colors hover:text-white">
-            Cookie Policy
-          </Link>
+          Cookie Policy
+         </Link>
         </div>
-
+        
 
         {/* Legal section */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
           <p className="text-center text-xs text-white/40">
-            © 2025 SPACE-SIGN — Enterprise-Grade E-Signature Platform.
+            © 2025 SPACE-SIGN — Built with open-source software licensed under{' '}
+            <a 
+              href="https://www.gnu.org/licenses/agpl-3.0.html" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/60 underline transition-colors hover:text-white"
+            >
+              AGPL v3
+            </a>
+            . Source code available at{' '}
+            <a 
+              href="https://github.com/pmspaceai7-wq/space-sign" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/60 underline transition-colors hover:text-white"
+            >
+              GitHub
+            </a>
+            .
           </p>
         </div>
       </div>

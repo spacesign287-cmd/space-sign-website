@@ -48,8 +48,7 @@ const industriesItems: MenuItem[] = [
 
 const productsMenuItems: { [key: string]: MenuItem[] } = {
   Platform: [
-    { name: 'Digital Signature Software', href: '/digital-signature-software', icon: Signature, description: 'Best digital signature software with AI-powered contract analysis.' },
-    { name: 'Electronic Signature Platform', href: '/electronic-signature-software', icon: Signature, description: 'Send, sign and manage documents electronically with ease.' },
+    { name: 'Electronic Signature Software', href: '/electronic-signature-software', icon: Signature, description: 'Best electronic signature software with AI-powered contract analysis.' },
     { name: 'eSign PDF Tool', href: '/esign-pdf', icon: Signature, description: 'Free online PDF signing tool. Upload, sign, download in 30 seconds.' },
     { name: 'Online Notary Services', href: '/online-notary-services', icon: Computer, description: 'Remote online notarization (RON) with licensed notaries 24/7.' },
     { name: 'Intelligent Agreement Management', href: '/products/iam', icon: TrendingUp, description: 'Optimize your agreement processes with AI-powered tools.' },
@@ -85,9 +84,7 @@ export default function Header() {
     // For paths that might have trailing slashes or sub-routes
     if (href !== '/' && pathname.startsWith(href)) return true;
     // Special case for e-signature (multiple URLs point to same page)
-    if (href === '/products/e-signature' && (pathname === '/electronic-signature-software' || pathname === '/digital-signature-software')) return true;
-    if (href === '/electronic-signature-software' && pathname === '/digital-signature-software') return true;
-    if (href === '/digital-signature-software' && pathname === '/electronic-signature-software') return true;
+    if (href === '/products/e-signature' && pathname === '/electronic-signature-software') return true;
     // Special case for notary services
     if (href === '/products/e-notarization' && pathname === '/online-notary-services') return true;
     if (href === '/online-notary-services' && pathname === '/products/e-notarization') return true;
@@ -151,6 +148,13 @@ export default function Header() {
   };
 
   const renderButton = (href: string, text: string, isPrimary = true, isExternal = false) => {
+    // Create meaningful aria-label based on button text
+    const ariaLabels: { [key: string]: string } = {
+      'Pricing': 'View SpaceSign pricing plans',
+      'Sign In': 'Sign in to SpaceSign platform',
+      'Book a demo': 'Book a live demo of SpaceSign',
+    };
+
     const buttonContent = (
       <button
         className={`relative w-full cursor-pointer rounded-lg px-4 py-2.5 text-sm font-bold text-white shadow-[0_0_12px_#8c45ff] transition-all duration-300 hover:shadow-[0_0_20px_#8c45ff] hover:scale-105 active:scale-95 lg:w-auto ${
@@ -158,6 +162,7 @@ export default function Header() {
             ? 'bg-gradient-to-b from-[#190d2e] to-[#4a208a]'
             : 'border border-white/40 bg-transparent'
         }`}
+        aria-label={ariaLabels[text] || text}
       >
         {/* Glow & border effects */}
         <div className="absolute inset-0">
@@ -214,11 +219,11 @@ export default function Header() {
                 <Link
                   href="/"
                   className="flex items-center rounded-lg px-1 py-1 transition-colors hover:bg-white/5 cursor-pointer"
-                  aria-label="Home"
+                  aria-label="SpaceSign Home - AI-powered electronic signature platform"
                 >
                   <Image
                     src="/images/logo.jpg"
-                    alt="Space Sign"
+                    alt="SpaceSign logo - AI-powered electronic signature software"
                     width={40}
                     height={40}
                     className="h-10 w-10 object-contain"
@@ -446,8 +451,8 @@ export default function Header() {
                 ))}
 
                 <div className="ml-2 flex items-center gap-3">
-                  {renderButton(PRICING_PATH, 'Pricing')}
-                  {renderButton(SIGN_IN_PATH, 'Sign In')}
+                  {renderButton(PRICING_PATH, 'Pricing', true, false)}
+                  {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
                 </div>
               </div>

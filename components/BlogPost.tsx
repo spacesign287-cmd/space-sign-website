@@ -1,8 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Calendar, Clock, Tag, Share2, Twitter, Linkedin, Link2, ArrowRight, BookOpen, User } from 'lucide-react';
+import { ArrowLeft, Calendar, Clock, Tag, Share2, Twitter, Linkedin, Link2, ArrowRight, BookOpen, User, RefreshCw } from 'lucide-react';
 import { useState } from 'react';
+import BlogTOC from './BlogTOC';
+import ReadNext from './ReadNext';
+import CodeBlock from './CodeBlock';
 
 interface BlogPostProps {
   post: {
@@ -12,6 +15,7 @@ interface BlogPostProps {
     author: string;
     authorRole: string;
     date: string;
+    lastModified?: string;
     readTime: string;
     category: string;
     tags: string[];
@@ -19,31 +23,6 @@ interface BlogPostProps {
   };
   slug: string;
 }
-
-// Related posts data (would come from CMS in production)
-const relatedPosts = [
-  {
-    slug: 'cloud-deployment-guide',
-    title: 'Complete Guide: Deploying E-Signature Platform on Cloud',
-    category: 'Tutorials',
-    readTime: '15 min read',
-    image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
-  },
-  {
-    slug: 'eidas-esign-compliance-2026',
-    title: 'eIDAS & ESIGN Compliance in 2026: What You Need to Know',
-    category: 'Compliance',
-    readTime: '10 min read',
-    image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80',
-  },
-  {
-    slug: 'docusign-alternative-comparison',
-    title: 'Space Sign vs DocuSign vs Adobe Sign: 2026 Comparison',
-    category: 'Comparison',
-    readTime: '14 min read',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
-  },
-];
 
 export default function BlogPost({ post, slug }: BlogPostProps) {
   const [copied, setCopied] = useState(false);
@@ -65,53 +44,165 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
     }
   };
 
-  // Simple markdown-like rendering (in production, use a proper markdown parser)
+  // Enhanced markdown rendering with code block support
   const renderContent = (content: string) => {
-    return content
-      .split('\n')
-      .map((line, index) => {
-        // Headers
-        if (line.startsWith('# ')) {
-          return <h1 key={index} className="text-4xl font-bold text-gray-900 mb-6 mt-8">{line.slice(2)}</h1>;
-        }
-        if (line.startsWith('## ')) {
-          return <h2 key={index} className="text-2xl font-bold text-gray-900 mb-4 mt-8">{line.slice(3)}</h2>;
-        }
-        if (line.startsWith('### ')) {
-          return <h3 key={index} className="text-xl font-semibold text-gray-900 mb-3 mt-6">{line.slice(4)}</h3>;
-        }
-        // Bold text
-        if (line.includes('**')) {
-          const parts = line.split(/\*\*(.*?)\*\*/g);
-          return (
-            <p key={index} className="text-gray-700 leading-relaxed mb-4">
-              {parts.map((part, i) => i % 2 === 1 ? <strong key={i} className="font-semibold text-gray-900">{part}</strong> : part)}
-            </p>
+    const elements: JSX.Element[] = [];
+    const lines = content.split('\n');
+    let i = 0;
+    let inCodeBlock = false;
+    let codeLines: string[] = [];
+    let codeLanguage = '';
+
+    while (i < lines.length) {
+      const line = lines[i];
+
+      // Code block start
+      if (line.startsWith('```')) {
+        if (!inCodeBlock) {
+          // Starting code block
+          inCodeBlock = true;
+          codeLanguage = line.slice(3).trim() || 'text';
+          codeLines = [];
+        } else {
+          // Ending code block
+          inCodeBlock = false;
+          elements.push(
+            <CodeBlock
+              key={`code-${i}`}
+              code={codeLines.join('\n')}
+              language={codeLanguage}
+            />
           );
+          codeLines = [];
+          codeLanguage = '';
         }
-        // Lists
-        if (line.startsWith('- ')) {
-          return (
-            <li key={index} className="text-gray-700 leading-relaxed ml-6 mb-2 list-disc">
-              {line.slice(2)}
-            </li>
-          );
+        i++;
+        continue;
+      }
+
+      // Inside code block
+      if (inCodeBlock) {
+        codeLines.push(line);
+        i++;
+        continue;
+      }
+
+      // Headers with IDs
+      if (line.startsWith('# ')) {
+        elements.push(<h1 key={i} className="text-4xl font-bold text-gray-900 mb-6 mt-8">{line.slice(2)}</h1>);
+      } else if (line.startsWith('## ')) {
+        const text = line.slice(3).trim();
+        const id = `heading-${i}-${text.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+        elements.push(<h2 key={i} id={id} className="scroll-mt-24 text-2xl font-bold text-gray-900 mb-4 mt-8">{text}</h2>);
+      } else if (line.startsWith('### ')) {
+        const text = line.slice(4).trim();
+        const id = `heading-${i}-${text.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+        elements.push(<h3 key={i} id={id} className="scroll-mt-24 text-xl font-semibold text-gray-900 mb-3 mt-6">{text}</h3>);
+      }
+      // Blockquote
+      else if (line.startsWith('> ')) {
+        elements.push(
+          <blockquote key={i} className="border-l-4 border-purple-500 pl-4 py-2 my-4 italic text-gray-700 bg-purple-50 rounded-r-lg">
+            {line.slice(2)}
+          </blockquote>
+        );
+      }
+      // Horizontal rule
+      else if (line.startsWith('---')) {
+        elements.push(<hr key={i} className="my-8 border-gray-200" />);
+      }
+      // Lists
+      else if (line.startsWith('- ')) {
+        elements.push(
+          <li key={i} className="text-gray-700 leading-relaxed ml-6 mb-2 list-disc">
+            {processInlineFormatting(line.slice(2))}
+          </li>
+        );
+      }
+      // Regular paragraphs with inline formatting
+      else if (line.trim()) {
+        elements.push(
+          <p key={i} className="text-gray-700 leading-relaxed mb-4">
+            {processInlineFormatting(line)}
+          </p>
+        );
+      }
+
+      i++;
+    }
+
+    return elements;
+  };
+
+  // Process inline formatting (bold, italic, inline code, links)
+  const processInlineFormatting = (text: string) => {
+    const elements: (string | JSX.Element)[] = [];
+    let remaining = text;
+    let keyIndex = 0;
+
+    while (remaining.length > 0) {
+      // Inline code `code`
+      const inlineCodeMatch = remaining.match(/`([^`]+)`/);
+      if (inlineCodeMatch && inlineCodeMatch.index !== undefined) {
+        // Add text before match
+        if (inlineCodeMatch.index > 0) {
+          elements.push(remaining.substring(0, inlineCodeMatch.index));
         }
-        // Horizontal rule
-        if (line.startsWith('---')) {
-          return <hr key={index} className="my-8 border-gray-200" />;
+        // Add inline code
+        elements.push(
+          <code
+            key={`inline-${keyIndex++}`}
+            className="px-2 py-0.5 bg-gray-100 text-purple-700 rounded font-mono text-sm border border-gray-200"
+          >
+            {inlineCodeMatch[1]}
+          </code>
+        );
+        remaining = remaining.substring(inlineCodeMatch.index + inlineCodeMatch[0].length);
+        continue;
+      }
+
+      // Bold **text**
+      const boldMatch = remaining.match(/\*\*([^*]+)\*\*/);
+      if (boldMatch && boldMatch.index !== undefined) {
+        if (boldMatch.index > 0) {
+          elements.push(remaining.substring(0, boldMatch.index));
         }
-        // Italics (links in markdown)
-        if (line.includes('*') && !line.includes('**')) {
-          return <p key={index} className="text-gray-600 italic mb-4">{line.replace(/\*/g, '')}</p>;
+        elements.push(
+          <strong key={`bold-${keyIndex++}`} className="font-semibold text-gray-900">
+            {boldMatch[1]}
+          </strong>
+        );
+        remaining = remaining.substring(boldMatch.index + boldMatch[0].length);
+        continue;
+      }
+
+      // Links [text](url)
+      const linkMatch = remaining.match(/\[([^\]]+)\]\(([^)]+)\)/);
+      if (linkMatch && linkMatch.index !== undefined) {
+        if (linkMatch.index > 0) {
+          elements.push(remaining.substring(0, linkMatch.index));
         }
-        // Regular paragraphs
-        if (line.trim()) {
-          return <p key={index} className="text-gray-700 leading-relaxed mb-4">{line}</p>;
-        }
-        return null;
-      })
-      .filter(Boolean);
+        elements.push(
+          <a
+            key={`link-${keyIndex++}`}
+            href={linkMatch[2]}
+            className="text-purple-600 hover:text-purple-700 underline font-medium"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {linkMatch[1]}
+          </a>
+        );
+        remaining = remaining.substring(linkMatch.index + linkMatch[0].length);
+        continue;
+      }
+
+      // No more matches, add remaining text
+      elements.push(remaining);
+      break;
+    }
+
+    return elements;
   };
 
   const getCategoryColor = (category: string) => {
@@ -198,6 +289,12 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
                 <Clock className="h-4 w-4" />
                 {post.readTime}
               </span>
+              {post.lastModified && (
+                <span className="flex items-center gap-1 px-3 py-1 rounded-full bg-green-500/20 text-green-200 border border-green-400/30">
+                  <RefreshCw className="h-3 w-3" />
+                  Updated {post.lastModified}
+                </span>
+              )}
             </div>
           </div>
         </div>
@@ -205,7 +302,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
 
       {/* Content */}
       <div className="container mx-auto max-w-6xl px-6 py-12">
-        <div className="grid lg:grid-cols-[1fr_240px] gap-12">
+        <div className="grid lg:grid-cols-[1fr_300px] gap-12">
           {/* Main Content */}
           <div className="prose prose-lg max-w-none">
             {renderContent(post.content)}
@@ -213,9 +310,12 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
 
           {/* Sidebar */}
           <aside className="hidden lg:block">
-            <div className="sticky top-24 space-y-8">
+            <div className="space-y-6">
+              {/* Table of Contents */}
+              <BlogTOC content={post.content} />
+
               {/* Share */}
-              <div className="bg-gray-50 rounded-xl p-5">
+              <div className="sticky top-24 bg-gray-50 rounded-xl p-5">
                 <h4 className="font-semibold text-gray-900 mb-4 flex items-center gap-2">
                   <Share2 className="h-4 w-4" />
                   Share
@@ -294,53 +394,14 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         </div>
       </section>
 
-      {/* Related Posts */}
+      {/* Read Next - Related Posts */}
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto max-w-7xl px-6">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 flex items-center gap-2">
-            <BookOpen className="h-6 w-6" />
-            Related Articles
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {relatedPosts.map((relatedPost) => (
-              <Link key={relatedPost.slug} href={`/blog/${relatedPost.slug}`} className="group">
-                <article className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 h-full">
-                  {/* Image */}
-                  <div className="relative h-40 overflow-hidden">
-                    <img
-                      src={relatedPost.image}
-                      alt={relatedPost.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-                  </div>
-                  <div className="p-5">
-                    <span className="inline-block px-2.5 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-700 mb-3">
-                      {relatedPost.category}
-                    </span>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors line-clamp-2">
-                      {relatedPost.title}
-                    </h3>
-                    <div className="flex items-center gap-2 text-sm text-gray-500">
-                      <Clock className="h-4 w-4" />
-                      {relatedPost.readTime}
-                    </div>
-                  </div>
-                </article>
-              </Link>
-            ))}
-          </div>
-
-          <div className="text-center mt-12">
-            <Link
-              href="/blog"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-purple-600 text-white font-semibold rounded-full hover:bg-purple-700 transition-colors"
-            >
-              View All Articles
-              <ArrowRight className="h-5 w-5" />
-            </Link>
-          </div>
+          <ReadNext
+            currentSlug={slug}
+            currentTags={post.tags}
+            currentCategory={post.category}
+          />
         </div>
       </section>
     </article>
