@@ -1,4 +1,5 @@
 import { Search, User, ArrowRight, Shield, FileCheck, Zap } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   const userName = "Space AI";
@@ -41,13 +42,16 @@ export default function Hero() {
                   Powered by
                 </span>
                 <div className="flex items-center gap-0.5 group cursor-pointer transition-all">
-                  <img
+                  <Image
                     src="/images/icononly_transparent_nobuffer.png"
-                    alt="PACE AI"
+                    alt="SPACE AI logo - AI-powered contract analysis"
+                    width={20}
+                    height={20}
                     className="h-5 w-5 object-contain group-hover:scale-110 group-hover:rotate-[8deg] transition-transform duration-300"
+                    priority
                   />
                   <span className="text-2xl font-extrabold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent group-hover:from-purple-600 group-hover:to-blue-600 transition-all">
-                    PACE AI
+                    SPACE AI
                   </span>
                 </div>
               </div>
@@ -55,15 +59,18 @@ export default function Hero() {
 
             {/* Sub Heading */}
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 leading-snug mt-4">
-              AI Contract Analysis & Electronic Signatures.
+              AI-Powered Contract Analysis & Electronic Signature Software.
               <br />
-              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Document Intelligence That Works.</span>
+              <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Intelligent Document Automation That Delivers.</span>
             </h2>
 
             <p className="max-w-xl text-lg leading-relaxed text-gray-600 mt-2">
-              The only AI-powered contract analysis and digital signature platform with intelligent document chat, automated risk detection, and secure electronic signing. 
-              <span className="font-semibold text-gray-900">Fully self-hostable</span> with 
-              <span className="font-semibold text-gray-900">zero vendor lock-in</span>.
+              The only AI-powered contract analysis and
+              <a href="/electronic-signature-software" className="text-purple-600 hover:underline font-medium"> electronic signature platform</a> with intelligent document chat, automated risk detection, and secure
+              <a href="/electronic-signature-software" className="text-blue-600 hover:underline font-medium">digital signing</a>.
+
+              <span className="font-semibold text-gray-900"> Fully self-hostable</span> platform with
+              <span className="font-semibold text-gray-900"> zero vendor lock-in</span>.
             </p>
 
             {/* Feature Pills */}
@@ -88,13 +95,15 @@ export default function Hero() {
               <a
                 href="https://sign.spaceaiapp.com/signin"
                 className="group flex items-center gap-2 px-8 py-3.5 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:shadow-purple-500/50 hover:scale-105 cursor-pointer"
+                aria-label="Start free electronic signature trial"
               >
-                Start Signing Free
+                Start Free E-Signature Trial
                 <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
                 href="/request-a-demo"
                 className="px-8 py-3.5 bg-white/70 backdrop-blur-sm text-gray-700 font-semibold rounded-full border-2 border-gray-300/70 hover:border-purple-600 hover:text-purple-600 hover:bg-white/90 transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+                aria-label="Watch SpaceSign AI demo"
               >
                 Watch Demo →
               </a>
@@ -112,7 +121,9 @@ export default function Hero() {
               </div>
               <div className="flex items-center gap-2">
                 <FileCheck className="h-4 w-4" />
-                <span>eIDAS & ESIGN Compliant</span>
+                <a href="/online-notary-services" className="hover:text-purple-600 hover:underline transition-colors">
+                  eIDAS & ESIGN Compliant
+                </a>
               </div>
             </div>
           </div>

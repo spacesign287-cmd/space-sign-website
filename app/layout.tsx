@@ -117,6 +117,18 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#6366f1" />
 
+        {/* Preload critical resources for improved LCP */}
+        <link
+          rel="preload"
+          href="/images/icononly_transparent_nobuffer.png"
+          as="image"
+          type="image/png"
+        />
+
+        {/* Preconnect to Google Fonts */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+
         <script
   dangerouslySetInnerHTML={{
     __html: `
@@ -157,12 +169,16 @@ export default function RootLayout({
             description:
               'AI-powered contract analysis and electronic signature platform that delivers document chat, risk detection, clause insights, and unlimited signing for SMBs and enterprises.',
             sameAs: [
+              'https://x.com/SpaceSign77',
+              'https://www.instagram.com/spacesign77/',
+              'https://www.youtube.com/@spaceai-7',
+              'https://www.linkedin.com/company/space-sign-ai/',
+              'https://github.com/pmspaceai7-wq/space-sign',
               'https://space-sign.ai/aboutus',
               'https://sign.spaceaiapp.com',
             ],
             applicationCategory: ['BusinessApplication', 'ProductivityApplication'],
             operatingSystem: 'Web-based',
-            softwareVersion: '2025.12',
             releaseDate: '2024-01-01',
             author: {
               '@type': 'Organization',
@@ -185,12 +201,6 @@ export default function RootLayout({
               'Automated Document Processing',
             ],
             keywords: 'AI contract analysis, electronic signature platform, digital signature software, contract management, document automation, AI document intelligence',
-            aggregateRating: {
-              '@type': 'AggregateRating',
-              ratingValue: '4.8',
-              bestRating: '5',
-              ratingCount: '150',
-            },
             offers: {
               '@type': 'Offer',
               price: '0',

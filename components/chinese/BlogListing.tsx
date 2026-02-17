@@ -9,9 +9,9 @@ import { Search, Calendar, Clock, ArrowRight, Tag, TrendingUp, BookOpen, Zap, Sh
 const blogPosts = [
   {
     id: 1,
-    slug: 'why-open-source-e-signatures-matter',
-    title: '为什么开源电子签名对企业安全至关重要',
-    excerpt: '了解为什么领先企业选择开源电子签名平台而非专有解决方案。了解透明度、可审计性和真正的数据主权。',
+    slug: 'enterprise-security-esignatures',
+    title: '为什么企业级安全对电子签名至关重要',
+    excerpt: '了解为什么领先企业选择具有透明度和数据主权的安全电子签名平台。',
     category: '安全',
     categoryColor: 'bg-red-100 text-red-700',
     author: 'Sarah Chen',
@@ -20,7 +20,7 @@ const blogPosts = [
     readTime: '8分钟阅读',
     image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80',
     featured: true,
-    tags: ['开源', '安全', '企业', '合规'],
+    tags: ['安全', '企业', '合规', '数据保护'],
     icon: Shield,
   },
   {
@@ -41,9 +41,9 @@ const blogPosts = [
   },
   {
     id: 3,
-    slug: 'self-hosting-guide-docker',
-    title: '完整指南：使用Docker自托管您的电子签名平台',
-    excerpt: '分步教程，在不到10分钟内在您自己的基础设施上部署Space Sign。非常适合需要完全数据控制和GDPR合规的组织。',
+    slug: 'cloud-deployment-guide',
+    title: '完整指南：云端部署您的电子签名平台',
+    excerpt: '分步教程，在安全云基础设施上部署Space Sign。非常适合需要数据控制和GDPR合规的组织。',
     category: '教程',
     categoryColor: 'bg-blue-100 text-blue-700',
     author: 'Alex Kumar',
@@ -52,7 +52,7 @@ const blogPosts = [
     readTime: '15分钟阅读',
     image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
     featured: false,
-    tags: ['自托管', 'Docker', '教程', 'DevOps'],
+    tags: ['云端', '部署', '教程', 'DevOps'],
     icon: Database,
   },
   {
@@ -75,7 +75,7 @@ const blogPosts = [
     id: 5,
     slug: 'docusign-alternative-comparison',
     title: 'Space Sign vs DocuSign vs Adobe Sign：2026年比较',
-    excerpt: '诚实、详细的顶级电子签名平台比较。了解Space Sign在开源透明度、AI功能和自托管能力方面的优势。',
+    excerpt: '诚实、详细的顶级电子签名平台比较。了解Space Sign在企业级安全、AI功能和云端功能方面的优势。',
     category: '比较',
     categoryColor: 'bg-orange-100 text-orange-700',
     author: 'David Park',
@@ -151,13 +151,13 @@ const categories = [
 export default function BlogListing() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('所有文章');
-  
+
   const featuredPosts = blogPosts.filter(post => post.featured);
-  
+
   const filteredPosts = blogPosts.filter(post => {
     const matchesSearch = post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                         post.excerpt.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                         post.tags.some(tag => tag.toLowerCase().includes(searchQuery.toLowerCase()));
+      post.excerpt.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      post.tags.some(tag => tag.toLowerCase().includes(searchQuery.toLowerCase()));
     const matchesCategory = selectedCategory === '所有文章' || post.category === selectedCategory;
     return matchesSearch && matchesCategory;
   });
@@ -172,18 +172,18 @@ export default function BlogListing() {
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
           }} />
         </div>
-        
+
         {/* Floating Elements */}
         <div className="absolute top-20 left-10 w-64 h-64 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
         <div className="absolute bottom-10 right-10 w-64 h-64 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse delay-1000"></div>
-        
+
         <div className="container relative z-10 mx-auto max-w-7xl px-6">
           <div className="text-center">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-sm px-4 py-2 text-sm font-medium text-purple-200 mb-6">
               <BookOpen className="h-4 w-4" />
               <span>Space Sign博客</span>
             </div>
-            
+
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               关于现代文档工作流的
               <br />
@@ -191,11 +191,11 @@ export default function BlogListing() {
                 见解和最佳实践
               </span>
             </h1>
-            
+
             <p className="text-lg sm:text-xl text-purple-200 max-w-3xl mx-auto mb-10">
               关于电子签名、AI文档分析、合规性和构建安全协议工作流的专家指南。向行业领导者学习。
             </p>
-            
+
             {/* Search Bar */}
             <div className="max-w-2xl mx-auto">
               <div className="relative">
@@ -221,17 +221,15 @@ export default function BlogListing() {
               <button
                 key={category.name}
                 onClick={() => setSelectedCategory(category.name)}
-                className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-300 ${
-                  selectedCategory === category.name
-                    ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
-                    : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
-                }`}
+                className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-300 ${selectedCategory === category.name
+                  ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/30'
+                  : 'bg-gray-100 text-gray-700 hover:bg-purple-100 hover:text-purple-700'
+                  }`}
               >
                 <category.icon className="h-4 w-4" />
                 {category.name}
-                <span className={`text-xs px-1.5 py-0.5 rounded-full ${
-                  selectedCategory === category.name ? 'bg-white/20' : 'bg-gray-200'
-                }`}>
+                <span className={`text-xs px-1.5 py-0.5 rounded-full ${selectedCategory === category.name ? 'bg-white/20' : 'bg-gray-200'
+                  }`}>
                   {category.count}
                 </span>
               </button>
@@ -250,7 +248,7 @@ export default function BlogListing() {
                 精选文章
               </div>
             </div>
-            
+
             <div className="grid lg:grid-cols-3 gap-8">
               {/* Main Featured Post */}
               <div className="lg:col-span-2">
@@ -262,7 +260,7 @@ export default function BlogListing() {
                       className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20 z-10"></div>
-                    
+
                     <div className="absolute bottom-0 left-0 right-0 p-8 z-20">
                       <span className={`inline-block px-3 py-1 rounded-full text-xs font-medium ${featuredPosts[0]?.categoryColor} mb-4`}>
                         {featuredPosts[0]?.category}
@@ -287,7 +285,7 @@ export default function BlogListing() {
                   </div>
                 </Link>
               </div>
-              
+
               {/* Side Featured Posts */}
               <div className="space-y-6">
                 {featuredPosts.slice(1, 3).map((post) => (
@@ -337,7 +335,7 @@ export default function BlogListing() {
               <span className="text-gray-500 font-normal text-lg ml-2">({filteredPosts.length})</span>
             </h2>
           </div>
-          
+
           {filteredPosts.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredPosts.map((post) => (
@@ -357,7 +355,7 @@ export default function BlogListing() {
                         {post.icon && <post.icon className="h-5 w-5 text-purple-600" />}
                       </div>
                     </div>
-                    
+
                     <div className="p-6 flex-1 flex flex-col">
                       <h3 className="text-xl font-semibold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors line-clamp-2">
                         {post.title}
@@ -365,7 +363,7 @@ export default function BlogListing() {
                       <p className="text-gray-600 mb-4 line-clamp-3 flex-1">
                         {post.excerpt}
                       </p>
-                      
+
                       <div className="flex flex-wrap gap-2 mb-4">
                         {post.tags.slice(0, 3).map((tag) => (
                           <span key={tag} className="inline-flex items-center gap-1 px-2 py-1 rounded-md bg-gray-100 text-gray-600 text-xs">
@@ -374,7 +372,7 @@ export default function BlogListing() {
                           </span>
                         ))}
                       </div>
-                      
+
                       <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                         <div className="flex items-center gap-3">
                           <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center">
@@ -420,14 +418,14 @@ export default function BlogListing() {
             <Zap className="h-4 w-4" />
             <span>保持更新</span>
           </div>
-          
+
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
             获取最新的电子签名见解
           </h2>
           <p className="text-lg text-purple-200 mb-8 max-w-2xl mx-auto">
             加入10,000多名专业人士，每周接收有关文档自动化、合规更新和AI驱动工作流策略的提示。
           </p>
-          
+
           <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
             <input
               type="email"
@@ -442,7 +440,7 @@ export default function BlogListing() {
               <ArrowRight className="h-5 w-5" />
             </button>
           </form>
-          
+
           <p className="text-sm text-purple-300 mt-4">
             无垃圾邮件，随时取消订阅。阅读我们的<Link href="/chinese/termspolicy/privacypolicy" className="underline hover:text-white">隐私政策</Link>
           </p>
@@ -454,7 +452,7 @@ export default function BlogListing() {
         <div className="container mx-auto max-w-7xl px-6">
           <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">热门主题</h2>
           <div className="flex flex-wrap justify-center gap-3">
-            {['电子签名', 'AI文档分析', '自托管', '合规', 'API集成', 'HIPAA', 'eIDAS', 'DocuSign替代方案', '开源', '安全', '模板', '自动化', '建筑', '房地产', '医疗保健', '法律技术', '变更单'].map((topic) => (
+            {['电子签名', 'AI文档分析', '云端安全', '合规', 'API集成', 'HIPAA', 'eIDAS', 'DocuSign替代方案', '企业安全', '安全', '模板', '自动化', '建筑', '房地产', '医疗保健', '法律技术', '变更单'].map((topic) => (
               <button
                 key={topic}
                 onClick={() => setSearchQuery(topic)}

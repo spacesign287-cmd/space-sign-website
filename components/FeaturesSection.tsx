@@ -16,7 +16,7 @@ export default function Features() {
       icon: Cloud,
       title: 'Flexible Deployment Options',
       description:
-        'Choose your setup for ultimate control. Self-host from our open-source repository or leverage our fully managed cloud solution.',
+        'Experience ultimate flexibility with our fully managed, enterprise-grade cloud solution designed for seamless scalability and control.',
       gradient: 'from-blue-50 to-blue-100/50',
       borderColor: 'border-blue-200/60',
       iconColor: 'text-blue-600',

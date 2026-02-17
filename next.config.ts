@@ -14,6 +14,17 @@ const nextConfig: NextConfig = {
   // SEO-friendly redirects from old product URLs to new keyword-rich URLs
   async redirects() {
     return [
+      // Unify duplicate intent URLs - redirect digital-signature to electronic-signature
+      {
+        source: '/digital-signature-software',
+        destination: '/electronic-signature-software',
+        permanent: true, // 301 redirect for SEO consolidation
+      },
+      {
+        source: '/digital-signature-software/:path*',
+        destination: '/electronic-signature-software/:path*',
+        permanent: true,
+      },
       // E-signature redirects
       {
         source: '/products/e-signature',

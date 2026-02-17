@@ -9,7 +9,7 @@ export default function ChineseFooter() {
       <div className="container relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6">
         {/* Top section: brand + company */}
         <div className="mb-16 flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
-          
+
           {/* Left: brand/info/social */}
           <div className="max-w-md">
             <Link
@@ -54,43 +54,43 @@ export default function ChineseFooter() {
           </div>
 
           {/* Right: company links */}
-           <div className="w-full md:flex-1">
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
-            <div>
-              <h2 className="text-m font-bold text-white/80">产品</h2>
-              <div className="mt-3 flex flex-col gap-3">
-                <Link href="/chinese/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
-                  电子签名
-                </Link>
-                <Link href="/chinese/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
-                  电子公证
-                </Link>
-                <Link href="/chinese/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
-                  智能协议管理
-                </Link>
+          <div className="w-full md:flex-1">
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+              <div>
+                <h2 className="text-m font-bold text-white/80">产品</h2>
+                <div className="mt-3 flex flex-col gap-3">
+                  <Link href="/chinese/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
+                    电子签名
+                  </Link>
+                  <Link href="/chinese/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
+                    电子公证
+                  </Link>
+                  <Link href="/chinese/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
+                    智能协议管理
+                  </Link>
+                </div>
               </div>
-            </div>
-            <div>
-              <h2 className="text-m font-bold text-white/80">公司</h2>
-              <div className="mt-3 flex flex-col gap-3">
-                <Link href="/chinese/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
-                  关于我们
-                </Link>
-                <Link href="/chinese/blog" className="text-sm text-white/50 transition-colors hover:text-white">
-                  博客
-                </Link>
-                <Link href="/chinese/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
-                  联系我们
-                </Link>
-                <Link href="/chinese/careers" className="text-sm text-white/50 transition-colors hover:text-white">
-                  招聘
-                </Link>
+              <div>
+                <h2 className="text-m font-bold text-white/80">公司</h2>
+                <div className="mt-3 flex flex-col gap-3">
+                  <Link href="/chinese/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
+                    关于我们
+                  </Link>
+                  <Link href="/chinese/blog" className="text-sm text-white/50 transition-colors hover:text-white">
+                    博客
+                  </Link>
+                  <Link href="/chinese/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
+                    联系我们
+                  </Link>
+                  <Link href="/chinese/careers" className="text-sm text-white/50 transition-colors hover:text-white">
+                    招聘
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
         </div>
-        </div>
-        
+
         {/* Language Switcher */}
         <div className="mt-3 flex justify-center items-center gap-4 mb-6">
           <Link href="/" className="text-white/70 transition-colors hover:text-white font-medium">
@@ -101,42 +101,24 @@ export default function ChineseFooter() {
             中文
           </span>
         </div>
-        
+
         <div className="mt-3 flex justify-center items-center gap-4">
-         <Link href="/chinese/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
-           服务条款
+          <Link href="/chinese/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
+            服务条款
           </Link>
           <Link href="/chinese/termspolicy/privacypolicy" className="text-white/50 transition-colors hover:text-white">
-           隐私政策
+            隐私政策
           </Link>
           <Link href="/chinese/termspolicy/cookies" className="text-white/50 transition-colors hover:text-white">
-          Cookie政策
-         </Link>
+            Cookie政策
+          </Link>
         </div>
-        
+
 
         {/* Legal section */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
           <p className="text-center text-xs text-white/40">
-            © 2025 SPACE-SIGN — 使用开源软件构建，采用{' '}
-            <a 
-              href="https://www.gnu.org/licenses/agpl-3.0.html" 
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white/60 underline transition-colors hover:text-white"
-            >
-              AGPL v3
-            </a>
-            许可证。源代码可在{' '}
-            <a 
-              href="https://github.com/pmspaceai7-wq/space-sign" 
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white/60 underline transition-colors hover:text-white"
-            >
-              GitHub
-            </a>
-            获取。
+            © 2025 SPACE-SIGN — 企业级电子签名平台
           </p>
         </div>
       </div>

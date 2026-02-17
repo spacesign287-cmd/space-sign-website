@@ -28,7 +28,7 @@ export default function Footer() {
             </Link>
 
             <p className="mt-6 max-w-md text-sm text-white/60">
-              The most secure and user-friendly digital e-signature platform. Sign documents electronically with confidence.
+              Secure, AI-powered electronic signature software and digital contract analysis platform. Sign documents electronically with confidence and compliance.
             </p>
             <p className="mt-6 text-xs text-white/50">
               2500 MARCONI AVE, STE 101, SACRAMENTO, CA 95821
@@ -61,6 +61,9 @@ export default function Footer() {
               <div className="mt-3 flex flex-col gap-3">
                 <Link href="/products/e-signature" className="text-sm text-white/50 transition-colors hover:text-white">
                   e-Signature
+                </Link>
+                <Link href="/esign-pdf" className="text-sm text-white/50 transition-colors hover:text-white">
+                  eSign PDF Tool
                 </Link>
                 <Link href="/products/e-notarization" className="text-sm text-white/50 transition-colors hover:text-white">
                   e-Notarization

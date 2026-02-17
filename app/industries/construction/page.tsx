@@ -1,4 +1,5 @@
 import Construction from '@/components/ConstructionSection';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
@@ -15,6 +16,13 @@ export default function ConstructionPage() {
   return (
     <EnglishWrapper>
       <main className="min-h-screen bg-white">
+        <BreadcrumbSchema
+          items={[
+            { name: 'Home', url: 'https://space-sign.ai/' },
+            { name: 'Industries', url: 'https://space-sign.ai/industries' },
+            { name: 'Construction', url: 'https://space-sign.ai/industries/construction' }
+          ]}
+        />
         <Construction />
       </main>
     </EnglishWrapper>
