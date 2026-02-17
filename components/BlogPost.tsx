@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { ArrowLeft, Calendar, Clock, Tag, Share2, Twitter, Linkedin, Link2, ArrowRight, BookOpen, User, RefreshCw } from 'lucide-react';
-import { useState } from 'react';
+import { JSX, useState } from 'react';
 import BlogTOC from './BlogTOC';
 import ReadNext from './ReadNext';
 import CodeBlock from './CodeBlock';
