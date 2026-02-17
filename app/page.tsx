@@ -10,6 +10,7 @@ import EnglishWrapper from '@/components/EnglishWrapper'
 import Script from 'next/script'
 import type { Metadata } from 'next'
 
+
 export const metadata: Metadata = {
   title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
   description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace. Free trial available for SMBs & enterprises.',
