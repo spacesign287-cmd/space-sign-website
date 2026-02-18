@@ -345,11 +345,11 @@ export default function BlogListing() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-              Insights & Best Practices for
-              <br />
+              E-Signature Insights & Best Practices SpaceSign
+              {/* <br />
               <span className="bg-gradient-to-r from-purple-300 to-blue-300 bg-clip-text text-transparent">
                 Modern Document Workflows
-              </span>
+              </span> */}
             </h1>
 
             <p className="text-lg sm:text-xl text-purple-200 max-w-3xl mx-auto mb-10">

@@ -12,9 +12,9 @@ import type { Metadata } from 'next'
 
 
 export const metadata: Metadata = {
-  title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
+  title: 'AI Contract Analysis & Electronic Signature Platform',
   description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace. Free trial available for SMBs & enterprises.',
-  
+
   openGraph: {
     title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
     description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace.',
@@ -91,33 +91,33 @@ export default function Home() {
     <EnglishWrapper>
       <main className="overflow-x-hidden">
         {/* Hero Section with AI Contract Analysis & E-Signatures */}
-        <section 
+        <section
           className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4"
           role="banner"
           aria-label="SpaceSign AI Contract Analysis and Electronic Signature Platform"
         >
-          <Hero/>
-          
+          <Hero />
+
           {/* Brand Trust Section */}
           <aside aria-label="Brand partnerships and FAQ">
-            <BrandFAQ/>
+            <BrandFAQ />
           </aside>
-          
+
           {/* Product Features Showcase */}
           <section aria-label="AI-powered features showcase">
-            <FeaturesShowcase/>
+            <FeaturesShowcase />
           </section>
-          
+
           {/* Core Platform Features */}
           <section aria-label="Contract management and signature features">
-            <Features/>
+            <Features />
           </section>
-          
+
           {/* Integration Capabilities */}
           <section aria-label="Integration and signature solutions">
-            <IntegrationSignature/>
+            <IntegrationSignature />
           </section>
-          
+
           {/* AI Intelligence Platform */}
           <section aria-label="AI contract analysis capabilities">
             <AILayerShowcase
@@ -131,15 +131,15 @@ export default function Home() {
               align="left"
             />
           </section>
-          
+
           {/* Third-party Integrations */}
           <section aria-label="Software integrations and partnerships">
-            <Integrations/>
+            <Integrations />
           </section>
-          
+
           {/* Frequently Asked Questions */}
           <section aria-label="Frequently asked questions about SpaceSign">
-            <FAQ/>
+            <FAQ />
           </section>
         </section>
 

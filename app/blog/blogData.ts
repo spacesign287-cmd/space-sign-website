@@ -15,7 +15,7 @@ export const blogPostsData: {
   }
 } = {
   'why-open-source-e-signatures-matter': {
-    title: 'Why Open Source E-Signatures Matter for Enterprise Security',
+    title: 'Why Open Source E-Signatures Matter Security | SpaceSign',
     description: 'Discover why leading enterprises are choosing open-source e-signature platforms over proprietary solutions. Learn about transparency, auditability, and true data sovereignty.',
     keywords: ['open source e-signature', 'enterprise security', 'data sovereignty', 'compliance', 'transparent signing'],
     image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80',
