@@ -85,7 +85,7 @@ export default function ESignature() {
               </div>
 
               <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
-                Electronic Signature Software with AI Contract Analysis
+                Electronic Signature Software with AI Analysis | SpaceSign
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
