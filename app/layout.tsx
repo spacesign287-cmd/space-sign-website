@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 import { Providers } from './providers'
 import Script from 'next/script';
 // import Footer from '@/components/Footer' // We'll add this once you share footer code
-import { CopilotKit } from '@copilotkit/react-core' 
+import { CopilotKit } from '@copilotkit/react-core'
 import SpaceSignCopilot from '@/components/SpaceSignCopilot'
 import WhatsAppButton from '@/components/WhatsappButton'
 
@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://space-sign.ai'), 
+  metadataBase: new URL('https://space-sign.ai'),
   title: {
     default: 'SpaceSign - AI Contract Analysis & Electronic Signature Platform',
     template: '%s | SpaceSign'
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     // Primary AI + e-signature keywords
     'AI contract analysis software',
     'electronic signature platform',
-    'digital signature software', 
+    'digital signature software',
     'contract management system',
     'document automation tool',
     'AI document intelligence',
@@ -91,10 +91,10 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
- verification: {
-    google:'Bj_a0I5I5NXBoN-8hcQo9-3CMWPg3KjoDTzSjsuGhUM', 
+  verification: {
+    google: 'Bj_a0I5I5NXBoN-8hcQo9-3CMWPg3KjoDTzSjsuGhUM',
     other: {
-      'ahrefs-site-verification':'51fb8d240ff746e66dbf8d4acbbe0b8508e913ae5227fa71048e08c9141cf939',
+      'ahrefs-site-verification': '51fb8d240ff746e66dbf8d4acbbe0b8508e913ae5227fa71048e08c9141cf939',
     },
   },
   alternates: {
@@ -130,31 +130,31 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
 
         <script
-  dangerouslySetInnerHTML={{
-    __html: `
+          dangerouslySetInnerHTML={{
+            __html: `
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
       new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
       j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
       })(window,document,'script','dataLayer','GTM-KCMVX75W');
     `,
-  }}
-/>
- <script
-    async
-    src="https://www.googletagmanager.com/gtag/js?id=G-G0SW8G4PWT"
-  ></script>
+          }}
+        />
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-G0SW8G4PWT"
+        ></script>
 
-  <script
-    dangerouslySetInnerHTML={{
-      __html: `
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-G0SW8G4PWT');
       `,
-    }}
-  />
+          }}
+        />
       </head>
       <body className="antialiased">
         <Script id="spacesign-ld" type="application/ld+json" strategy="afterInteractive">
@@ -171,7 +171,7 @@ export default function RootLayout({
             sameAs: [
               'https://x.com/SpaceSign77',
               'https://www.instagram.com/spacesign77/',
-              'https://www.youtube.com/@spaceai-7',
+              'https://www.youtube.com/@spacesign-u4h',
               'https://www.linkedin.com/company/space-sign-ai/',
               'https://github.com/pmspaceai7-wq/space-sign',
               'https://space-sign.ai/aboutus',
@@ -247,18 +247,18 @@ export default function RootLayout({
           })}
         </Script>
         <noscript
-  dangerouslySetInnerHTML={{
-    __html: `
+          dangerouslySetInnerHTML={{
+            __html: `
       <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCMVX75W"
       height="0" width="0" style="display:none;visibility:hidden"></iframe>
     `,
-  }}
-/>
-      <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
+          }}
+        />
+        <CopilotKit publicApiKey={process.env.NEXT_PUBLIC_COPILOTKIT_PUBLIC_API_KEY || "ck_pub_f5d5c61fbb7af8f028cc14bc7667f13e"}>
           <Providers>
             <div>{children}</div>
-            <SpaceSignCopilot/>
-            <WhatsAppButton/>
+            <SpaceSignCopilot />
+            <WhatsAppButton />
           </Providers>
         </CopilotKit>
       </body>
