@@ -9,7 +9,7 @@ import BrandFAQ from '@/components/BrandFAQ'
 import EnglishWrapper from '@/components/EnglishWrapper'
 import Script from 'next/script'
 import type { Metadata } from 'next'
-
+ 
 
 export const metadata: Metadata = {
   title: 'AI Contract Analysis & Electronic Signature Platform',
