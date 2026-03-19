@@ -12,13 +12,21 @@ export const blogPostsData: {
     category: string;
     tags: string[];
     image: string;
-  }
+  };
 } = {
-  'why-open-source-e-signatures-matter': {
-    title: 'Why Open Source E-Signatures Matter Security | SpaceSign',
-    description: 'Discover why leading enterprises are choosing open-source e-signature platforms over proprietary solutions. Learn about transparency, auditability, and true data sovereignty.',
-    keywords: ['open source e-signature', 'enterprise security', 'data sovereignty', 'compliance', 'transparent signing'],
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80',
+  "why-open-source-e-signatures-matter": {
+    title: "Why Open Source E-Signatures Matter Security | SpaceSign",
+    description:
+      "Discover why leading enterprises are choosing open-source e-signature platforms over proprietary solutions. Learn about transparency, auditability, and true data sovereignty.",
+    keywords: [
+      "open source e-signature",
+      "enterprise security",
+      "data sovereignty",
+      "compliance",
+      "transparent signing",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80",
     content: `
 # Why Open Source E-Signatures Matter for Enterprise Security
 
@@ -170,18 +178,25 @@ Open-source e-signature platforms offer the transparency, auditability, and cont
 
 *Ready to explore open-source e-signatures? [Start your free trial](/pricing) or [request a demo](/request-a-demo) to see Space Sign in action.*
     `,
-    author: 'Sarah Chen',
-    authorRole: 'Security Architect',
-    date: 'Jan 8, 2026',
-    readTime: '8 min read',
-    category: 'Security',
-    tags: ['Open Source', 'Security', 'Enterprise', 'Compliance'],
+    author: "Sarah Chen",
+    authorRole: "Security Architect",
+    date: "Jan 8, 2026",
+    readTime: "8 min read",
+    category: "Security",
+    tags: ["Open Source", "Security", "Enterprise", "Compliance"],
   },
-  'ai-document-analysis-future': {
-    title: 'How AI Document Analysis is Revolutionizing Contract Review',
-    description: 'AI-powered document analysis can review contracts in seconds, not hours. Learn how Space Sign\'s AI identifies risks, extracts key clauses, and suggests improvements automatically.',
-    keywords: ['AI document analysis', 'contract review', 'machine learning', 'legal tech', 'automation'],
-    image: '/screenshots/ai-compare.png',
+  "ai-document-analysis-future": {
+    title: "How AI Document Analysis is Revolutionizing Contract Review",
+    description:
+      "AI-powered document analysis can review contracts in seconds, not hours. Learn how Space Sign's AI identifies risks, extracts key clauses, and suggests improvements automatically.",
+    keywords: [
+      "AI document analysis",
+      "contract review",
+      "machine learning",
+      "legal tech",
+      "automation",
+    ],
+    image: "/screenshots/ai-compare.png",
     content: `
 # How AI Document Analysis is Revolutionizing Contract Review
 
@@ -397,18 +412,26 @@ The question isn't whether to adopt AI document analysis—it's how quickly you 
 
 *Experience AI-powered document analysis. [Start your free trial](/pricing) today or [request a demo](/request-a-demo) to see Space Sign's intelligent contract analysis in action.*
     `,
-    author: 'Dr. Michael Ross',
-    authorRole: 'AI Research Lead',
-    date: 'Jan 6, 2026',
-    readTime: '12 min read',
-    category: 'AI & Technology',
-    tags: ['AI', 'Machine Learning', 'Contract Analysis', 'Automation'],
+    author: "Dr. Michael Ross",
+    authorRole: "AI Research Lead",
+    date: "Jan 6, 2026",
+    readTime: "12 min read",
+    category: "AI & Technology",
+    tags: ["AI", "Machine Learning", "Contract Analysis", "Automation"],
   },
-  'self-hosting-guide-docker': {
-    title: 'Complete Guide: Self-Host Your E-Signature Platform with Docker',
-    description: 'Step-by-step tutorial to deploy Space Sign on your own infrastructure in under 10 minutes. Perfect for organizations requiring full data control and GDPR compliance.',
-    keywords: ['self-hosting', 'docker deployment', 'data sovereignty', 'GDPR', 'kubernetes'],
-    image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=1200&q=80',
+  "self-hosting-guide-docker": {
+    title: "Complete Guide: Self-Host Your E-Signature Platform with Docker",
+    description:
+      "Step-by-step tutorial to deploy Space Sign on your own infrastructure in under 10 minutes. Perfect for organizations requiring full data control and GDPR compliance.",
+    keywords: [
+      "self-hosting",
+      "docker deployment",
+      "data sovereignty",
+      "GDPR",
+      "kubernetes",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=1200&q=80",
     content: `
 # Complete Guide: Self-Host Your E-Signature Platform with Docker
 
@@ -619,18 +642,26 @@ Self-hosting Space Sign gives you enterprise-grade e-signature capabilities with
 
 *Need help with your deployment? [Join our community](https://github.com/pmspaceai7-wq/space-sign/discussions) or [request professional support](/request-a-demo).*
     `,
-    author: 'Alex Kumar',
-    authorRole: 'DevOps Engineer',
-    date: 'Jan 4, 2026',
-    readTime: '15 min read',
-    category: 'Tutorials',
-    tags: ['Self-Hosting', 'Docker', 'Tutorial', 'DevOps'],
+    author: "Alex Kumar",
+    authorRole: "DevOps Engineer",
+    date: "Jan 4, 2026",
+    readTime: "15 min read",
+    category: "Tutorials",
+    tags: ["Self-Hosting", "Docker", "Tutorial", "DevOps"],
   },
-  'eidas-esign-compliance-2026': {
-    title: 'eIDAS & ESIGN Compliance in 2026: What You Need to Know',
-    description: 'Navigate the complex world of e-signature regulations. This comprehensive guide covers eIDAS (EU), ESIGN Act (US), UETA, and emerging global standards.',
-    keywords: ['eIDAS compliance', 'ESIGN Act', 'UETA', 'digital signature regulations', 'legal compliance'],
-    image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80',
+  "eidas-esign-compliance-2026": {
+    title: "eIDAS & ESIGN Compliance in 2026: What You Need to Know",
+    description:
+      "Navigate the complex world of e-signature regulations. This comprehensive guide covers eIDAS (EU), ESIGN Act (US), UETA, and emerging global standards.",
+    keywords: [
+      "eIDAS compliance",
+      "ESIGN Act",
+      "UETA",
+      "digital signature regulations",
+      "legal compliance",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80",
     content: `
 # eIDAS & ESIGN Compliance in 2026: What You Need to Know
 
@@ -846,18 +877,25 @@ By understanding eIDAS, ESIGN, and UETA requirements—and implementing proper t
 
 *Need compliance guidance for your specific use case? [Request a consultation](/request-a-demo) with our legal compliance team.*
     `,
-    author: 'Jennifer Walsh',
-    authorRole: 'Legal Compliance Officer',
-    date: 'Jan 2, 2026',
-    readTime: '10 min read',
-    category: 'Compliance',
-    tags: ['Compliance', 'eIDAS', 'ESIGN', 'Legal', 'Regulations'],
+    author: "Jennifer Walsh",
+    authorRole: "Legal Compliance Officer",
+    date: "Jan 2, 2026",
+    readTime: "10 min read",
+    category: "Compliance",
+    tags: ["Compliance", "eIDAS", "ESIGN", "Legal", "Regulations"],
   },
-  'docusign-alternative-comparison': {
-    title: 'DocuSign vs Space Sign: 2026 Feature Comparison & Pricing',
-    description: 'Comprehensive comparison of Space Sign and DocuSign. See how open-source AI-powered signatures stack up against the market leader on features, pricing, and security.',
-    keywords: ['DocuSign alternative', 'e-signature comparison', 'pricing comparison', 'open source vs proprietary'],
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80',
+  "docusign-alternative-comparison": {
+    title: "DocuSign vs Space Sign: 2026 Feature Comparison & Pricing",
+    description:
+      "Comprehensive comparison of Space Sign and DocuSign. See how open-source AI-powered signatures stack up against the market leader on features, pricing, and security.",
+    keywords: [
+      "DocuSign alternative",
+      "e-signature comparison",
+      "pricing comparison",
+      "open source vs proprietary",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
     content: `
 # DocuSign vs Space Sign: 2026 Feature Comparison & Pricing
 
@@ -1151,18 +1189,26 @@ docker-compose up -d
 
 *Still deciding? [Schedule a consultation](/request-a-demo) with our team to discuss your specific requirements.*
     `,
-    author: 'Michael Chen',
-    authorRole: 'Product Analyst',
-    date: 'Dec 30, 2025',
-    readTime: '12 min read',
-    category: 'Comparison',
-    tags: ['DocuSign', 'Comparison', 'Pricing', 'Features'],
+    author: "Michael Chen",
+    authorRole: "Product Analyst",
+    date: "Dec 30, 2025",
+    readTime: "12 min read",
+    category: "Comparison",
+    tags: ["DocuSign", "Comparison", "Pricing", "Features"],
   },
-  'api-integration-best-practices': {
-    title: 'E-Signature API Integration: Best Practices & Code Examples',
-    description: 'Learn how to integrate e-signature workflows into your application. Complete guide with REST API examples, webhooks, error handling, and security best practices.',
-    keywords: ['API integration', 'REST API', 'webhooks', 'developer guide', 'code examples'],
-    image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&q=80',
+  "api-integration-best-practices": {
+    title: "E-Signature API Integration: Best Practices & Code Examples",
+    description:
+      "Learn how to integrate e-signature workflows into your application. Complete guide with REST API examples, webhooks, error handling, and security best practices.",
+    keywords: [
+      "API integration",
+      "REST API",
+      "webhooks",
+      "developer guide",
+      "code examples",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&q=80",
     content: `
 # E-Signature API Integration: Best Practices & Code Examples
 
@@ -1680,18 +1726,26 @@ Follow these patterns, and you'll have a production-ready integration that scale
 
 *Need help with your integration? [Join our developer community](https://github.com/pmspaceai7-wq/space-sign/discussions) or [request technical support](/request-a-demo).*
     `,
-    author: 'David Park',
-    authorRole: 'Senior Developer',
-    date: 'Dec 28, 2025',
-    readTime: '18 min read',
-    category: 'Developer',
-    tags: ['API', 'Integration', 'Tutorial', 'Code'],
+    author: "David Park",
+    authorRole: "Senior Developer",
+    date: "Dec 28, 2025",
+    readTime: "18 min read",
+    category: "Developer",
+    tags: ["API", "Integration", "Tutorial", "Code"],
   },
-  'healthcare-hipaa-esignatures': {
-    title: 'HIPAA-Compliant E-Signatures for Healthcare: Complete Guide',
-    description: 'Everything healthcare organizations need to know about implementing HIPAA-compliant e-signatures. Covers PHI protection, BAA requirements, audit trails, and compliance automation.',
-    keywords: ['HIPAA compliance', 'healthcare e-signatures', 'PHI protection', 'BAA', 'medical records'],
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&q=80',
+  "healthcare-hipaa-esignatures": {
+    title: "HIPAA-Compliant E-Signatures for Healthcare: Complete Guide",
+    description:
+      "Everything healthcare organizations need to know about implementing HIPAA-compliant e-signatures. Covers PHI protection, BAA requirements, audit trails, and compliance automation.",
+    keywords: [
+      "HIPAA compliance",
+      "healthcare e-signatures",
+      "PHI protection",
+      "BAA",
+      "medical records",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&q=80",
     content: `
 # HIPAA-Compliant E-Signatures for Healthcare: Complete Guide
 
@@ -2104,18 +2158,26 @@ Space Sign is purpose-built for healthcare compliance, offering self-hosted depl
 
 *Ready to implement HIPAA-compliant e-signatures? [Request a healthcare demo](/request-a-demo) or [download our HIPAA compliance guide](/resources/hipaa-guide.pdf).*
     `,
-    author: 'Dr. Sarah Johnson',
-    authorRole: 'Healthcare Compliance Consultant',
-    date: 'Dec 26, 2025',
-    readTime: '14 min read',
-    category: 'Industry',
-    tags: ['Healthcare', 'HIPAA', 'Compliance', 'Security'],
+    author: "Dr. Sarah Johnson",
+    authorRole: "Healthcare Compliance Consultant",
+    date: "Dec 26, 2025",
+    readTime: "14 min read",
+    category: "Industry",
+    tags: ["Healthcare", "HIPAA", "Compliance", "Security"],
   },
-  'real-estate-digital-transformation': {
-    title: 'Real Estate Goes Digital: E-Signatures for Faster Closings',
-    description: 'How digital signatures are revolutionizing real estate transactions. Learn about remote closings, compliance requirements, and cutting closing times in half.',
-    keywords: ['real estate e-signatures', 'digital closings', 'RON', 'title companies', 'property transactions'],
-    image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80',
+  "real-estate-digital-transformation": {
+    title: "Real Estate Goes Digital: E-Signatures for Faster Closings",
+    description:
+      "How digital signatures are revolutionizing real estate transactions. Learn about remote closings, compliance requirements, and cutting closing times in half.",
+    keywords: [
+      "real estate e-signatures",
+      "digital closings",
+      "RON",
+      "title companies",
+      "property transactions",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80",
     content: `
 # Real Estate Goes Digital: E-Signatures for Faster Closings
 
@@ -2520,18 +2582,25 @@ Ready to transform your real estate practice?
 
 *Schedule a demo to see how Space Sign accelerates closings: [Request Demo](/request-a-demo)*
     `,
-    author: 'Robert Martinez',
-    authorRole: 'Real Estate Technology Advisor',
-    date: 'Dec 24, 2025',
-    readTime: '16 min read',
-    category: 'Industry',
-    tags: ['Real Estate', 'RON', 'Digital Transformation', 'Property'],
+    author: "Robert Martinez",
+    authorRole: "Real Estate Technology Advisor",
+    date: "Dec 24, 2025",
+    readTime: "16 min read",
+    category: "Industry",
+    tags: ["Real Estate", "RON", "Digital Transformation", "Property"],
   },
-  'document-chat-ai-guide': {
-    title: 'Document Chat AI: Talk to Your Contracts Like a Lawyer',
-    description: 'Revolutionary AI lets you ask questions about your contracts in plain English. Extract key terms, identify risks, and understand obligations without reading 50 pages.',
-    keywords: ['document AI', 'contract analysis', 'AI chat', 'legal AI', 'document intelligence'],
-    image: '/screenshots/single-document-chat.png',
+  "document-chat-ai-guide": {
+    title: "Document Chat AI: Talk to Your Contracts Like a Lawyer",
+    description:
+      "Revolutionary AI lets you ask questions about your contracts in plain English. Extract key terms, identify risks, and understand obligations without reading 50 pages.",
+    keywords: [
+      "document AI",
+      "contract analysis",
+      "AI chat",
+      "legal AI",
+      "document intelligence",
+    ],
+    image: "/screenshots/single-document-chat.png",
     content: `
 # Document Chat AI: Talk to Your Contracts Like a Lawyer
 
@@ -3105,18 +3174,26 @@ Ready to talk to your contracts?
 
 *Try Document Chat AI with your contracts: [Start Free Trial](/pricing)*
     `,
-    author: 'Emily Watson',
-    authorRole: 'AI Product Manager',
-    date: 'Dec 22, 2025',
-    readTime: '13 min read',
-    category: 'AI & Technology',
-    tags: ['AI', 'Document Analysis', 'Automation', 'Legal Tech'],
+    author: "Emily Watson",
+    authorRole: "AI Product Manager",
+    date: "Dec 22, 2025",
+    readTime: "13 min read",
+    category: "AI & Technology",
+    tags: ["AI", "Document Analysis", "Automation", "Legal Tech"],
   },
-  'zero-knowledge-proofs-signatures': {
-    title: 'Zero-Knowledge Proofs in E-Signatures: Privacy Meets Security',
-    description: 'How zero-knowledge cryptography enables completely private e-signatures. Prove you signed without revealing your identity or document contents.',
-    keywords: ['zero-knowledge proofs', 'cryptography', 'privacy', 'blockchain signatures', 'zk-SNARKs'],
-    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&q=80',
+  "zero-knowledge-proofs-signatures": {
+    title: "Zero-Knowledge Proofs in E-Signatures: Privacy Meets Security",
+    description:
+      "How zero-knowledge cryptography enables completely private e-signatures. Prove you signed without revealing your identity or document contents.",
+    keywords: [
+      "zero-knowledge proofs",
+      "cryptography",
+      "privacy",
+      "blockchain signatures",
+      "zk-SNARKs",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&q=80",
     content: `
 # Zero-Knowledge Proofs in E-Signatures: Privacy Meets Security
 
@@ -3659,18 +3736,26 @@ As privacy regulations tighten worldwide, zero-knowledge e-signatures transform 
 
 *Want to explore ZK signatures for your use case? [Contact our crypto team](/request-a-demo)*
     `,
-    author: 'Dr. James Chen',
-    authorRole: 'Cryptography Lead',
-    date: 'Dec 20, 2025',
-    readTime: '17 min read',
-    category: 'Security',
-    tags: ['Cryptography', 'Privacy', 'Zero-Knowledge', 'Blockchain'],
+    author: "Dr. James Chen",
+    authorRole: "Cryptography Lead",
+    date: "Dec 20, 2025",
+    readTime: "17 min read",
+    category: "Security",
+    tags: ["Cryptography", "Privacy", "Zero-Knowledge", "Blockchain"],
   },
-  'workflow-automation-templates': {
-    title: '10 E-Signature Workflow Templates for Common Business Processes',
-    description: 'Ready-to-use workflow templates for HR onboarding, sales contracts, vendor agreements, and more. Automate repetitive signing tasks in minutes.',
-    keywords: ['workflow automation', 'templates', 'business processes', 'onboarding', 'sales automation'],
-    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80',
+  "workflow-automation-templates": {
+    title: "10 E-Signature Workflow Templates for Common Business Processes",
+    description:
+      "Ready-to-use workflow templates for HR onboarding, sales contracts, vendor agreements, and more. Automate repetitive signing tasks in minutes.",
+    keywords: [
+      "workflow automation",
+      "templates",
+      "business processes",
+      "onboarding",
+      "sales automation",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
     content: `
 # 10 E-Signature Workflow Templates for Common Business Processes
 
@@ -4333,18 +4418,26 @@ Ready to automate your signature workflows?
 
 *Browse our full template library or create custom workflows: [Get Started](/pricing)*
     `,
-    author: 'Lisa Morgan',
-    authorRole: 'Business Process Consultant',
-    date: 'Dec 18, 2025',
-    readTime: '15 min read',
-    category: 'Tutorials',
-    tags: ['Automation', 'Workflows', 'Templates', 'Productivity'],
+    author: "Lisa Morgan",
+    authorRole: "Business Process Consultant",
+    date: "Dec 18, 2025",
+    readTime: "15 min read",
+    category: "Tutorials",
+    tags: ["Automation", "Workflows", "Templates", "Productivity"],
   },
-  'gdpr-data-residency-guide': {
-    title: 'GDPR & Data Residency: Why Self-Hosting Matters for EU Companies',
-    description: 'European companies face strict data localization requirements. Learn how self-hosted e-signatures ensure GDPR compliance and keep data within EU borders.',
-    keywords: ['GDPR compliance', 'data residency', 'EU data protection', 'self-hosting', 'data sovereignty'],
-    image: 'https://images.unsplash.com/photo-1551808525-51a94da548ce?w=1200&q=80',
+  "gdpr-data-residency-guide": {
+    title: "GDPR & Data Residency: Why Self-Hosting Matters for EU Companies",
+    description:
+      "European companies face strict data localization requirements. Learn how self-hosted e-signatures ensure GDPR compliance and keep data within EU borders.",
+    keywords: [
+      "GDPR compliance",
+      "data residency",
+      "EU data protection",
+      "self-hosting",
+      "data sovereignty",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1551808525-51a94da548ce?w=1200&q=80",
     content: `
 # GDPR & Data Residency: Why Self-Hosting Matters for EU Companies
 
@@ -4604,18 +4697,26 @@ The question isn't whether you can afford to self-host—it's whether you can af
 
 *Ready to deploy GDPR-compliant e-signatures? [Start your EU deployment](/pricing) or [request a compliance consultation](/request-a-demo).*
     `,
-    author: 'Klaus Weber',
-    authorRole: 'EU Data Protection Advisor',
-    date: 'Dec 5, 2025',
-    readTime: '10 min read',
-    category: 'Compliance',
-    tags: ['GDPR', 'Data Residency', 'EU', 'Self-Hosting', 'Privacy'],
+    author: "Klaus Weber",
+    authorRole: "EU Data Protection Advisor",
+    date: "Dec 5, 2025",
+    readTime: "10 min read",
+    category: "Compliance",
+    tags: ["GDPR", "Data Residency", "EU", "Self-Hosting", "Privacy"],
   },
-  'mobile-signing-best-practices': {
-    title: 'Mobile-First Signing: Optimizing E-Signatures for Smartphones',
-    description: '67% of documents are now signed on mobile devices. Learn UX best practices, touch optimization, and accessibility considerations for mobile signing.',
-    keywords: ['mobile e-signatures', 'smartphone signing', 'mobile UX', 'responsive design', 'touch optimization'],
-    image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=80',
+  "mobile-signing-best-practices": {
+    title: "Mobile-First Signing: Optimizing E-Signatures for Smartphones",
+    description:
+      "67% of documents are now signed on mobile devices. Learn UX best practices, touch optimization, and accessibility considerations for mobile signing.",
+    keywords: [
+      "mobile e-signatures",
+      "smartphone signing",
+      "mobile UX",
+      "responsive design",
+      "touch optimization",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=80",
     content: `
 # Mobile-First Signing: Optimizing E-Signatures for Smartphones
 
@@ -5017,18 +5118,27 @@ The result? Higher completion rates, happier users, and more successful transact
 
 *See mobile signing in action: [Try Space Sign on your phone](/pricing) or [explore our mobile SDK](/products/e-signature).*
     `,
-    author: 'Jordan Lee',
-    authorRole: 'UX Designer',
-    date: 'Dec 2, 2025',
-    readTime: '13 min read',
-    category: 'Product',
-    tags: ['Mobile', 'UX', 'Design', 'Best Practices', 'Accessibility'],
+    author: "Jordan Lee",
+    authorRole: "UX Designer",
+    date: "Dec 2, 2025",
+    readTime: "13 min read",
+    category: "Product",
+    tags: ["Mobile", "UX", "Design", "Best Practices", "Accessibility"],
   },
-  'legal-tech-2026-trends': {
-    title: 'Legal Tech 2026: AI, Blockchain, and the Future of Contract Management',
-    description: 'The legal industry is being transformed by technology. Explore the key trends shaping contract management, e-discovery, and legal operations in 2026.',
-    keywords: ['legal tech trends', 'AI legal', 'blockchain contracts', 'legal automation', 'contract management'],
-    image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80',
+  "legal-tech-2026-trends": {
+    title:
+      "Legal Tech 2026: AI, Blockchain, and the Future of Contract Management",
+    description:
+      "The legal industry is being transformed by technology. Explore the key trends shaping contract management, e-discovery, and legal operations in 2026.",
+    keywords: [
+      "legal tech trends",
+      "AI legal",
+      "blockchain contracts",
+      "legal automation",
+      "contract management",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80",
     content: `
 # Legal Tech 2026: AI, Blockchain, and the Future of Contract Management
 
@@ -5625,18 +5735,27 @@ Legal tech in 2026 isn't about replacing lawyers—it's about augmenting their c
 
 *Ready to modernize your contract workflows? [Explore Space Sign's AI-powered platform](/products/ai-document-intelligence) or [request a demo](/request-a-demo).*
     `,
-    author: 'Amanda Foster',
-    authorRole: 'Legal Tech Analyst',
-    date: 'Nov 28, 2025',
-    readTime: '16 min read',
-    category: 'Industry',
-    tags: ['Legal Tech', 'AI', 'Blockchain', 'Automation', 'Trends'],
+    author: "Amanda Foster",
+    authorRole: "Legal Tech Analyst",
+    date: "Nov 28, 2025",
+    readTime: "16 min read",
+    category: "Industry",
+    tags: ["Legal Tech", "AI", "Blockchain", "Automation", "Trends"],
   },
-  'kubernetes-deployment-guide': {
-    title: 'Enterprise Kubernetes Deployment Guide for Space Sign',
-    description: 'Advanced guide to deploying Space Sign on Kubernetes with high availability, auto-scaling, and zero-downtime updates. Includes Helm charts and production best practices.',
-    keywords: ['kubernetes deployment', 'helm charts', 'k8s', 'docker', 'container orchestration', 'devops'],
-    image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=1200&q=80',
+  "kubernetes-deployment-guide": {
+    title: "Enterprise Kubernetes Deployment Guide for Space Sign",
+    description:
+      "Advanced guide to deploying Space Sign on Kubernetes with high availability, auto-scaling, and zero-downtime updates. Includes Helm charts and production best practices.",
+    keywords: [
+      "kubernetes deployment",
+      "helm charts",
+      "k8s",
+      "docker",
+      "container orchestration",
+      "devops",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=1200&q=80",
     content: `
 # Enterprise Kubernetes Deployment Guide for Space Sign
 
@@ -6208,18 +6327,29 @@ Deploying Space Sign on Kubernetes provides:
 
 *Need help with your Kubernetes deployment? [Request enterprise support](/request-a-demo) or [join our community](https://github.com/pmspaceai7-wq/space-sign/discussions).*
     `,
-    author: 'Chen Wei',
-    authorRole: 'Platform Engineer',
-    date: 'Nov 28, 2025',
-    readTime: '20 min read',
-    category: 'Developer',
-    tags: ['Kubernetes', 'DevOps', 'Enterprise', 'Helm', 'Cloud'],
+    author: "Chen Wei",
+    authorRole: "Platform Engineer",
+    date: "Nov 28, 2025",
+    readTime: "20 min read",
+    category: "Developer",
+    tags: ["Kubernetes", "DevOps", "Enterprise", "Helm", "Cloud"],
   },
-  'legal-validity-esignatures-construction': {
-    title: 'Legal Validity of E-Signatures in Construction: Complete 2026 Guide',
-    description: 'Are e-signatures legally binding for construction contracts, change orders, and lien waivers? Comprehensive analysis of ESIGN Act, UETA, and state-specific regulations for construction professionals.',
-    keywords: ['construction e-signatures', 'ESIGN Act construction', 'UETA construction', 'change orders legal', 'lien waiver electronic signature', 'construction contract digital signature', 'AEC legal compliance'],
-    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80',
+  "legal-validity-esignatures-construction": {
+    title:
+      "Legal Validity of E-Signatures in Construction: Complete 2026 Guide",
+    description:
+      "Are e-signatures legally binding for construction contracts, change orders, and lien waivers? Comprehensive analysis of ESIGN Act, UETA, and state-specific regulations for construction professionals.",
+    keywords: [
+      "construction e-signatures",
+      "ESIGN Act construction",
+      "UETA construction",
+      "change orders legal",
+      "lien waiver electronic signature",
+      "construction contract digital signature",
+      "AEC legal compliance",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80",
     content: `
 # Legal Validity of E-Signatures in Construction: Complete 2026 Guide
 
@@ -6625,18 +6755,28 @@ For construction-specific e-signature questions, consult with a construction att
 **About the Author:**
 Marcus Sullivan is a construction legal advisor specializing in contract law, mechanics liens, and digital transformation in the AEC industry. He has advised on electronic signature implementation for over 200 construction firms.
 `,
-    author: 'Marcus Sullivan',
-    authorRole: 'Construction Legal Advisor',
-    date: 'Jan 10, 2026',
-    readTime: '14 min read',
-    category: 'Industry',
-    tags: ['Construction', 'Legal', 'Compliance', 'Contracts', 'Change Orders'],
+    author: "Marcus Sullivan",
+    authorRole: "Construction Legal Advisor",
+    date: "Jan 10, 2026",
+    readTime: "14 min read",
+    category: "Industry",
+    tags: ["Construction", "Legal", "Compliance", "Contracts", "Change Orders"],
   },
-  'automating-change-orders-construction': {
-    title: 'Automating Change Orders in Construction: Save 80% of Admin Time',
-    description: 'Stop chasing signatures for change orders. Learn how leading contractors automate change order workflows with AI-powered e-signatures, cutting approval time from days to hours.',
-    keywords: ['construction change orders', 'automate change orders', 'construction workflow automation', 'e-signature construction', 'change order management', 'construction project management', 'reduce admin time'],
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80',
+  "automating-change-orders-construction": {
+    title: "Automating Change Orders in Construction: Save 80% of Admin Time",
+    description:
+      "Stop chasing signatures for change orders. Learn how leading contractors automate change order workflows with AI-powered e-signatures, cutting approval time from days to hours.",
+    keywords: [
+      "construction change orders",
+      "automate change orders",
+      "construction workflow automation",
+      "e-signature construction",
+      "change order management",
+      "construction project management",
+      "reduce admin time",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80",
     content: `
 # Automating Change Orders in Construction: Save 80% of Admin Time
 
@@ -7318,18 +7458,34 @@ Space Sign offers construction-specific change order automation with:
 **About the Author:**
 Rachel Martinez is a construction technology specialist with 15 years of experience helping contractors implement digital workflows. She has guided over 100 construction firms through change order automation, resulting in over $10M in collective annual savings.
 `,
-    author: 'Rachel Martinez',
-    authorRole: 'Construction Tech Specialist',
-    date: 'Jan 10, 2026',
-    readTime: '12 min read',
-    category: 'Industry',
-    tags: ['Construction', 'Automation', 'Change Orders', 'Workflow', 'Efficiency'],
+    author: "Rachel Martinez",
+    authorRole: "Construction Tech Specialist",
+    date: "Jan 10, 2026",
+    readTime: "12 min read",
+    category: "Industry",
+    tags: [
+      "Construction",
+      "Automation",
+      "Change Orders",
+      "Workflow",
+      "Efficiency",
+    ],
   },
-  'soc2-certification-guide': {
-    title: 'SOC 2 Compliance for E-Signature Platforms: Complete 2026 Guide',
-    description: 'Everything you need to know about SOC 2 certification for e-signature platforms. Learn about Type I vs Type II, audit requirements, and why SOC 2 matters for secure document signing.',
-    keywords: ['SOC 2 compliance', 'SOC 2 certification', 'e-signature security', 'data security audit', 'trust service criteria', 'SOC 2 Type II', 'enterprise security compliance'],
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80',
+  "soc2-certification-guide": {
+    title: "SOC 2 Compliance for E-Signature Platforms: Complete 2026 Guide",
+    description:
+      "Everything you need to know about SOC 2 certification for e-signature platforms. Learn about Type I vs Type II, audit requirements, and why SOC 2 matters for secure document signing.",
+    keywords: [
+      "SOC 2 compliance",
+      "SOC 2 certification",
+      "e-signature security",
+      "data security audit",
+      "trust service criteria",
+      "SOC 2 Type II",
+      "enterprise security compliance",
+    ],
+    image:
+      "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80",
     content: `
 # SOC 2 Compliance for E-Signature Platforms: Complete 2026 Guide
 
@@ -8002,19 +8158,32 @@ We maintain SOC 2 Type II certification with annual audits because we know your 
 **About the Author:**
 Thomas Wright is a security and compliance consultant specializing in SOC 2 preparation for SaaS companies. He has guided over 50 startups through their first SOC 2 audits and maintains certifications in CISSP, CISA, and ISO 27001 Lead Auditor.
 `,
-    author: 'Thomas Wright',
-    authorRole: 'Security & Compliance Consultant',
-    date: 'Dec 5, 2025',
-    readTime: '17 min read',
-    category: 'Compliance',
-    tags: ['SOC 2', 'Compliance', 'Audit', 'Security'],
+    author: "Thomas Wright",
+    authorRole: "Security & Compliance Consultant",
+    date: "Dec 5, 2025",
+    readTime: "17 min read",
+    category: "Compliance",
+    tags: ["SOC 2", "Compliance", "Audit", "Security"],
   },
 
-  'enterprise-security-esignatures': {
-    title: 'Enterprise Security for E-Signatures: Complete Guide to Secure Digital Signing',
-    description: 'Comprehensive guide to enterprise-grade security for electronic signature platforms. Learn about compliance frameworks, security controls, risk management, and best practices for protecting sensitive business documents.',
-    keywords: ['enterprise security', 'e-signature security', 'electronic signature compliance', 'digital signature encryption', 'document security', 'SOC 2', 'HIPAA', 'GDPR', 'ISO 27001', 'zero trust'],
-    image: '/images/blog/enterprise-security-esignatures.jpg',
+  "enterprise-security-esignatures": {
+    title:
+      "Enterprise Security for E-Signatures: Complete Guide to Secure Digital Signing",
+    description:
+      "Comprehensive guide to enterprise-grade security for electronic signature platforms. Learn about compliance frameworks, security controls, risk management, and best practices for protecting sensitive business documents.",
+    keywords: [
+      "enterprise security",
+      "e-signature security",
+      "electronic signature compliance",
+      "digital signature encryption",
+      "document security",
+      "SOC 2",
+      "HIPAA",
+      "GDPR",
+      "ISO 27001",
+      "zero trust",
+    ],
+    image: "/images/blog/enterprise-security-esignatures.jpg",
     content: `
 # Enterprise Security for E-Signatures: Complete Guide to Secure Digital Signing
 
@@ -8434,35 +8603,43 @@ Schedule a security consultation with SpaceSign's enterprise team to discuss you
 **About the Author:**
 Michael Chen is a Chief Information Security Officer (CISO) with 15+ years of experience securing enterprise document workflows. He holds CISSP, CISM, and CCSP certifications and has led security programs for Fortune 500 companies across financial services, healthcare, and technology sectors.
 `,
-    author: 'Michael Chen',
-    authorRole: 'Chief Information Security Officer',
-    date: 'Dec 8, 2025',
-    readTime: '16 min read',
-    category: 'Security',
-    tags: ['Enterprise Security', 'Compliance', 'Encryption', 'Zero Trust', 'HIPAA', 'GDPR'],
-  },
-  'space-sign-zapier-integration': {
-    title: 'Automate Your E-Signature Workflows with Space Sign on Zapier',
-    description: 'Space Sign is now available as a native node on Zapier. Learn how to connect your e-signature and contract workflows to 7,000+ apps—no code required—and save hours every week.',
-    keywords: [
-      'Space Sign Zapier integration',
-      'e-signature automation',
-      'Zapier e-signature',
-      'automate contract signing',
-      'Space Sign automation',
-      'no-code e-signature',
-      'Zapier workflow automation',
-      'digital signature integration',
-      'contract automation Zapier',
-      'SpaceSign Zapier node',
+    author: "Michael Chen",
+    authorRole: "Chief Information Security Officer",
+    date: "Dec 8, 2025",
+    readTime: "16 min read",
+    category: "Security",
+    tags: [
+      "Enterprise Security",
+      "Compliance",
+      "Encryption",
+      "Zero Trust",
+      "HIPAA",
+      "GDPR",
     ],
-    image: '/screenshots/zapeire.png',
-    author: 'Bilal Prathap',
-    authorRole: 'Product Manager, Integrations',
-    date: 'Mar 18, 2026',
-    readTime: '9 min read',
-    category: 'Integrations',
-    tags: ['Zapier', 'Automation', 'Integrations', 'No-Code', 'Workflow'],
+  },
+  "space-sign-zapier-integration": {
+    title: "Automate Your E-Signature Workflows with Space Sign on Zapier",
+    description:
+      "Space Sign is now available as a native node on Zapier. Learn how to connect your e-signature and contract workflows to 7,000+ apps—no code required—and save hours every week.",
+    keywords: [
+      "Space Sign Zapier integration",
+      "e-signature automation",
+      "Zapier e-signature",
+      "automate contract signing",
+      "Space Sign automation",
+      "no-code e-signature",
+      "Zapier workflow automation",
+      "digital signature integration",
+      "contract automation Zapier",
+      "SpaceSign Zapier node",
+    ],
+    image: "/screenshots/zapeire.png",
+    author: "Bilal Prathap",
+    authorRole: "Product Manager, Integrations",
+    date: "Mar 18, 2026",
+    readTime: "9 min read",
+    category: "Integrations",
+    tags: ["Zapier", "Automation", "Integrations", "No-Code", "Workflow"],
     content: `
 # Automate Your E-Signature Workflows with Space Sign on Zapier
 
