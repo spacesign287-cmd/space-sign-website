@@ -34,7 +34,7 @@ const blogPosts = [
     authorRole: 'AI Research Lead',
     date: 'Jan 6, 2026',
     readTime: '12 min read',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80',
+    image: '/screenshots/ai-compare.png',
     featured: true,
     tags: ['AI', 'Machine Learning', 'Contract Analysis', 'Automation'],
     icon: Cpu,
@@ -82,7 +82,7 @@ const blogPosts = [
     authorRole: 'Product Analyst',
     date: 'Dec 28, 2025',
     readTime: '14 min read',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
+    image: '/screenshots/satanded-compare-sidebyside.png',
     featured: true,
     tags: ['Comparison', 'DocuSign', 'Adobe Sign', 'Features'],
     icon: TrendingUp,
@@ -178,7 +178,7 @@ const blogPosts = [
     authorRole: 'AI Research Lead',
     date: 'Dec 12, 2025',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&q=80',
+    image: '/screenshots/single-document-chat.png',
     featured: false,
     tags: ['AI', 'Document Chat', 'Contract Analysis', 'Features'],
     icon: Cpu,
@@ -295,6 +295,22 @@ const blogPosts = [
     tags: ['SOC 2', 'Compliance', 'Audit', 'Security'],
     icon: Shield,
   },
+  {
+    id: 19,
+    slug: 'space-sign-zapier-integration',
+    title: 'Automate Your E-Signature Workflows with Space Sign on Zapier',
+    excerpt: 'Space Sign is now available as a native node on Zapier. Connect your contract signing workflows to 7,000+ apps—no code required—and save hours every week.',
+    category: 'Integrations',
+    categoryColor: 'bg-orange-100 text-orange-700',
+    author: 'Bilal Prathap',
+    authorRole: 'Product Manager, Integrations',
+    date: 'Mar 18, 2026',
+    readTime: '9 min read',
+    image: '/screenshots/zapeire.png',
+    featured: true,
+    tags: ['Zapier', 'Automation', 'Integrations', 'No-Code', 'Workflow'],
+    icon: Zap,
+  },
 ];
 
 const categories = [
@@ -306,6 +322,7 @@ const categories = [
   { name: 'Industry', icon: Building2, count: blogPosts.filter(p => p.category === 'Industry').length },
   { name: 'Tutorials', icon: BookOpen, count: blogPosts.filter(p => p.category === 'Tutorials').length },
   { name: 'Comparison', icon: TrendingUp, count: blogPosts.filter(p => p.category === 'Comparison').length },
+  { name: 'Integrations', icon: Workflow, count: blogPosts.filter(p => p.category === 'Integrations').length },
 ];
 
 export default function BlogListing() {

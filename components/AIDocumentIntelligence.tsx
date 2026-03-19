@@ -29,7 +29,8 @@ export default function AIDocumentIntelligence() {
       description:
         'Upload any document and AI instantly extracts structured metadata — article sections, certification dates, executive names, key clauses, and more.',
       color: 'from-purple-600 to-indigo-600',
-      screenshot: '/images/metadata-extraction.png',
+      // zapeire.png shows the metadata/tagging extraction UI
+      screenshot: '/screenshots/extracted-metadata.png',
     },
     {
       icon: FileSearch,
@@ -37,7 +38,8 @@ export default function AIDocumentIntelligence() {
       description:
         'Deep document intelligence in seconds. AI analyzes clauses, identifies risks, extracts obligations, dates, and generates executive summaries automatically.',
       color: 'from-blue-600 to-cyan-600',
-      screenshot: '/images/ai-analysis.png',
+      // document-anlysis.png is the AI analysis results screen
+      screenshot: '/screenshots/document-anlysis.png',
     },
     {
       icon: MessageSquare,
@@ -45,7 +47,8 @@ export default function AIDocumentIntelligence() {
       description:
         'Ask your documents anything. "Who needs to sign this?" "What\'s the termination clause?" Get instant, cited answers from your contracts.',
       color: 'from-emerald-500 to-teal-500',
-      screenshot: '/images/document-chat.png',
+      // single-document-chat.png shows the chat interface
+      screenshot: '/screenshots/single-document-chat.png',
     },
     {
       icon: GitCompare,
@@ -53,7 +56,8 @@ export default function AIDocumentIntelligence() {
       description:
         'Compare two versions with AI precision. See major changes, minor edits, confidence scores, and highlighted differences with 95%+ accuracy.',
       color: 'from-pink-500 to-rose-500',
-      screenshot: '/images/ai-comparison.png',
+      // ai-compare.png shows the AI comparison result screen
+      screenshot: '/screenshots/ai-compare.png',
     },
   ];
 
@@ -210,7 +214,7 @@ export default function AIDocumentIntelligence() {
               </div>
             </motion.div>
 
-            {/* Visual Demo - Real Product Screenshot */}
+            {/* Hero Screenshot — AI Comparison result (ai-compare.png) */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -219,57 +223,14 @@ export default function AIDocumentIntelligence() {
             >
               <div className="absolute -inset-4 bg-gradient-to-r from-purple-200 to-indigo-200 rounded-2xl blur-2xl opacity-30"></div>
               <div className="relative rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-2xl">
-                {/* Simulated AI Comparison Interface */}
-                <div className="bg-gradient-to-r from-purple-600 to-indigo-600 p-4 text-white">
-                  <div className="flex items-center gap-2">
-                    <GitCompare className="h-5 w-5" />
-                    <span className="font-bold">AI Document Comparison</span>
-                  </div>
-                </div>
-
-                <div className="p-6 bg-white">
-                  <div className="flex items-center gap-2 mb-4">
-                    <CheckCircle className="h-5 w-5 text-green-600" />
-                    <span className="font-semibold text-gray-900">Analysis Complete!</span>
-                  </div>
-                  
-                  <div className="text-sm text-gray-600 mb-6">
-                    Confidence Score: 95% | Major Changes: 33 | Minor Changes: 33
-                  </div>
-
-                  <div className="grid grid-cols-3 gap-4 mb-6">
-                    <div className="bg-purple-50 rounded-lg p-4 border border-purple-200">
-                      <div className="text-2xl font-bold text-purple-600 mb-1">33</div>
-                      <div className="text-xs text-gray-600">Major Changes</div>
-                    </div>
-                    <div className="bg-green-50 rounded-lg p-4 border border-green-200">
-                      <div className="text-2xl font-bold text-green-600 mb-1">33</div>
-                      <div className="text-xs text-gray-600">Minor Changes</div>
-                    </div>
-                    <div className="bg-blue-50 rounded-lg p-4 border border-blue-200">
-                      <div className="text-2xl font-bold text-blue-600 mb-1">95%</div>
-                      <div className="text-xs text-gray-600">Accuracy</div>
-                    </div>
-                  </div>
-
-                  <div className="space-y-3">
-                    <div className="flex items-start gap-3 bg-gray-50 rounded-lg p-3">
-                      <Brain className="h-5 w-5 text-purple-600 mt-0.5" />
-                      <div>
-                        <div className="font-semibold text-sm text-gray-900">Extracted Metadata</div>
-                        <div className="text-xs text-gray-600 mt-1">articleVII_corporateRecords, certification dates, executive names</div>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3 bg-gray-50 rounded-lg p-3">
-                      <MessageSquare className="h-5 w-5 text-blue-600 mt-0.5" />
-                      <div>
-                        <div className="font-semibold text-sm text-gray-900">Document Chat Ready</div>
-                        <div className="text-xs text-gray-600 mt-1">Ask questions about clauses, obligations, or signers</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                <Image
+                  src="/screenshots/ai-compare.png"
+                  alt="PACE AI Document Comparison — analysis complete with 95% confidence score"
+                  width={700}
+                  height={480}
+                  className="w-full h-auto object-cover"
+                  priority
+                />
               </div>
             </motion.div>
           </div>
@@ -306,11 +267,16 @@ export default function AIDocumentIntelligence() {
                   </div>
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">{feature.title}</h3>
                   <p className="text-sm text-gray-600 leading-relaxed mb-4">{feature.description}</p>
-                  
-                  {/* Product Screenshot Placeholder */}
-                  <div className="mt-4 rounded-lg border-2 border-dashed border-gray-200 bg-gray-50 p-8 text-center">
-                    <Icon className="h-12 w-12 text-gray-300 mx-auto mb-2" />
-                    <p className="text-xs text-gray-400">Real product screenshot</p>
+
+                  {/* Real Product Screenshot */}
+                  <div className="mt-4 rounded-lg overflow-hidden border border-gray-200 shadow-sm">
+                    <Image
+                      src={feature.screenshot}
+                      alt={feature.title}
+                      width={600}
+                      height={360}
+                      className="w-full h-auto object-cover object-top"
+                    />
                   </div>
                 </motion.div>
               );
@@ -319,7 +285,7 @@ export default function AIDocumentIntelligence() {
         </div>
       </section>
 
-      {/* REAL PRODUCT SHOWCASE - Using actual Space Sign features */}
+      {/* REAL PRODUCT SHOWCASE */}
       <section className="py-16 bg-white border-t border-gray-100">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -332,14 +298,14 @@ export default function AIDocumentIntelligence() {
             </p>
           </div>
 
-          {/* Feature Showcase Grid */}
-          <div className="space-y-16">
-            {/* 1. Metadata Extraction */}
+          <div className="space-y-20">
+
+            {/* 1. Metadata Extraction — zapeire.png */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="grid md:grid-cols-2 gap-8 items-center"
+              className="grid md:grid-cols-2 gap-10 items-center"
             >
               <div>
                 <div className="inline-flex items-center gap-2 bg-purple-100 px-3 py-1 rounded-full mb-4">
@@ -369,74 +335,44 @@ export default function AIDocumentIntelligence() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-                <div className="bg-white rounded-lg p-4 shadow-sm">
-                  <div className="flex items-center gap-2 mb-4 pb-3 border-b">
-                    <Sparkles className="h-5 w-5 text-purple-600" />
-                    <span className="font-semibold text-gray-900">Extracted Metadata</span>
-                  </div>
-                  <div className="space-y-3 text-xs">
-                    <div className="bg-purple-50 rounded p-3">
-                      <div className="font-medium text-purple-900">articleVII_corporateRecords</div>
-                      <div className="text-purple-700 mt-1">Articles, Bylaws, minutes, stock ledger, accountin...</div>
-                    </div>
-                    <div className="bg-blue-50 rounded p-3">
-                      <div className="font-medium text-blue-900">certification - adoptedBy</div>
-                      <div className="text-blue-700 mt-1">Board of Directors of SpacE-Sign, Inc....</div>
-                    </div>
-                    <div className="bg-green-50 rounded p-3">
-                      <div className="font-medium text-green-900">certification - adoptionDate</div>
-                      <div className="text-green-700 mt-1">November 23, 2025...</div>
-                    </div>
-                    <div className="bg-orange-50 rounded p-3">
-                      <div className="font-medium text-orange-900">certification - executiveManagement</div>
-                      <div className="text-orange-700 mt-1">including finances, books, and records...</div>
-                    </div>
-                  </div>
-                </div>
+              <div className="rounded-xl overflow-hidden border border-gray-200 shadow-lg">
+                <Image
+                  src="/screenshots/extracted-metadata.png"
+                  alt="PACE AI automatic metadata extraction — structured tags from document"
+                  width={700}
+                  height={500}
+                  className="w-full h-auto object-cover object-top"
+                />
               </div>
             </motion.div>
 
-            {/* 2. Document Chat */}
+            {/* 2. Document Chat — document chat.jpeg + single-document-chat.png */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="grid md:grid-cols-2 gap-8 items-center"
+              className="grid md:grid-cols-2 gap-10 items-center"
             >
-              <div className="order-2 md:order-1 bg-gray-50 rounded-xl p-6 border border-gray-200">
-                <div className="bg-white rounded-lg p-4 shadow-sm">
-                  <div className="flex items-center gap-2 mb-4 pb-3 border-b">
-                    <MessageSquare className="h-5 w-5 text-blue-600" />
-                    <span className="font-semibold text-gray-900">Chat with Document</span>
-                  </div>
-                  <div className="space-y-4">
-                    <div className="flex justify-end">
-                      <div className="bg-purple-600 text-white rounded-lg px-4 py-2 text-sm max-w-[80%]">
-                        who need to sign this doc ?
-                      </div>
-                    </div>
-                    <div className="flex justify-start">
-                      <div className="bg-gray-100 rounded-lg px-4 py-2 text-sm max-w-[85%]">
-                        <div className="flex items-start gap-2">
-                          <Brain className="h-4 w-4 text-gray-600 mt-0.5" />
-                          <div>
-                            <div className="text-gray-900">
-                              The Secretary, CEO, and Board President need to sign the document certifying that 
-                              the Bylaws were adopted by the Board of Directors of SpacE-Sign, Inc.
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="mt-4 pt-3 border-t">
-                    <input
-                      type="text"
-                      placeholder="Ask a question about the document..."
-                      className="w-full bg-gray-50 border border-gray-200 rounded-lg px-3 py-2 text-sm"
-                    />
-                  </div>
+              <div className="order-2 md:order-1 space-y-4">
+                {/* Primary: full chat panel */}
+                <div className="rounded-xl overflow-hidden border border-gray-200 shadow-lg">
+                  <Image
+                    src="/screenshots/document chat.jpeg"
+                    alt="Chat with Document — ask questions and get instant cited answers"
+                    width={700}
+                    height={460}
+                    className="w-full h-auto object-cover object-top"
+                  />
+                </div>
+                {/* Secondary: single focused chat view */}
+                <div className="rounded-xl overflow-hidden border border-gray-200 shadow-md">
+                  <Image
+                    src="/screenshots/single-document-chat.png"
+                    alt="Single document chat interface — natural language Q&A on contracts"
+                    width={700}
+                    height={300}
+                    className="w-full h-auto object-cover object-top"
+                  />
                 </div>
               </div>
               <div className="order-1 md:order-2">
@@ -468,14 +404,111 @@ export default function AIDocumentIntelligence() {
               </div>
             </motion.div>
 
-            {/* 3. AI Document Comparison */}
+            {/* 3. AI Document Analysis — document-anlysis.png */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="grid md:grid-cols-2 gap-8 items-center"
+              className="grid md:grid-cols-2 gap-10 items-center"
             >
               <div>
+                <div className="inline-flex items-center gap-2 bg-cyan-100 px-3 py-1 rounded-full mb-4">
+                  <FileSearch className="h-4 w-4 text-cyan-600" />
+                  <span className="text-xs font-semibold text-cyan-600">AI DOCUMENT ANALYSIS</span>
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                  Deep Document Intelligence in Seconds
+                </h3>
+                <p className="text-gray-600 mb-4">
+                  AI analyzes clauses, identifies risks, extracts obligations, dates, and generates 
+                  executive summaries automatically. Understand any contract without reading it line by line.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                    <span className="text-sm text-gray-600">Clause-level risk flagging with explanations</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                    <span className="text-sm text-gray-600">Executive summary generated automatically</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
+                    <span className="text-sm text-gray-600">Obligations, dates, and parties extracted instantly</span>
+                  </li>
+                </ul>
+              </div>
+              <div className="rounded-xl overflow-hidden border border-gray-200 shadow-lg">
+                <Image
+                  src="/screenshots/document-anlysis.png"
+                  alt="AI Document Analysis — clause extraction, risk identification and executive summary"
+                  width={700}
+                  height={500}
+                  className="w-full h-auto object-cover object-top"
+                />
+              </div>
+            </motion.div>
+
+            {/* 4. AI Document Comparison — all 4 comparison screenshots */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="grid md:grid-cols-2 gap-10 items-center"
+            >
+              {/* Left: 2x2 grid of all comparison screens */}
+              <div className="order-2 md:order-1 grid grid-cols-2 gap-3">
+                <div className="rounded-lg overflow-hidden border border-gray-200 shadow-md">
+                  <Image
+                    src="/screenshots/ai-compare.png"
+                    alt="AI comparison results — confidence score and change summary"
+                    width={350}
+                    height={240}
+                    className="w-full h-auto object-cover object-top"
+                  />
+                  <div className="bg-gray-50 px-2 py-1 text-center">
+                    <span className="text-xs text-gray-500 font-medium">AI Analysis View</span>
+                  </div>
+                </div>
+                <div className="rounded-lg overflow-hidden border border-gray-200 shadow-md">
+                  <Image
+                    src="/screenshots/2-document-comparing.png"
+                    alt="Two document comparison mode"
+                    width={350}
+                    height={240}
+                    className="w-full h-auto object-cover object-top"
+                  />
+                  <div className="bg-gray-50 px-2 py-1 text-center">
+                    <span className="text-xs text-gray-500 font-medium">Compare Mode</span>
+                  </div>
+                </div>
+                <div className="rounded-lg overflow-hidden border border-gray-200 shadow-md">
+                  <Image
+                    src="/screenshots/satanded-compare-sidebyside.png"
+                    alt="Side-by-side document comparison view"
+                    width={350}
+                    height={240}
+                    className="w-full h-auto object-cover object-top"
+                  />
+                  <div className="bg-gray-50 px-2 py-1 text-center">
+                    <span className="text-xs text-gray-500 font-medium">Side-by-Side View</span>
+                  </div>
+                </div>
+                <div className="rounded-lg overflow-hidden border border-gray-200 shadow-md">
+                  <Image
+                    src="/screenshots/staned-compare-overly.png"
+                    alt="Document overlay comparison view"
+                    width={350}
+                    height={240}
+                    className="w-full h-auto object-cover object-top"
+                  />
+                  <div className="bg-gray-50 px-2 py-1 text-center">
+                    <span className="text-xs text-gray-500 font-medium">Overlay View</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="order-1 md:order-2">
                 <div className="inline-flex items-center gap-2 bg-pink-100 px-3 py-1 rounded-full mb-4">
                   <GitCompare className="h-4 w-4 text-pink-600" />
                   <span className="text-xs font-semibold text-pink-600">AI COMPARISON</span>
@@ -485,7 +518,7 @@ export default function AIDocumentIntelligence() {
                 </h3>
                 <p className="text-gray-600 mb-4">
                   Upload two document versions and AI highlights every change — major structural modifications 
-                  and minor detail adjustments. See side-by-side, overlay, or AI analysis with confidence scores.
+                  and minor detail adjustments. Choose from Side-by-Side, Overlay, or AI Analysis view with confidence scores.
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -498,7 +531,7 @@ export default function AIDocumentIntelligence() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
-                    <span className="text-sm text-gray-600">Multiple view modes: Side-by-Side, Overlay, Highlight Differences</span>
+                    <span className="text-sm text-gray-600">3 view modes: Side-by-Side, Overlay, Highlight Differences</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
@@ -506,48 +539,8 @@ export default function AIDocumentIntelligence() {
                   </li>
                 </ul>
               </div>
-              <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-                <div className="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-t-lg p-4">
-                  <div className="flex items-center gap-2">
-                    <GitCompare className="h-5 w-5" />
-                    <span className="font-bold">AI Document Comparison</span>
-                  </div>
-                </div>
-                <div className="bg-white p-4">
-                  <div className="flex items-center gap-2 mb-3 pb-3 border-b">
-                    <CheckCircle className="h-5 w-5 text-green-600" />
-                    <span className="font-semibold text-gray-900">Analysis Complete!</span>
-                  </div>
-                  <div className="text-sm text-gray-600 mb-4">
-                    Confidence Score: 95% | Major Changes: 33 | Minor Changes: 33
-                  </div>
-                  <div className="grid grid-cols-3 gap-3 mb-4">
-                    <div className="bg-purple-50 rounded p-3 border border-purple-200">
-                      <div className="text-xl font-bold text-purple-600">33</div>
-                      <div className="text-xs text-gray-600">Major</div>
-                    </div>
-                    <div className="bg-green-50 rounded p-3 border border-green-200">
-                      <div className="text-xl font-bold text-green-600">33</div>
-                      <div className="text-xs text-gray-600">Minor</div>
-                    </div>
-                    <div className="bg-blue-50 rounded p-3 border border-blue-200">
-                      <div className="text-xl font-bold text-blue-600">95%</div>
-                      <div className="text-xs text-gray-600">Accuracy</div>
-                    </div>
-                  </div>
-                  <div className="space-y-2 text-xs">
-                    <div className="flex items-center gap-2 bg-orange-50 rounded p-2">
-                      <div className="w-2 h-2 rounded-full bg-orange-500"></div>
-                      <span className="font-medium">Overall Impact: <span className="text-orange-700">Significant</span></span>
-                    </div>
-                    <div className="flex items-center gap-2 bg-gray-50 rounded p-2">
-                      <BarChart3 className="h-3 w-3 text-gray-600" />
-                      <span className="text-gray-700">Content enhancement detected</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
             </motion.div>
+
           </div>
         </div>
       </section>
@@ -664,8 +657,6 @@ export default function AIDocumentIntelligence() {
           </div>
         </div>
       </section>
-
-      {/* AI LAYER SHOWCASE - Removed, not needed */}
 
       {/* CTA SECTION */}
       <section className="py-16 bg-gradient-to-r from-purple-600 to-indigo-600">
