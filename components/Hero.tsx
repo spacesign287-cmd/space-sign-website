@@ -1,7 +1,13 @@
+"use client";
+
+import { useState } from "react";
 import { Search, User, ArrowRight, Shield, FileCheck, Zap } from "lucide-react";
 import Image from "next/image";
+import AskAIBlock from "./AskAIBlock";
+import VideoModal from "./VideoModal";
 
 export default function Hero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const userName = "Space AI";
   const userEmail = "user@spaceai.com";
 
@@ -100,13 +106,14 @@ export default function Hero() {
                 Start Free E-Signature Trial
                 <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </a>
-              <a
-                href="/request-a-demo"
-                className="px-8 py-3.5 bg-white/70 backdrop-blur-sm text-gray-700 font-semibold rounded-full border-2 border-gray-300/70 hover:border-purple-600 hover:text-purple-600 hover:bg-white/90 transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+              <button
+                type="button"
+                onClick={() => setIsModalOpen(true)}
+                className="px-8 py-3.5 bg-white/70 backdrop-blur-sm text-gray-700 font-semibold rounded-full border-2 border-gray-300/70 hover:border-purple-600 hover:text-purple-600 hover:bg-white/90 transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-500"
                 aria-label="Watch SpaceSign AI demo"
               >
                 Watch Demo →
-              </a>
+              </button>
             </div>
 
             {/* Trust Indicators */}
@@ -244,7 +251,18 @@ export default function Hero() {
             </div>
           </div>
         </div>
+
+        {/* Ask AI Block */}
+        <AskAIBlock />
       </div>
+
+      <VideoModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        videoUrl="https://www.youtube.com/embed/S1GH4mJNewk"
+        thumbnailUrl="https://img.youtube.com/vi/S1GH4mJNewk/hqdefault.jpg"
+        title="Space Sign Product Demo"
+      />
     </section>
   );
 }

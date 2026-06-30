@@ -1,6 +1,8 @@
+import Link from 'next/link';
+
 interface FAQ {
   question: string;
-  answer: string;
+  answer: string | React.ReactNode;
 }
 
 export default function FAQ() {
@@ -12,8 +14,15 @@ export default function FAQ() {
     },
     {
       question: 'Does Space Sign comply with e-signature regulations?',
-      answer:
-        'Absolutely. Space Sign is designed to be compliant with major global e-signature laws and regulations, including ESIGN Act, UETA, and eIDAS, ensuring the legal validity and enforceability of your signed documents.',
+      answer: (
+        <>
+          Absolutely. Space Sign is designed to be compliant with major global e-signature laws and regulations, including ESIGN Act, UETA, and eIDAS, ensuring the legal validity and enforceability of your signed documents. For details on how we design and validate our AI systems for compliance and security, visit our{' '}
+          <Link href="/ai-trust" className="text-purple-650 hover:underline font-semibold">
+            AI Claims & Trust
+          </Link>{' '}
+          page.
+        </>
+      ),
     },
     {
       question: 'Can I integrate Space Sign with my existing business tools?',
@@ -34,6 +43,33 @@ export default function FAQ() {
       question: 'What kind of support does Space Sign offer?',
       answer:
         'We offer comprehensive support including an extensive knowledge base, video tutorials, and direct support channels. For premium plans, dedicated account management and priority support are available.',
+    },
+    {
+      question: "What types of clauses can Space Sign's AI identify in my contracts?",
+      answer:
+        "Space Sign's AI can automatically identify and extract key clause types including Confidentiality, Termination, Payment, Liability, Governing Law, and Force Majeure clauses, helping you quickly locate critical contract terms.",
+    },
+    {
+      question: "How accurate is Space Sign's AI contract analysis?",
+      answer:
+        "We have not yet published quantitative accuracy benchmarks for our AI features. Performance evaluation is ongoing, and users should review AI-generated outputs before relying on them for legal or business decisions.",
+    },
+    {
+      // TODO: confirm migration capabilities from other platforms
+      question: "Can I migrate my existing contracts from DocuSign, Adobe Sign, or PandaDoc?",
+      answer:
+        "You can upload your existing PDF documents to Space Sign for signing and AI-assisted analysis. Dedicated migration tools for specific platforms are not currently documented — contact our team if you have a large migration project and need guidance.",
+    },
+    {
+      // TODO: confirm if DOCX/other formats are supported — update this answer if so
+      question: "What file formats does Space Sign support?",
+      answer:
+        "Space Sign supports PDF documents for signing and AI analysis.",
+    },
+    {
+      question: "Does AI review replace the need for legal review?",
+      answer:
+        "No. Space Sign's AI assists by identifying clauses, generating summaries, and highlighting potential risks, but customers remain responsible for reviewing agreements before execution. AI does not replace qualified legal counsel.",
     },
   ];
 

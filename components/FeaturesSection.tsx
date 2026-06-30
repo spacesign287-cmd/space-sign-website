@@ -6,7 +6,7 @@ export default function Features() {
       icon: Zap,
       title: 'Lightning Fast E-Signing',
       description:
-        'Send or receive e-contracts instantly, with unbeatable speeds and reliable, near-zero latency processing you can trust.',
+        'Send or receive e-contracts instantly, with AI analysis running as you upload — no waiting for manual review to begin.',
       gradient: 'from-purple-50 to-purple-100/50',
       borderColor: 'border-purple-200/60',
       iconColor: 'text-purple-600',
@@ -36,7 +36,7 @@ export default function Features() {
       icon: Brain,
       title: 'Intelligent Workflow Automation',
       description:
-        'Our document templates are built with smart rules and logic that optimize your contract workflow, saving your business time and money.',
+        'Our document templates are built with smart rules and logic that replace hours of manual contract review with instant AI summaries, risk flags, and clause extraction — review what matters, skip what doesn\'t.',
       gradient: 'from-blue-50 to-blue-100/50',
       borderColor: 'border-blue-200/60',
       iconColor: 'text-blue-600',

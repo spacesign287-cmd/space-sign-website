@@ -40,6 +40,14 @@ module.exports = {
       '/pricing': 0.8,
       '/request-a-demo': 0.8,
       '/enterprise': 0.8,
+      '/ai-trust': 0.8,
+      '/ai-systems-reference': 0.7,
+      '/security': 0.7,
+      '/compliance': 0.7,
+      '/audit-trail-explained': 0.6,
+      '/contract-template-library': 0.6,
+      '/contract-starter-kit': 0.6,
+      '/signature-readiness-checklist': 0.6,
     };
 
     // Check for exact match first

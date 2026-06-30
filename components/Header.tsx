@@ -22,7 +22,7 @@ const contactItems: MenuItem[] = [
 ];
 
 const industriesItems: MenuItem[] = [
-  { name: 'Accounting and Tax', href: '/industries/accounting-and-tax', icon: Calculator, description: 'Save time and support your compliance requirements.' },
+  { name: 'Accounting and Tax', href: '/industries/accounting-and-tax', icon: Calculator, description: 'Automate client sign-offs and support your compliance requirements.' },
   { name: 'Construction', href: '/industries/construction', icon: Hammer, description: 'Build digital agreement workflows.' },
   { name: 'Education', href: '/industries/education', icon: GraduationCap, description: 'Speed up paperwork for students and staff.' },
   //{ name: 'Financial Services', href: '/industries/financial-services', icon: DollarSign, description: 'Modernize financial services with digital agreements.' },
@@ -58,6 +58,7 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
     { name: 'Use Cases', href: '/industries', icon: Lamp, description: 'Pre-built workflows and templates for common business processes' },
     { name: 'Comparison', href: '/products/comparison', icon: Laptop, description: 'Compare SpaceSign with other e-signature and digital notarization solutions' },
     { name: 'vs DocuSign', href: '/vs/docusign', icon: Laptop, description: 'Space Sign vs DocuSign: Better AI, lower cost comparison' },
+    { name: 'AI Trust', href: '/ai-trust', icon: Shield, description: 'Read about how we design, validate, and secure our AI systems.' },
   ],
 };
 
