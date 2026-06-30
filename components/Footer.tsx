@@ -1,6 +1,7 @@
 import { Instagram, Linkedin, Twitter, Youtube, Github } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { ecosystemLinks } from '@/data/ecosystem-links';
 
 export default function Footer() {
   return (
@@ -55,7 +56,33 @@ export default function Footer() {
 
           {/* Right: company links */}
           <div className="w-full md:flex-1">
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+            <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
+              <div>
+                <h2 className="text-m font-bold text-white/80">Space AI Ecosystem</h2>
+                <div className="mt-3 flex flex-col gap-3">
+                  {ecosystemLinks.map((link) =>
+                    link.isExternal ? (
+                      <a
+                        key={link.name}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-white/50 transition-colors hover:text-white"
+                      >
+                        {link.name}
+                      </a>
+                    ) : (
+                      <Link
+                        key={link.name}
+                        href={link.url}
+                        className="text-sm text-white/50 transition-colors hover:text-white"
+                      >
+                        {link.name}
+                      </Link>
+                    )
+                  )}
+                </div>
+              </div>
               <div>
                 <h2 className="text-m font-bold text-white/80">Products</h2>
                 <div className="mt-3 flex flex-col gap-3">
@@ -71,6 +98,52 @@ export default function Footer() {
                   <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
                     Intelligent Agreement Management
                   </Link>
+                  <Link href="/pricing" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Pricing
+                  </Link>
+                  <Link href="/compare" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Compare
+                  </Link>
+                </div>
+              </div>
+              <div>
+                <h2 className="text-m font-bold text-white/80">Resources</h2>
+                <div className="mt-3 flex flex-col gap-3">
+                  <Link href="/contract-template-library" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Contract Template Library
+                  </Link>
+                  <Link href="/contract-starter-kit" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Contract Starter Kit
+                  </Link>
+                  <Link href="/signature-readiness-checklist" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Signature Readiness Checklist
+                  </Link>
+                  <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Blog
+                  </Link>
+                  <Link href="/videos" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Demo
+                  </Link>
+                </div>
+              </div>
+              <div>
+                <h2 className="text-m font-bold text-white/80">Trust & Security</h2>
+                <div className="mt-3 flex flex-col gap-3">
+                  <Link href="/ai-trust" className="text-sm text-white/50 transition-colors hover:text-white">
+                    AI Trust
+                  </Link>
+                  <Link href="/ai-systems-reference" className="text-sm text-white/50 transition-colors hover:text-white">
+                    AI Systems Reference
+                  </Link>
+                  <Link href="/security" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Security
+                  </Link>
+                  <Link href="/compliance" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Compliance
+                  </Link>
+                  <Link href="/audit-trail-explained" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Audit Trail Explained
+                  </Link>
                 </div>
               </div>
               <div>
@@ -79,8 +152,8 @@ export default function Footer() {
                   <Link href="/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
                     About Us
                   </Link>
-                  <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Blog
+                  <Link href="/industries" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Industries
                   </Link>
                   <Link href="/request-a-demo" className="text-sm text-white/50 transition-colors hover:text-white">
                     Contact
@@ -94,14 +167,17 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-3 flex justify-center items-center gap-4">
-          <Link href="/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
-            Terms of Service
-          </Link>
           <Link href="/termspolicy/privacypolicy" className="text-white/50 transition-colors hover:text-white">
             Privacy Policy
           </Link>
+          <Link href="/termspolicy/terms" className="text-white/50 transition-colors hover:text-white">
+            Terms of Service
+          </Link>
           <Link href="/termspolicy/cookies" className="text-white/50 transition-colors hover:text-white">
             Cookie Policy
+          </Link>
+          <Link href="/sitemap.xml" className="text-white/50 transition-colors hover:text-white">
+            Sitemap
           </Link>
         </div>
 

@@ -113,7 +113,7 @@ export default function AboutUs() {
               { title: 'User‑first design', desc: 'Simple for the people using it daily.', icon: <User className="h-5 w-5" /> },
               { title: 'Security by default', desc: 'Privacy & trust built into every layer.', icon: <ShieldCheck className="h-5 w-5" /> },
               { title: 'Reliability', desc: 'Resilient sync & storage for field work.', icon: <RefreshCcw className="h-5 w-5" /> },
-              { title: 'Practical innovation', desc: 'AI only where it prevents errors & saves time.', icon: <Cpu className="h-5 w-5" /> },
+              { title: 'Practical innovation', desc: 'AI only where it prevents errors & accelerates document workflows.', icon: <Cpu className="h-5 w-5" /> },
               { title: 'Partnership', desc: 'Measured by customer outcomes achieved.', icon: <Handshake className="h-5 w-5" /> },
             ].map(v => (
               <div

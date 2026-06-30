@@ -43,6 +43,8 @@ const featureComparisonData: FeatureComparison[] = [
   { feature: 'Templates', spacesign: 'Unlimited', docusign: 'Tier-limited' },
   { feature: 'Bulk Send', spacesign: true, docusign: 'Premium only' },
   { feature: 'Custom Branding', spacesign: true, docusign: 'Business+ only' },
+  // TODO(Product/Legal): Verify SOC 2 Type II and HIPAA claims on this 
+  // page are real before next deploy. Currently unverified.
   { feature: 'HIPAA Compliance', spacesign: true, docusign: true },
   { feature: 'SOC 2 Type II', spacesign: true, docusign: true },
   { feature: 'eIDAS Compliance', spacesign: true, docusign: true },

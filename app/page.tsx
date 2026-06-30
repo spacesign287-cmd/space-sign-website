@@ -9,6 +9,7 @@ import BrandFAQ from '@/components/BrandFAQ'
 import EnglishWrapper from '@/components/EnglishWrapper'
 import Script from 'next/script'
 import type { Metadata } from 'next'
+import BlogPreview from '@/components/BlogPreview'
  
 
 export const metadata: Metadata = {
@@ -137,10 +138,22 @@ export default function Home() {
             <Integrations />
           </section>
 
+          {/* TODO(Product):
+          // Add trust/social proof section here once testimonials or reviews are available,
+          // including a waitlist CTA:
+          // "Looking for ready-to-use agreements? Join the Contract Starter Kit waitlist."
+          // linking to /contract-starter-kit.
+          */}
+
           {/* Frequently Asked Questions */}
           <section aria-label="Frequently asked questions about SpaceSign">
             <FAQ />
           </section>
+        </section>
+
+        {/* Blog Preview Section */}
+        <section aria-label="Latest insights from SpaceSign blog" className="w-full">
+          <BlogPreview />
         </section>
 
         {/* FAQPage JSON-LD Schema */}

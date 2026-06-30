@@ -1,0 +1,23 @@
+[
+  {
+    "workflow": "Contract Review",
+    "claim": "PENDING_REAL_DATA",
+    "qualitativeFallback": "Replace hours of manual contract review with instant AI summaries, risk flags, and clause extraction — review what matters, skip what doesn't.",
+    "methodology": "PENDING_REAL_DATA",
+    "verified": false
+  },
+  {
+    "workflow": "Clause Lookup",
+    "claim": "PENDING_REAL_DATA", 
+    "qualitativeFallback": "Find any critical clause or date instantly instead of scanning agreements page by page.",
+    "methodology": "PENDING_REAL_DATA",
+    "verified": false
+  },
+  {
+    "workflow": "Risk Identification",
+    "claim": "PENDING_REAL_DATA",
+    "qualitativeFallback": "Surface potential liabilities and unusual terms automatically as part of the document upload process.",
+    "methodology": "PENDING_REAL_DATA",
+    "verified": false
+  }
+]

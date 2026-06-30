@@ -24,6 +24,33 @@ const faqs = [
     answer:
       "You can start with the free tier instantly or book a guided demo to see Document Chat, AI analysis, and connected workflows in action.",
   },
+  {
+    question: "What types of clauses can Space Sign's AI identify in my contracts?",
+    answer:
+      "Space Sign's AI can automatically identify and extract key clause types including Confidentiality, Termination, Payment, Liability, Governing Law, and Force Majeure clauses, helping you quickly locate critical contract terms.",
+  },
+  {
+    question: "How accurate is Space Sign's AI contract analysis?",
+    answer:
+      "We have not yet published quantitative accuracy benchmarks for our AI features. Performance evaluation is ongoing, and users should review AI-generated outputs before relying on them for legal or business decisions.",
+  },
+  {
+    // TODO: confirm migration capabilities from other platforms
+    question: "Can I migrate my existing contracts from DocuSign, Adobe Sign, or PandaDoc?",
+    answer:
+      "You can upload your existing PDF documents to Space Sign for signing and AI-assisted analysis. Dedicated migration tools for specific platforms are not currently documented — contact our team if you have a large migration project and need guidance.",
+  },
+  {
+    // TODO: confirm if DOCX/other formats are supported — update this answer if so
+    question: "What file formats does Space Sign support?",
+    answer:
+      "Space Sign supports PDF documents for signing and AI analysis.",
+  },
+  {
+    question: "Does AI review replace the need for legal review?",
+    answer:
+      "No. Space Sign's AI assists by identifying clauses, generating summaries, and highlighting potential risks, but customers remain responsible for reviewing agreements before execution. AI does not replace qualified legal counsel.",
+  },
 ];
 
 export default function BrandFAQ() {
