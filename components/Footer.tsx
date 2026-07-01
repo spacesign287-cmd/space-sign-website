@@ -11,7 +11,7 @@ export default function Footer() {
         {/* Top section: brand + company */}
         <div className="mb-16 flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
 
-          {/* Left: brand/info/social */}
+          {/* Left: brand/info/social. */}
           <div className="max-w-md">
             <Link
               href="/"
