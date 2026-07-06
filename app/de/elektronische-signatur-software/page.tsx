@@ -54,15 +54,6 @@ export const metadata: Metadata = {
     images: ['/images/spacesign-esignature-twitter.jpg'],
     creator: '@spacesign',
   },
-  alternates: {
-    canonical: '/de/elektronische-signatur-software',
-    languages: {
-      'de': '/de/elektronische-signatur-software',
-      'en': '/electronic-signature-software',
-      'zh': '/chinese/products/e-signature',
-      'ja': '/ja-jp/products/e-signature',
-    },
-  },
   robots: {
     index: true,
     follow: true,

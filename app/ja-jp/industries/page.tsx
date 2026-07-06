@@ -5,10 +5,7 @@ export const metadata: Metadata = {
     title: '対象業界 | Space Sign',
     description:
         'Space Signがヘルスケアから不動産まで、各業界に合わせたカスタム電子署名ソリューションを提供する方法をご覧ください。',
-    alternates: {
-        canonical: '/ja-jp/industries',
-    },
-};
+    };
 
 const industriesItems = [
     {

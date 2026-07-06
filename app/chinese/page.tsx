@@ -15,9 +15,6 @@ export const metadata: Metadata = {
     title: '最佳企业电子签名软件 | SpaceSign',
     description: '领先的企业级数字签名软件。安全的在线合同签署。',
   },
-  alternates: {
-    canonical: '/chinese',
-  },
   keywords: [
     '电子签名',
     '数字签名',

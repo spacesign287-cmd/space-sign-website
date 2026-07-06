@@ -680,10 +680,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             type: 'article',
             images: [post.image],
         },
-        alternates: {
-            canonical: `/chinese/blog/${slug}`,
-        },
-    };
+        };
 }
 
 export default async function ChineseBlogPostPage({ params }: Props) {

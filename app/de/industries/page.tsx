@@ -5,10 +5,7 @@ export const metadata: Metadata = {
     title: 'Branchen | Space Sign',
     description:
         'Erfahren Sie, wie Space Sign maßgeschneiderte E-Signatur-Lösungen für jede Branche bereitstellt, vom Gesundheitswesen bis Immobilien.',
-    alternates: {
-        canonical: '/de/industries',
-    },
-};
+    };
 
 const industriesItems = [
     {

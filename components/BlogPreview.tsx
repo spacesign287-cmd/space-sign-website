@@ -66,12 +66,12 @@ export default function BlogPreview() {
         <div className="mx-auto mb-12 max-w-3xl text-center md:mb-16">
           <span className="inline-flex items-center gap-2 rounded-full bg-purple-100/80 px-4 py-2 text-sm font-semibold text-purple-700 border border-purple-200/50 mb-4">
             <BookOpen className="h-4 w-4" />
-            From the blog
+            From the Blog
           </span>
           <h2 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
-            Latest insights &{' '}
+            Latest Insights &{' '}
             <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
-              guides
+              Guides
             </span>
           </h2>
           <p className="text-lg text-gray-600 sm:text-xl">

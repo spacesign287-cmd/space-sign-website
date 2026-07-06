@@ -9,6 +9,7 @@ import Script from 'next/script';
 import { CopilotKit } from '@copilotkit/react-core'
 import SpaceSignCopilot from '@/components/SpaceSignCopilot'
 import WhatsAppButton from '@/components/WhatsappButton'
+import { SEOTags } from '@/components/SEOTags'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -97,9 +98,6 @@ export const metadata: Metadata = {
       'ahrefs-site-verification': '51fb8d240ff746e66dbf8d4acbbe0b8508e913ae5227fa71048e08c9141cf939',
     },
   },
-  alternates: {
-    canonical: 'https://space-sign.ai',
-  },
   category: 'technology',
 }
 
@@ -111,6 +109,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <head>
+        <SEOTags />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

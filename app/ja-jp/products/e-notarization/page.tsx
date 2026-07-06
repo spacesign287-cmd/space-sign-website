@@ -5,10 +5,7 @@ import { FileCheck, Shield, Video, Clock, CheckCircle, ArrowRight, Sparkles } fr
 export const metadata: Metadata = {
     title: '電子公証 | Space Sign',
     description: 'Space Signの電子公証サービスをご覧ください。重要な文書に安全で法的拘束力のあるリモート公証を提供します。',
-    alternates: {
-        canonical: '/ja-jp/products/e-notarization',
-    },
-};
+    };
 
 export default function JapaneseENotarizationPage() {
     return (

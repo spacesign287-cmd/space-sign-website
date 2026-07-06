@@ -5,10 +5,7 @@ import { FileText, Workflow, Clock, BarChart3, Shield, ArrowRight, Sparkles } fr
 export const metadata: Metadata = {
     title: 'インテリジェント契約管理 | Space Sign',
     description: 'Space Signのインテリジェント契約管理ソリューションをご覧ください。合理化された契約ライフサイクル管理と強化されたドキュメントワークフローを実現します。',
-    alternates: {
-        canonical: '/ja-jp/products/iam',
-    },
-};
+    };
 
 export default function JapaneseIamPage() {
     return (

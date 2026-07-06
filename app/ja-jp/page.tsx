@@ -8,9 +8,6 @@ export const metadata: Metadata = {
         title: '最高の法人向け電子署名ソフトウェア | SpaceSign',
         description: '業界をリードする法人向けデジタル署名ソフトウェア。安全なオンライン契約署名。',
     },
-    alternates: {
-        canonical: '/ja-jp',
-    },
     keywords: [
         '電子署名',
         'デジタル署名',

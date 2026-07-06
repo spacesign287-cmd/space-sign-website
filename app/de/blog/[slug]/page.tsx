@@ -123,10 +123,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             type: 'article',
             images: [post.image],
         },
-        alternates: {
-            canonical: `/de/blog/${slug}`,
-        },
-    };
+        };
 }
 
 export default async function GermanBlogPostPage({ params }: Props) {

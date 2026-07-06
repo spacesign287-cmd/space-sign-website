@@ -41,26 +41,6 @@ export default function Hero() {
                   E-SIGN
                 </span>
               </h1>
-
-              {/* Powered By Logo Section - Enhanced */}
-               <div className="flex items-center gap-2 mt-2">
-                <span className="text-sm font-semibold text-gray-500 tracking-wide">
-                  Powered by
-                </span>
-                <div className="flex items-center gap-0.5 group cursor-pointer transition-all">
-                  <Image
-                    src="/images/icononly_transparent_nobuffer.png"
-                    alt="SPACE AI logo - AI-powered contract analysis"
-                    width={20}
-                    height={20}
-                    className="h-5 w-5 object-contain group-hover:scale-110 group-hover:rotate-[8deg] transition-transform duration-300"
-                    priority
-                  />
-                  <span className="text-2xl font-extrabold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent group-hover:from-purple-600 group-hover:to-blue-600 transition-all">
-                    SPACE AI
-                  </span>
-                </div>
-              </div>
             </div>
 
             {/* Sub Heading */}
@@ -72,7 +52,7 @@ export default function Hero() {
 
             <p className="max-w-xl text-lg leading-relaxed text-gray-600 mt-2">
               The only AI-powered contract analysis and
-              <a href="/electronic-signature-software" className="text-purple-600 hover:underline font-medium"> electronic signature platform</a> with intelligent document chat, automated risk detection, and secure
+              <a href="/electronic-signature-software" className="text-purple-600 hover:underline font-medium"> electronic signature platform</a> with intelligent document assistant, automated risk detection, and secure
               <a href="/electronic-signature-software" className="text-blue-600 hover:underline font-medium">digital signing</a>.
 
               <span className="font-semibold text-gray-900"> Fully self-hostable</span> platform with
@@ -83,7 +63,7 @@ export default function Hero() {
             <div className="flex flex-wrap gap-3 pt-4">
               {[
                 { icon: Zap, text: "AI Contract Analysis", color: "text-purple-600" },
-                { icon: FileCheck, text: "Document Intelligence & Chat", color: "text-blue-600" },
+                { icon: FileCheck, text: "Document Intelligence & Assistant", color: "text-blue-600" },
                 { icon: Shield, text: "Secure Digital Signatures", color: "text-green-600" },
               ].map((f, i) => (
                 <div

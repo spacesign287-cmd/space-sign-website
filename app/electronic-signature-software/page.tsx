@@ -54,12 +54,7 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: '/electronic-signature-software',
-    languages: {
-      'en': '/electronic-signature-software',
-      'zh': '/chinese/products/e-signature',
-      'ja': '/ja-jp/products/e-signature',
     },
-  },
   robots: {
     index: true,
     follow: true,
