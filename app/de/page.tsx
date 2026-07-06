@@ -45,15 +45,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  alternates: {
-    canonical: '/de',
-    languages: {
-      'de': '/de',
-      'en': '/',
-      'zh': '/chinese',
-      'ja': '/ja-jp',
-    },
-  },
   category: 'Business Software',
   classification: 'KI-Vertragsanalyse und Elektronische Signatur-Plattform',
   keywords: [

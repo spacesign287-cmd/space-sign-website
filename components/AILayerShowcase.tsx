@@ -20,7 +20,7 @@ interface AILayerShowcaseProps {
 
 const defaultFeatures = [
   {
-    title: "Document Chat",
+    title: "Document Assistant",
     description:
       "Ask SpaceSign anything about an uploaded contract and get instant, cited answers like a live co-reviewer.",
     tag: "Interactive AI assistant",
@@ -34,7 +34,7 @@ const defaultFeatures = [
     icon: FileSearch,
   },
   {
-    title: "Chat-with-Analysis",
+    title: "Assistant-with-Analysis",
     description:
       "Follow up conversationally on the findings to double-click into owners, blockers, or obligations without rereading.",
     tag: "Conversational insights",

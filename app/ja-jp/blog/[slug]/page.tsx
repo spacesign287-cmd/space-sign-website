@@ -532,10 +532,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       images: [post.image],
     },
-    alternates: {
-      canonical: `/ja-jp/blog/${slug}`,
-    },
-  };
+    };
 }
 
 export default async function JapaneseBlogPostPage({ params }: Props) {

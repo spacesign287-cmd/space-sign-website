@@ -143,9 +143,6 @@ export default function ContractStarterKit(): React.JSX.Element {
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
               What's Included
             </h2>
-            <p className="text-lg text-gray-600 dark:text-gray-400 mt-2">
-              Review the templates currently undergoing legal preparation.
-            </p>
           </div>
 
           {/* TODO(Legal): */}
@@ -156,13 +153,8 @@ export default function ContractStarterKit(): React.JSX.Element {
                 key={temp.title}
                 className="relative rounded-2xl border border-gray-200 dark:border-gray-800 bg-white/60 dark:bg-gray-900/60 p-6 flex flex-col justify-between shadow-sm overflow-hidden"
               >
-                {/* Pending Status Badge */}
-                <div className="absolute top-3 right-3 bg-amber-50 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300 text-[10px] font-bold px-2.5 py-0.5 rounded-full tracking-wider border border-amber-200/50 dark:border-amber-900/40">
-                  {temp.status}
-                </div>
-
                 <div>
-                  <h3 className="text-base font-bold text-gray-900 dark:text-white mb-2 leading-snug pr-28">
+                  <h3 className="text-base font-bold text-gray-900 dark:text-white mb-2 leading-snug">
                     {temp.title}
                   </h3>
                   <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">

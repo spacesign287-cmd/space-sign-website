@@ -51,12 +51,7 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: '/',
-    languages: {
-      'en': '/',
-      'zh': '/chinese',
-      'ja': '/ja-jp',
     },
-  },
   category: 'Business Software',
   classification: 'AI Contract Analysis and Electronic Signature Platform',
   keywords: [
@@ -122,8 +117,8 @@ export default function Home() {
           {/* AI Intelligence Platform */}
           <section aria-label="AI contract analysis capabilities">
             <AILayerShowcase
-              title="SpacE-Sign AI for every agreement"
-              description="Document Chat, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
+              title="SpacE-Sign AI for Every Agreement"
+              description="Document Assistant, clause analysis, conversational follow-ups, and repository search highlighting now ship inside SpaceSign so teams move from upload to answer in seconds."
               bullets={[
                 'Securely reference every message with audit-ready citations.',
                 'Surface blockers before handoffs with automated risk insights.',

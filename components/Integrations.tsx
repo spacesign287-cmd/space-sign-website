@@ -37,7 +37,7 @@ export default function Integrations() {
           >
             Integrations for{' '}
             <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
-              every workflow
+              Every Workflow
             </span>
           </motion.h2>
           <motion.p

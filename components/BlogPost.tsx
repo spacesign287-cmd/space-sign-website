@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Calendar, Clock, Tag, Share2, Twitter, Linkedin, Link2, ArrowRight, BookOpen, User, RefreshCw } from 'lucide-react';
+import { ArrowLeft, Calendar, Clock, Tag, Share2, Twitter, Linkedin, Link2, ArrowRight, BookOpen, User, RefreshCw, Camera, Users, MessageSquare, Rocket, Scale, Globe, FileText } from 'lucide-react';
 import { JSX, useState } from 'react';
 import BlogTOC from './BlogTOC';
 import ReadNext from './ReadNext';
@@ -87,6 +87,110 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         continue;
       }
 
+      // Grid block
+      if (line.startsWith(':::grid')) {
+        let gridLines: string[] = [];
+        i++;
+        while (i < lines.length && !lines[i].startsWith(':::')) {
+          gridLines.push(lines[i]);
+          i++;
+        }
+        
+        const cards: { title: string; subtitle: string; bullets: string[] }[] = [];
+        let currentCard: { title: string; subtitle: string; bullets: string[] } | null = null;
+        
+        for (const gLine of gridLines) {
+          const trimmed = gLine.trim();
+          if (!trimmed) continue;
+          
+          if (trimmed.startsWith('[')) {
+            const match = trimmed.match(/^\[([^\]]+)\]\s*(.*)$/);
+            if (match) {
+              if (currentCard) cards.push(currentCard);
+              currentCard = {
+                title: match[1],
+                subtitle: match[2],
+                bullets: []
+              };
+            }
+          } else if (trimmed.startsWith('- ') && currentCard) {
+            currentCard.bullets.push(trimmed.slice(2));
+          }
+        }
+        if (currentCard) cards.push(currentCard);
+        
+        elements.push(
+          <div key={`grid-${i}`} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-8 not-prose">
+            {cards.map((card, idx) => {
+              let Icon = Globe;
+              let iconColor = "text-purple-600";
+              let cardBg = "from-purple-50 to-purple-100/50 hover:bg-purple-50/50";
+              let borderColor = "border-purple-200/60";
+              
+              if (card.title.includes("Capture")) {
+                Icon = Camera;
+                iconColor = "text-blue-600";
+                cardBg = "from-blue-50 to-blue-100/50 hover:bg-blue-50/50";
+                borderColor = "border-blue-200/60";
+              } else if (card.title.includes("Sign")) {
+                Icon = FileText;
+                iconColor = "text-green-600";
+                cardBg = "from-green-50 to-green-100/50 hover:bg-green-50/50";
+                borderColor = "border-green-200/60";
+              } else if (card.title.includes("HR")) {
+                Icon = Users;
+                iconColor = "text-orange-600";
+                cardBg = "from-orange-50 to-orange-100/50 hover:bg-orange-50/50";
+                borderColor = "border-orange-200/60";
+              } else if (card.title.includes("CRM")) {
+                Icon = MessageSquare;
+                iconColor = "text-purple-600";
+                cardBg = "from-purple-50 to-purple-100/50 hover:bg-purple-50/50";
+                borderColor = "border-purple-200/60";
+              } else if (card.title.includes("Lizit")) {
+                Icon = Scale;
+                iconColor = "text-indigo-600";
+                cardBg = "from-indigo-50 to-indigo-100/50 hover:bg-indigo-50/50";
+                borderColor = "border-indigo-200/60";
+              } else if (card.title.includes("Nexus")) {
+                Icon = Rocket;
+                iconColor = "text-pink-600";
+                cardBg = "from-pink-50 to-pink-100/50 hover:bg-pink-50/50";
+                borderColor = "border-pink-200/60";
+              }
+              
+              return (
+                <div
+                  key={idx}
+                  className={`group relative overflow-hidden rounded-2xl border ${borderColor} p-6 shadow-sm bg-gradient-to-br ${cardBg} transform transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg`}
+                >
+                  <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-gradient-to-br from-purple-200/20 to-blue-200/20 opacity-0 blur-2xl transition-opacity duration-300 group-hover:opacity-100"></div>
+                  <div className="relative">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className={`p-2 rounded-lg bg-white/85 border ${borderColor} ${iconColor} transform transition-transform duration-300 group-hover:scale-110`}>
+                        <Icon className="h-5 w-5" strokeWidth={2} />
+                      </div>
+                      <h4 className="text-lg font-bold text-gray-900">{card.title}</h4>
+                    </div>
+                    <p className="text-sm font-semibold text-gray-700 mb-3">{card.subtitle}</p>
+                    <ul className="space-y-1.5">
+                      {card.bullets.map((bullet, bIdx) => (
+                        <li key={bIdx} className="text-xs text-gray-600 flex items-start gap-1.5 leading-relaxed">
+                          <span className="text-purple-500 mt-1">•</span>
+                          <span>{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        );
+        i++;
+        continue;
+      }
+
       // Headers with IDs
       if (line.startsWith('# ')) {
         elements.push(<h1 key={i} className="text-4xl font-bold text-gray-900 mb-6 mt-8">{line.slice(2)}</h1>);
@@ -99,11 +203,33 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         const id = `heading-${i}-${text.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
         elements.push(<h3 key={i} id={id} className="scroll-mt-24 text-xl font-semibold text-gray-900 mb-3 mt-6">{text}</h3>);
       }
-      // Blockquote
+      // Blockquote (grouping consecutive lines starting with "> ")
       else if (line.startsWith('> ')) {
+        let blockquoteLines: string[] = [];
+        while (i < lines.length && lines[i].startsWith('> ')) {
+          blockquoteLines.push(lines[i].slice(2));
+          i++;
+        }
+        i--; // Adjust index back since loop increments it
+        
         elements.push(
-          <blockquote key={i} className="border-l-4 border-purple-500 pl-4 py-2 my-4 italic text-gray-700 bg-purple-50 rounded-r-lg">
-            {line.slice(2)}
+          <blockquote key={`quote-${i}`} className="border-l-4 border-purple-500 pl-4 py-3 my-6 text-gray-700 bg-purple-50 rounded-r-lg space-y-2">
+            {blockquoteLines.map((bLine, bIdx) => {
+              const trimmed = bLine.trim();
+              if (trimmed.startsWith('### ')) {
+                return <h3 key={bIdx} className="text-lg font-bold text-purple-900 mb-2">{trimmed.slice(4)}</h3>;
+              }
+              const listMatch = trimmed.match(/^(\d+)\.\s+(.*)$/);
+              if (listMatch) {
+                return (
+                  <div key={bIdx} className="flex gap-2 pl-2">
+                    <span className="font-semibold text-purple-700">{listMatch[1]}.</span>
+                    <span className="text-gray-700">{processInlineFormatting(listMatch[2])}</span>
+                  </div>
+                );
+              }
+              return <p key={bIdx} className="leading-relaxed">{processInlineFormatting(bLine)}</p>;
+            })}
           </blockquote>
         );
       }
@@ -111,11 +237,21 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
       else if (line.startsWith('---')) {
         elements.push(<hr key={i} className="my-8 border-gray-200" />);
       }
-      // Lists
+      // Unordered Lists
       else if (line.startsWith('- ')) {
         elements.push(
           <li key={i} className="text-gray-700 leading-relaxed ml-6 mb-2 list-disc">
             {processInlineFormatting(line.slice(2))}
+          </li>
+        );
+      }
+      // Ordered Lists
+      else if (line.match(/^\d+\.\s+/)) {
+        const match = line.match(/^(\d+)\.\s+(.*)$/);
+        const text = match ? match[2] : line;
+        elements.push(
+          <li key={i} className="text-gray-700 leading-relaxed ml-6 mb-2 list-decimal" style={{ listStyleType: 'decimal' }}>
+            {processInlineFormatting(text)}
           </li>
         );
       }

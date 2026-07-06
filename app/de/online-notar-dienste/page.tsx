@@ -54,15 +54,6 @@ export const metadata: Metadata = {
     images: ['/images/spacesign-notary-twitter.jpg'],
     creator: '@spacesign',
   },
-  alternates: {
-    canonical: '/de/online-notar-dienste',
-    languages: {
-      'de': '/de/online-notar-dienste',
-      'en': '/online-notary-services',
-      'zh': '/chinese/products/e-notarization',
-      'ja': '/ja-jp/products/e-notarization',
-    },
-  },
   robots: {
     index: true,
     follow: true,

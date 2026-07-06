@@ -6,10 +6,7 @@ export const metadata: Metadata = {
   title: '我们服务的行业',
   description:
     '探索Space Sign如何为每个行业提供定制的电子签名解决方案，从医疗保健到房地产。',
-  alternates: {
-    canonical: '/chinese/industries',
-  },
-};
+  };
 
 const industriesItems = [
   {

@@ -31,6 +31,22 @@ import {
 // Blog post data - In a real app, this would come from a CMS or database
 const blogPosts = [
   {
+    id: 20,
+    slug: "beyond-construction-intelligence-ecosystem",
+    title: "Beyond Construction Intelligence: The Ecosystem Powering the Future of Construction Management",
+    excerpt: "Explore how the SPACE AI ecosystem connects planning, execution, workforce management, customer engagement, and business intelligence through AI.",
+    category: "AI & Technology",
+    categoryColor: "bg-purple-100 text-purple-700",
+    author: "Space AI Editorial Team",
+    authorRole: "Space AI Editorial Team",
+    date: "June 11, 2026",
+    readTime: "3 min read",
+    image: "/images/spaceai_ecosystem.png",
+    featured: true,
+    tags: ["Ecosystem", "AI & Technology", "Construction Management", "SpaceLean"],
+    icon: Cpu,
+  },
+  {
     id: 1,
     slug: "enterprise-security-esignatures",
     title: "Why Enterprise Security Matters for E-Signatures",

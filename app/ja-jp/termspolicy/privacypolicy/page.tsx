@@ -4,9 +4,6 @@ import PrivacyPolicy from "@/components/chinese/PrivacyPolicy";
 export const metadata: Metadata = {
     title: "プライバシーポリシー | SPACE‑SIGN",
     description: "SPACE‑SIGNのプライバシーポリシーをお読みください。お客様のデータの収集、使用、保護方法についてご確認ください。",
-    alternates: {
-        canonical: "/ja-jp/termspolicy/privacypolicy",
-    },
     openGraph: {
         title: "プライバシーポリシー | SPACE‑SIGN",
         description: "SPACE‑SIGNのプライバシーポリシーをお読みください。お客様のデータの収集、使用、保護方法についてご確認ください。",

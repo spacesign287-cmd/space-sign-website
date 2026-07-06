@@ -54,12 +54,7 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: '/online-notary-services',
-    languages: {
-      'en': '/online-notary-services',
-      'zh': '/chinese/products/e-notarization',
-      'ja': '/ja-jp/products/e-notarization',
     },
-  },
   robots: {
     index: true,
     follow: true,

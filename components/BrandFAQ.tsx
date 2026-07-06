@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What is Space Sign?",
     answer:
-      "Space Sign is a secure e-signature and agreement automation platform that adds SpacE-Sign AI for Document Chat, clause analysis, and repository-wide insights.",
+      "Space Sign is a secure e-signature and agreement automation platform that adds SpacE-Sign AI for Document Assistant, clause analysis, and repository-wide insights.",
   },
   {
     question: "Is Space Sign different from traditional signage companies?",
@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "How can I try Space Sign?",
     answer:
-      "You can start with the free tier instantly or book a guided demo to see Document Chat, AI analysis, and connected workflows in action.",
+      "You can start with the free tier instantly or book a guided demo to see Document Assistant, AI analysis, and connected workflows in action.",
   },
   {
     question: "What types of clauses can Space Sign's AI identify in my contracts?",
@@ -77,7 +77,7 @@ export default function BrandFAQ() {
           <span className="inline-flex items-center gap-2 rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-700">
             About Space Sign
           </span>
-          <h2 className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl">Get to know Space Sign</h2>
+          <h2 className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl">Get to Know Space Sign</h2>
           <p className="mt-3 text-lg text-gray-600">
             When people search for "space sign" we want them to find the AI-first e-signature platform—not Unicode characters.
             Use this quick overview to explain exactly who we are and when to choose Space Sign.

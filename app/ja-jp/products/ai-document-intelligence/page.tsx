@@ -6,10 +6,7 @@ export const metadata: Metadata = {
     title: 'AIドキュメントインテリジェンス | SpaceSign - PACE AI搭載',
     description: 'どんなドキュメントでもアップロードすると、PACE AIがメタデータを抽出、条項を分析、契約と対話、95%以上の精度でバージョンを比較します。ドキュメントの差分、義務、リスクを即座に確認。',
     keywords: 'aiドキュメント分析, ドキュメントとチャット, メタデータ抽出, aiドキュメント比較, 契約インテリジェンス, ドキュメントai, pace ai, 条項抽出, ドキュメントインサイト',
-    alternates: {
-        canonical: '/ja-jp/products/ai-document-intelligence',
-    },
-};
+    };
 
 export default function JapaneseAIDocumentIntelligencePage() {
     return (

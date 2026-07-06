@@ -10,12 +10,10 @@ import { motion } from 'framer-motion';
 import {
   FileText,
   Search,
-  Download,
   AlertCircle,
   ArrowRight,
   ChevronRight,
   BookOpen,
-  Filter,
 } from 'lucide-react';
 
 const mockTemplateCategories = ['All', 'NDA', 'Employment', 'Sales', 'Services'];
@@ -25,31 +23,37 @@ const mockTemplates = [
     title: 'Mutual Non-Disclosure Agreement (NDA)',
     category: 'NDA',
     description: 'Standard agreement to protect proprietary information shared between two parties.',
+    href: '/blog/why-open-source-e-signatures-matter',
   },
   {
     title: 'General Services Agreement',
     category: 'Services',
     description: 'Contract defining terms, scopes of work, and payments for professional service providers.',
+    href: '/blog/workflow-automation-templates',
   },
   {
     title: 'Employment Offer Letter',
     category: 'Employment',
     description: 'Formal document outlining job positions, compensation, and onboarding terms.',
+    href: '/blog/workflow-automation-templates',
   },
   {
     title: 'Sales Contract / Bill of Sale',
     category: 'Sales',
     description: 'Agreement specifying terms for transfer of ownership of goods or products.',
+    href: '/blog/legal-validity-esignatures-construction',
   },
   {
     title: 'Independent Contractor Agreement',
     category: 'Employment',
     description: 'Contract defining terms for hiring freelance or contract-based workers.',
+    href: '/blog/workflow-automation-templates',
   },
   {
     title: 'Software Licensing Agreement',
     category: 'Services',
     description: 'Legal terms mapping user rights and distribution rules for digital tools.',
+    href: '/blog/api-integration-best-practices',
   },
 ];
 
@@ -137,13 +141,8 @@ export default function ContractTemplateLibrary(): React.JSX.Element {
             {filteredTemplates.map((temp, idx) => (
               <div
                 key={idx}
-                className="relative rounded-2xl border border-gray-200 dark:border-gray-800 bg-white/60 dark:bg-gray-900/60 p-6 flex flex-col justify-between shadow-sm overflow-hidden"
+                className="relative rounded-2xl border border-gray-200 dark:border-gray-880 bg-white/60 dark:bg-gray-900/60 p-6 flex flex-col justify-between shadow-sm overflow-hidden"
               >
-                {/* Coming Soon overlay ribbon */}
-                <div className="absolute top-3 right-3 bg-purple-50 dark:bg-purple-950/30 text-purple-700 dark:text-purple-300 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
-                  Coming Soon
-                </div>
-
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-1">
                     {temp.category}
@@ -156,12 +155,15 @@ export default function ContractTemplateLibrary(): React.JSX.Element {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-gray-100 dark:border-gray-850 flex justify-between items-center">
+                <div className="pt-4 border-t border-gray-100 dark:border-gray-855 flex justify-between items-center">
                   <span className="text-[10px] font-semibold text-gray-400">PDF Format</span>
-                  <button className="flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-purple-400 cursor-not-allowed opacity-50">
-                    <Download className="h-3.5 w-3.5" />
-                    Download Draft
-                  </button>
+                  <Link
+                    href={temp.href}
+                    className="flex items-center gap-1.5 text-xs font-bold text-purple-650 hover:text-purple-800 transition-colors"
+                  >
+                    <ChevronRight className="h-3.5 w-3.5" />
+                    Read Guide
+                  </Link>
                 </div>
               </div>
             ))}
@@ -170,31 +172,28 @@ export default function ContractTemplateLibrary(): React.JSX.Element {
         </div>
       </section>
 
-      {/* HONEST COMING SOON BLOCK */}
-      <section className="py-12 bg-gray-50 dark:bg-gray-900/40 border-t border-b border-gray-150 dark:border-gray-900">
-        <div className="container mx-auto max-w-4xl px-4 sm:px-6">
-          <div className="rounded-3xl border border-purple-200/80 dark:border-purple-900/40 bg-white dark:bg-gray-900 p-8 shadow-sm">
-            <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-100 dark:bg-purple-900/50 text-purple-600 dark:text-purple-400 shrink-0">
-                <AlertCircle className="h-5 w-5" />
-              </div>
-              <div>
-                <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-3">
-                  Library in Development
-                </h2>
-                <p className="text-base text-gray-700 dark:text-gray-300 leading-relaxed font-medium mb-4">
-                  Our template library is in development. Want early access or a specific template? Let us know.
-                </p>
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Link
-                    href="/contract-starter-kit"
-                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-purple-650 hover:bg-purple-700 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all cursor-pointer"
-                  >
-                    Get the Contract Starter Kit
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </div>
-              </div>
+
+      {/* RELATED GUIDES SECTION */}
+      <section className="py-12 bg-white dark:bg-gray-950 pb-0">
+        <div className="container mx-auto max-w-4xl px-4">
+          <div className="rounded-3xl border border-gray-200 dark:border-gray-855 bg-gray-50/50 dark:bg-gray-900/30 p-6 sm:p-8 shadow-sm">
+            <h4 className="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4 flex items-center gap-1.5">
+              <BookOpen className="h-4 w-4 text-purple-600" />
+              Related Guides
+            </h4>
+            <div className="grid gap-3 md:grid-cols-3">
+              <Link href="/blog/workflow-automation-templates" className="flex items-center justify-between p-3 rounded-xl hover:bg-purple-50 dark:hover:bg-purple-950/20 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
+                10 E-Signature Workflow Templates
+                <ChevronRight className="h-4 w-4 shrink-0 ml-2" />
+              </Link>
+              <Link href="/blog/legal-validity-esignatures-construction" className="flex items-center justify-between p-3 rounded-xl hover:bg-purple-50 dark:hover:bg-purple-950/20 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
+                Legal Validity of E-Signatures in Construction
+                <ChevronRight className="h-4 w-4 shrink-0 ml-2" />
+              </Link>
+              <Link href="/blog/eidas-esign-compliance-2026" className="flex items-center justify-between p-3 rounded-xl hover:bg-purple-50 dark:hover:bg-purple-950/20 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
+                eIDAS & ESIGN Compliance in 2026
+                <ChevronRight className="h-4 w-4 shrink-0 ml-2" />
+              </Link>
             </div>
           </div>
         </div>
