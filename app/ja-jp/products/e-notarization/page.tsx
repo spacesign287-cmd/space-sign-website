@@ -3,6 +3,16 @@ import Link from 'next/link';
 import { FileCheck, Shield, Video, Clock, CheckCircle, ArrowRight, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/ja-jp/products/e-notarization',
+        languages: {
+            'en': 'https://space-sign.ai/online-notary-services',
+            'de': 'https://space-sign.ai/de/online-notar-dienste',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-notarization',
+            'zh': 'https://space-sign.ai/chinese/products/e-notarization',
+            'x-default': 'https://space-sign.ai/online-notary-services',
+        },
+    },
     title: '電子公証 | Space Sign',
     description: 'Space Signの電子公証サービスをご覧ください。重要な文書に安全で法的拘束力のあるリモート公証を提供します。',
     };

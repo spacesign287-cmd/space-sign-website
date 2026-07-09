@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/signature-readiness-checklist",
   },
   alternates: {
-    canonical: "/signature-readiness-checklist",
-  },
+        canonical: '/signature-readiness-checklist',
+        languages: {
+            'en': 'https://space-sign.ai/signature-readiness-checklist',
+            'de': 'https://space-sign.ai/de/signature-readiness-checklist',
+            'ja': 'https://space-sign.ai/ja-jp/signature-readiness-checklist',
+            'zh': 'https://space-sign.ai/chinese/signature-readiness-checklist',
+            'x-default': 'https://space-sign.ai/signature-readiness-checklist',
+        },
+    },
 };
 
 export default function SignatureReadinessPage() {

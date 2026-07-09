@@ -7,8 +7,15 @@ export const metadata: Metadata = {
   description:
     'Transform insurance workflows with AI-powered agreements. Automate policies, claims, and compliance for faster, more secure operations.',
   alternates: {
-    canonical: '/industries/insurance',
-  },
+        canonical: '/industries/insurance',
+        languages: {
+            'en': 'https://space-sign.ai/industries/insurance',
+            'de': 'https://space-sign.ai/de/industries/insurance',
+            'ja': 'https://space-sign.ai/ja-jp/industries/insurance',
+            'zh': 'https://space-sign.ai/chinese/industries/insurance',
+            'x-default': 'https://space-sign.ai/industries/insurance',
+        },
+    },
 };
 
 export default function InsurancePage() {

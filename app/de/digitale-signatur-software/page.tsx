@@ -4,6 +4,9 @@ import GermanFooter from '@/components/german/Footer';
 import DigitalSignatureSoftware from '@/components/german/DigitalSignatureSoftware';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/de/digitale-signatur-software',
+    },
   title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt | SpaceSign',
   description: 'Preisgekrönte digitale Signatur-Software mit KI-Vertragsanalyse. Signieren Sie rechtsgültig, erkennen Sie Risiken, integrieren Sie über 500 Apps. Kostenlose Testversion für Unternehmen aller Größen.',
   keywords: [

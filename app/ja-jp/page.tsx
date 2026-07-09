@@ -2,6 +2,16 @@ import JapaneseHero from '@/components/japanese/Hero'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/ja-jp',
+        languages: {
+            'en': 'https://space-sign.ai',
+            'de': 'https://space-sign.ai/de',
+            'ja': 'https://space-sign.ai/ja-jp',
+            'zh': 'https://space-sign.ai/chinese',
+            'x-default': 'https://space-sign.ai',
+        },
+    },
     title: '最高の法人向け電子署名ソフトウェア | SpaceSign',
     description: '業界をリードする法人向けデジタル署名ソフトウェア。安全なオンライン契約署名。最高の電子署名プラットフォームを今すぐ無料でお試しください。',
     openGraph: {

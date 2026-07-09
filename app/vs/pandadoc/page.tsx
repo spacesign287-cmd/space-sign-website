@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: '/vs/pandadoc',
   },
   alternates: {
-    canonical: '/vs/pandadoc',
-  },
+        canonical: '/vs/pandadoc',
+        languages: {
+            'en': 'https://space-sign.ai/vs/pandadoc',
+            'de': 'https://space-sign.ai/de/vs/pandadoc',
+            'ja': 'https://space-sign.ai/ja-jp/vs/pandadoc',
+            'zh': 'https://space-sign.ai/chinese/vs/pandadoc',
+            'x-default': 'https://space-sign.ai/vs/pandadoc',
+        },
+    },
 };
 
 export default function PandaDocVsPage() {

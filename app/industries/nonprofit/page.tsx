@@ -7,8 +7,15 @@ export const metadata: Metadata = {
   description:
     'Amplify nonprofit impact with AI-powered contracts. Streamline grants, partnerships, and operations for greater social good.',
   alternates: {
-    canonical: '/industries/nonprofit',
-  },
+        canonical: '/industries/nonprofit',
+        languages: {
+            'en': 'https://space-sign.ai/industries/nonprofit',
+            'de': 'https://space-sign.ai/de/industries/nonprofit',
+            'ja': 'https://space-sign.ai/ja-jp/industries/nonprofit',
+            'zh': 'https://space-sign.ai/chinese/industries/nonprofit',
+            'x-default': 'https://space-sign.ai/industries/nonprofit',
+        },
+    },
 };
 
 export default function NonprofitPage() {

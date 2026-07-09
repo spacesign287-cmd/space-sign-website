@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/ai-trust",
   },
   alternates: {
-    canonical: "/ai-trust",
-  },
+        canonical: '/ai-trust',
+        languages: {
+            'en': 'https://space-sign.ai/ai-trust',
+            'de': 'https://space-sign.ai/de/ai-trust',
+            'ja': 'https://space-sign.ai/ja-jp/ai-trust',
+            'zh': 'https://space-sign.ai/chinese/ai-trust',
+            'x-default': 'https://space-sign.ai/ai-trust',
+        },
+    },
 };
 
 export default function AITrustPage() {

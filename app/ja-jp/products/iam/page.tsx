@@ -3,6 +3,16 @@ import Link from 'next/link';
 import { FileText, Workflow, Clock, BarChart3, Shield, ArrowRight, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/ja-jp/products/iam',
+        languages: {
+            'en': 'https://space-sign.ai/products/iam',
+            'de': 'https://space-sign.ai/de/products/iam',
+            'ja': 'https://space-sign.ai/ja-jp/products/iam',
+            'zh': 'https://space-sign.ai/chinese/products/iam',
+            'x-default': 'https://space-sign.ai/products/iam',
+        },
+    },
     title: 'インテリジェント契約管理 | Space Sign',
     description: 'Space Signのインテリジェント契約管理ソリューションをご覧ください。合理化された契約ライフサイクル管理と強化されたドキュメントワークフローを実現します。',
     };

@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/security",
   },
   alternates: {
-    canonical: "/security",
-  },
+        canonical: '/security',
+        languages: {
+            'en': 'https://space-sign.ai/security',
+            'de': 'https://space-sign.ai/de/security',
+            'ja': 'https://space-sign.ai/ja-jp/security',
+            'zh': 'https://space-sign.ai/chinese/security',
+            'x-default': 'https://space-sign.ai/security',
+        },
+    },
 };
 
 export default function SecurityPage() {

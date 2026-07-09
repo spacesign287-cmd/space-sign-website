@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/ai-systems-reference",
   },
   alternates: {
-    canonical: "/ai-systems-reference",
-  },
+        canonical: '/ai-systems-reference',
+        languages: {
+            'en': 'https://space-sign.ai/ai-systems-reference',
+            'de': 'https://space-sign.ai/de/ai-systems-reference',
+            'ja': 'https://space-sign.ai/ja-jp/ai-systems-reference',
+            'zh': 'https://space-sign.ai/chinese/ai-systems-reference',
+            'x-default': 'https://space-sign.ai/ai-systems-reference',
+        },
+    },
 };
 
 export default function AISystemsReferencePage() {

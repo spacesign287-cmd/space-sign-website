@@ -9,6 +9,16 @@ import GermanBrandFAQ from '@/components/german/BrandFAQ';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/de',
+        languages: {
+            'en': 'https://space-sign.ai',
+            'de': 'https://space-sign.ai/de',
+            'ja': 'https://space-sign.ai/ja-jp',
+            'zh': 'https://space-sign.ai/chinese',
+            'x-default': 'https://space-sign.ai',
+        },
+    },
   title: 'KI-Vertragsanalyse & Elektronische Signatur-Plattform | SpaceSign',
   description: 'Revolutionäre KI-gestützte Vertragsintelligenz und digitale Signaturplattform. Erkennen Sie Risiken, analysieren Sie Klauseln und signieren Sie sicher in einem Arbeitsbereich. Kostenlose Testversion verfügbar.',
   openGraph: {

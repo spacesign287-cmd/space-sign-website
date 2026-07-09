@@ -4,6 +4,16 @@ import GermanFooter from '@/components/german/Footer';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/de/elektronische-signatur-software',
+        languages: {
+            'en': 'https://space-sign.ai/electronic-signature-software',
+            'de': 'https://space-sign.ai/de/elektronische-signatur-software',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-signature',
+            'zh': 'https://space-sign.ai/chinese/products/e-signature',
+            'x-default': 'https://space-sign.ai/electronic-signature-software',
+        },
+    },
   title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse | SpaceSign',
   description: 'Führende elektronische Signatur-Software mit KI-gestützter Vertragsintelligenz. Sichere, rechtlich bindende E-Signaturen mit Dokumenten-Chat, Risikoerkennung & Klauselanalyse. Kostenlose Testversion verfügbar.',
   keywords: [

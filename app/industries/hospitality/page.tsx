@@ -7,8 +7,15 @@ export const metadata: Metadata = {
   description:
     "Automate guest onboarding, contracts, and compliance with SpaceSign's AI-powered eSignature solution — built for hotels, resorts, and hospitality businesses.",
   alternates: {
-    canonical: '/industries/hospitality',
-  },
+        canonical: '/industries/hospitality',
+        languages: {
+            'en': 'https://space-sign.ai/industries/hospitality',
+            'de': 'https://space-sign.ai/de/industries/hospitality',
+            'ja': 'https://space-sign.ai/ja-jp/industries/hospitality',
+            'zh': 'https://space-sign.ai/chinese/industries/hospitality',
+            'x-default': 'https://space-sign.ai/industries/hospitality',
+        },
+    },
 };
 
 export default function HospitalityPage() {

@@ -1,4 +1,6 @@
 'use client';
+import RelatedIndustries from './RelatedIndustries';
+
 
 import Image from 'next/image';
 import Link from 'next/link';
@@ -286,6 +288,7 @@ export default function Healthcare() {
         </div>
       </section>
 
+      <RelatedIndustries relatedSlugs={["life-sciences","insurance","legal"]} />
       <Integrations />
     </div>
   );

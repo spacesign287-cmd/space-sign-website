@@ -4,6 +4,16 @@ import GermanFooter from '@/components/german/Footer';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/de/online-notar-dienste',
+        languages: {
+            'en': 'https://space-sign.ai/online-notary-services',
+            'de': 'https://space-sign.ai/de/online-notar-dienste',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-notarization',
+            'zh': 'https://space-sign.ai/chinese/products/e-notarization',
+            'x-default': 'https://space-sign.ai/online-notary-services',
+        },
+    },
   title: 'Online Notar-Dienste & Digitale Fernbeglaubigung | SpaceSign',
   description: 'Sichere Online-Notar-Dienste mit KI-gestützter Dokumentenanalyse. Lassen Sie Dokumente 24/7 aus der Ferne beglaubigen mit RON-konformer elektronischer Beglaubigung. Lizenzierte Notare sofort verfügbar.',
   keywords: [

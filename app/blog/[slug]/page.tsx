@@ -5,6 +5,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import Script from 'next/script';
 import type { Metadata } from 'next';
 import { blogPostsData } from '../blogData';
+import { getBlogLanguages } from '@/lib/hreflangMap';
 
 // This would typically come from a CMS or database
 
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: post.keywords,
     alternates: {
       canonical: `/blog/${slug}`,
+      languages: getBlogLanguages(slug),
     },
     openGraph: {
       title: post.title,

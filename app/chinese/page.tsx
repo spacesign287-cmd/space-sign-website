@@ -9,6 +9,16 @@ import ChineseBrandFAQ from '@/components/chinese/BrandFAQ'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/chinese',
+        languages: {
+            'en': 'https://space-sign.ai',
+            'de': 'https://space-sign.ai/de',
+            'ja': 'https://space-sign.ai/ja-jp',
+            'zh': 'https://space-sign.ai/chinese',
+            'x-default': 'https://space-sign.ai',
+        },
+    },
   title: '最佳企业电子签名软件 | SpaceSign',
   description: '领先的企业级数字签名软件。安全的在线合同签署。立即开始免费试用最佳电子签名平台。',
   openGraph: {

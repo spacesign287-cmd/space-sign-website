@@ -50,7 +50,14 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: '/',
+        canonical: '/',
+        languages: {
+            'en': 'https://space-sign.ai',
+            'de': 'https://space-sign.ai/de',
+            'ja': 'https://space-sign.ai/ja-jp',
+            'zh': 'https://space-sign.ai/chinese',
+            'x-default': 'https://space-sign.ai',
+        },
     },
   category: 'Business Software',
   classification: 'AI Contract Analysis and Electronic Signature Platform',

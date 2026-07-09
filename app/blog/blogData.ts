@@ -1847,7 +1847,7 @@ Follow these patterns, and you'll have a production-ready integration that scale
     content: `
 # HIPAA-Compliant E-Signatures for Healthcare: Complete Guide
 
-Healthcare organizations handle some of the most sensitive data imaginable - protected health information (PHI). When implementing e-signature solutions, HIPAA compliance isn't optional - it's mandatory law with severe penalties for violations.
+Healthcare organizations handle some of the most sensitive data imaginable - protected health information (PHI). When implementing [healthcare e-signature](/industries/healthcare) solutions, HIPAA compliance isn't optional - it's mandatory law with severe penalties for violations.
 
 ## Understanding HIPAA Requirements for E-Signatures
 
@@ -2279,7 +2279,7 @@ Space Sign is purpose-built for healthcare compliance, offering self-hosted depl
     content: `
 # Real Estate Goes Digital: E-Signatures for Faster Closings
 
-The average real estate closing involves 500+ pages of documents and takes 43 days to complete. In 2026, forward-thinking real estate professionals are cutting that time in half with digital signatures and remote online notarization (RON).
+The average real estate closing involves 500+ pages of documents and takes 43 days to complete. In 2026, forward-thinking [real estate](/industries/real-estate) professionals are cutting that time in half with digital signatures and remote online notarization (RON).
 
 ## The Real Estate E-Signature Revolution
 
@@ -5240,7 +5240,7 @@ The result? Higher completion rates, happier users, and more successful transact
     content: `
 # Legal Tech 2026: AI, Blockchain, and the Future of Contract Management
 
-The legal industry has traditionally been slow to adopt technology, but 2026 marks a turning point. From AI-powered contract review to blockchain-based smart contracts, legal tech is fundamentally changing how law firms and corporate legal departments operate.
+The [legal](/industries/legal) industry has traditionally been slow to adopt technology, but 2026 marks a turning point. From AI-powered contract review to blockchain-based smart contracts, legal tech is fundamentally changing how law firms and corporate legal departments operate.
 
 ## The State of Legal Tech in 2026
 
@@ -6451,7 +6451,7 @@ Deploying Space Sign on Kubernetes provides:
     content: `
 # Legal Validity of E-Signatures in Construction: Complete 2026 Guide
 
-If you're in construction—whether you're a general contractor, subcontractor, architect, or project owner—you've probably asked: **"Are e-signatures legally binding for my construction contracts, change orders, and lien waivers?"**
+If you're in [construction](/industries/construction)—whether you're a general contractor, subcontractor, architect, or project owner—you've probably asked: **"Are e-signatures legally binding for my construction contracts, change orders, and lien waivers?"**
 
 The short answer: **Yes, in almost all cases.**
 
@@ -6878,7 +6878,7 @@ Marcus Sullivan is a construction legal advisor specializing in contract law, me
     content: `
 # Automating Change Orders in Construction: Save 80% of Admin Time
 
-Change orders are inevitable in construction. Unexpected site conditions, design modifications, material substitutions, owner requests—every project has them. But the traditional change order process is a productivity killer:
+Change orders are inevitable in [construction](/industries/construction). Unexpected site conditions, design modifications, material substitutions, owner requests—every project has them. But the traditional change order process is a productivity killer:
 
 - **2-3 weeks** average approval time
 - **Multiple rounds** of paper routing and chasing signatures
