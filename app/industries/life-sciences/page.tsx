@@ -7,8 +7,15 @@ export const metadata: Metadata = {
   description:
     'Fast-track life sciences innovation with AI-driven contracts. Automate research agreements, trials, and compliance for breakthrough discoveries.',
   alternates: {
-    canonical: '/industries/life-sciences',
-  },
+        canonical: '/industries/life-sciences',
+        languages: {
+            'en': 'https://space-sign.ai/industries/life-sciences',
+            'de': 'https://space-sign.ai/de/industries/life-sciences',
+            'ja': 'https://space-sign.ai/ja-jp/industries/life-sciences',
+            'zh': 'https://space-sign.ai/chinese/industries/life-sciences',
+            'x-default': 'https://space-sign.ai/industries/life-sciences',
+        },
+    },
 };
 
 export default function LifeSciencePage() {

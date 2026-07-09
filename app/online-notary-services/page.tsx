@@ -53,7 +53,14 @@ export const metadata: Metadata = {
     creator: '@spacesign',
   },
   alternates: {
-    canonical: '/online-notary-services',
+        canonical: '/online-notary-services',
+        languages: {
+            'en': 'https://space-sign.ai/online-notary-services',
+            'de': 'https://space-sign.ai/de/online-notar-dienste',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-notarization',
+            'zh': 'https://space-sign.ai/chinese/products/e-notarization',
+            'x-default': 'https://space-sign.ai/online-notary-services',
+        },
     },
   robots: {
     index: true,

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import BlogPost from '@/components/BlogPost';
+import { getBlogLanguages } from '@/lib/hreflangMap';
 
 // 博客文章数据 - 在实际应用中，这将来自CMS或数据库
 const blogPostsData: {
@@ -423,7 +424,7 @@ DocuSign开创了电子签名市场，但在2026年它仍然是最佳选择吗�
         content: `
 # 建筑业电子签名的法律有效性：2026年完整指南
 
-建筑业长期依赖手写签名、发送传真的变更单和纸质合同。但在2026年，电子签名对建筑文档是否具有法律约束力？简短的回答是：**是的，有一些重要的警告。**
+[建筑业](/chinese/industries/construction)长期依赖手写签名、发送传真的变更单和纸质合同。但在2026年，电子签名对建筑文档是否具有法律约束力？简短的回答是：**是的，有一些重要的警告。**
 
 ## 法律框架
 
@@ -484,7 +485,7 @@ DocuSign开创了电子签名市场，但在2026年它仍然是最佳选择吗�
         content: `
 # 自动化建筑变更单：节省80%的管理时间
 
-变更单是建筑项目的必要之恶。范围变更、不可预见的条件、客户要求——它们不断涌来。但其中的管理负担可能会扼杀生产力。
+变更单是[建筑项目](/chinese/industries/construction)的必要之恶。范围变更、不可预见的条件、客户要求——它们不断涌来。但其中的管理负担可能会扼杀生产力。
 
 ## 变更单问题
 
@@ -674,13 +675,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         title: `${post.title} | Space Sign博客`,
         description: post.description,
         keywords: post.keywords,
+        alternates: {
+            canonical: `/chinese/blog/${slug}`,
+            languages: getBlogLanguages(slug),
+        },
         openGraph: {
             title: post.title,
             description: post.description,
             type: 'article',
             images: [post.image],
         },
-        };
+    };
 }
 
 export default async function ChineseBlogPostPage({ params }: Props) {

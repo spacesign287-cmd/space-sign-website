@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import BlogPost from '@/components/BlogPost';
+import { getBlogLanguages } from '@/lib/hreflangMap';
 
 // 日本語ブログ記事データ
 const blogPostsData: {
@@ -307,7 +308,7 @@ DocuSignは電子署名市場を開拓しましたが、2026年でも最良の�
     content: `
 # 建設業における電子署名の法的有効性：2026年完全ガイド
 
-建設業界は長い間、手書き署名、FAXで送信された変更注文、紙の契約に依存してきました。しかし2026年、電子署名は建設文書に法的拘束力があるのでしょうか？簡単に言えば：**はい、いくつかの重要な注意点があります。**
+[建設業界](/ja-jp/industries/construction)は長い間、手書き署名、FAXで送信された変更注文、紙の契約に依存してきました。しかし2026年、電子署名は建設文書に法的拘束力があるのでしょうか？簡単に言えば：**はい、いくつかの重要な注意点があります。**
 
 ## 法的枠組み
 
@@ -354,7 +355,7 @@ DocuSignは電子署名市場を開拓しましたが、2026年でも最良の�
     content: `
 # 建設変更注文の自動化：管理時間を80%削減
 
-変更注文は建設プロジェクトの必要悪です。スコープの変更、予期しない状況、クライアントのリクエスト—それらは絶え間なく来ます。しかし、それに伴う管理負担は生産性を殺す可能性があります。
+変更注文は[建設プロジェクト](/ja-jp/industries/construction)の必要悪です。スコープの変更、予期しない状況、クライアントのリクエスト—それらは絶え間なく来ます。しかし、それに伴う管理負担は生産性を殺す可能性があります。
 
 ## 変更注文の問題
 
@@ -526,13 +527,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${post.title} | Space Signブログ`,
     description: post.description,
     keywords: post.keywords,
+    alternates: {
+      canonical: `/ja-jp/blog/${slug}`,
+      languages: getBlogLanguages(slug),
+    },
     openGraph: {
       title: post.title,
       description: post.description,
       type: 'article',
       images: [post.image],
     },
-    };
+  };
 }
 
 export default async function JapaneseBlogPostPage({ params }: Props) {

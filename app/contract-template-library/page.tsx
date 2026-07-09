@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/contract-template-library",
   },
   alternates: {
-    canonical: "/contract-template-library",
-  },
+        canonical: '/contract-template-library',
+        languages: {
+            'en': 'https://space-sign.ai/contract-template-library',
+            'de': 'https://space-sign.ai/de/contract-template-library',
+            'ja': 'https://space-sign.ai/ja-jp/contract-template-library',
+            'zh': 'https://space-sign.ai/chinese/contract-template-library',
+            'x-default': 'https://space-sign.ai/contract-template-library',
+        },
+    },
 };
 
 export default function TemplateLibraryPage() {

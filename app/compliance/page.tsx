@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/compliance",
   },
   alternates: {
-    canonical: "/compliance",
-  },
+        canonical: '/compliance',
+        languages: {
+            'en': 'https://space-sign.ai/compliance',
+            'de': 'https://space-sign.ai/de/compliance',
+            'ja': 'https://space-sign.ai/ja-jp/compliance',
+            'zh': 'https://space-sign.ai/chinese/compliance',
+            'x-default': 'https://space-sign.ai/compliance',
+        },
+    },
 };
 
 export default function CompliancePage() {

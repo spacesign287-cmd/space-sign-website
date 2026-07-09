@@ -1,4 +1,6 @@
 'use client';
+import RelatedIndustries from './RelatedIndustries';
+
 
 import Image from 'next/image';
 import Link from 'next/link';
@@ -231,7 +233,8 @@ export default function Legal() {
           </div>
         </div>
       </section>
-      <Integrations/>
+      <RelatedIndustries relatedSlugs={["accounting-and-tax","insurance","government"]} />
+      <Integrations />
 
     </div>
   );

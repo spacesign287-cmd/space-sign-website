@@ -2,6 +2,16 @@ import type { Metadata } from 'next';
 import IndustriesList from '@/components/IndustriesList';
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/ja-jp/industries',
+        languages: {
+            'en': 'https://space-sign.ai/industries',
+            'de': 'https://space-sign.ai/de/industries',
+            'ja': 'https://space-sign.ai/ja-jp/industries',
+            'zh': 'https://space-sign.ai/chinese/industries',
+            'x-default': 'https://space-sign.ai/industries',
+        },
+    },
     title: '対象業界 | Space Sign',
     description:
         'Space Signがヘルスケアから不動産まで、各業界に合わせたカスタム電子署名ソリューションを提供する方法をご覧ください。',

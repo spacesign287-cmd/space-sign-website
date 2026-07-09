@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: '/vs/adobe-sign',
   },
   alternates: {
-    canonical: '/vs/adobe-sign',
-  },
+        canonical: '/vs/adobe-sign',
+        languages: {
+            'en': 'https://space-sign.ai/vs/adobe-sign',
+            'de': 'https://space-sign.ai/de/vs/adobe-sign',
+            'ja': 'https://space-sign.ai/ja-jp/vs/adobe-sign',
+            'zh': 'https://space-sign.ai/chinese/vs/adobe-sign',
+            'x-default': 'https://space-sign.ai/vs/adobe-sign',
+        },
+    },
 };
 
 export default function AdobeSignVsPage() {

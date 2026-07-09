@@ -18,6 +18,13 @@ export const metadata: Metadata = {
     ],
     alternates: {
         canonical: '/blog',
+        languages: {
+            'en': 'https://space-sign.ai/blog',
+            'de': 'https://space-sign.ai/de/blog',
+            'ja': 'https://space-sign.ai/ja-jp/blog',
+            'zh': 'https://space-sign.ai/chinese/blog',
+            'x-default': 'https://space-sign.ai/blog',
+        },
     },
     openGraph: {
         title: 'Space Sign Blog - E-Signature Insights & Best Practices',

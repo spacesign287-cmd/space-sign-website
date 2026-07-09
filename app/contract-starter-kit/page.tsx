@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/contract-starter-kit",
   },
   alternates: {
-    canonical: "/contract-starter-kit",
-  },
+        canonical: '/contract-starter-kit',
+        languages: {
+            'en': 'https://space-sign.ai/contract-starter-kit',
+            'de': 'https://space-sign.ai/de/contract-starter-kit',
+            'ja': 'https://space-sign.ai/ja-jp/contract-starter-kit',
+            'zh': 'https://space-sign.ai/chinese/contract-starter-kit',
+            'x-default': 'https://space-sign.ai/contract-starter-kit',
+        },
+    },
 };
 
 export default function ContractStarterKitPage() {

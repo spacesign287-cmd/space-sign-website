@@ -7,8 +7,15 @@ export const metadata: Metadata = {
   description:
     'Transform procurement processes with intelligent contracts. Automate sourcing, vendor management, and compliance for cost-effective operations.',
   alternates: {
-    canonical: '/industries/procurement',
-  },
+        canonical: '/industries/procurement',
+        languages: {
+            'en': 'https://space-sign.ai/industries/procurement',
+            'de': 'https://space-sign.ai/de/industries/procurement',
+            'ja': 'https://space-sign.ai/ja-jp/industries/procurement',
+            'zh': 'https://space-sign.ai/chinese/industries/procurement',
+            'x-default': 'https://space-sign.ai/industries/procurement',
+        },
+    },
 };
 
 export default function ProcurementPage() {

@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: '/vs/docusign',
   },
   alternates: {
-    canonical: '/vs/docusign',
-  },
+        canonical: '/vs/docusign',
+        languages: {
+            'en': 'https://space-sign.ai/vs/docusign',
+            'de': 'https://space-sign.ai/de/vs/docusign',
+            'ja': 'https://space-sign.ai/ja-jp/vs/docusign',
+            'zh': 'https://space-sign.ai/chinese/vs/docusign',
+            'x-default': 'https://space-sign.ai/vs/docusign',
+        },
+    },
 };
 
 export default function DocuSignVsPage() {

@@ -1,4 +1,6 @@
 'use client';
+import RelatedIndustries from './RelatedIndustries';
+
 
 import Image from 'next/image';
 import Link from 'next/link';
@@ -231,7 +233,8 @@ export default function Procurement() {
           </div>
         </div>
       </section>
-      <Integrations/>
+      <RelatedIndustries relatedSlugs={["it-operations","construction","accounting-and-tax"]} />
+      <Integrations />
 
     </div>
   );

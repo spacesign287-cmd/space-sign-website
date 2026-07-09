@@ -3,6 +3,16 @@ import IndustriesList from '@/components/IndustriesList';
 
 // SEO 元数据
 export const metadata: Metadata = {
+    alternates: {
+        canonical: '/chinese/industries',
+        languages: {
+            'en': 'https://space-sign.ai/industries',
+            'de': 'https://space-sign.ai/de/industries',
+            'ja': 'https://space-sign.ai/ja-jp/industries',
+            'zh': 'https://space-sign.ai/chinese/industries',
+            'x-default': 'https://space-sign.ai/industries',
+        },
+    },
   title: '我们服务的行业',
   description:
     '探索Space Sign如何为每个行业提供定制的电子签名解决方案，从医疗保健到房地产。',

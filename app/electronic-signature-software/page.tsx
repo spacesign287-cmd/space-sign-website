@@ -53,7 +53,14 @@ export const metadata: Metadata = {
     creator: '@spacesign',
   },
   alternates: {
-    canonical: '/electronic-signature-software',
+        canonical: '/electronic-signature-software',
+        languages: {
+            'en': 'https://space-sign.ai/electronic-signature-software',
+            'de': 'https://space-sign.ai/de/elektronische-signatur-software',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-signature',
+            'zh': 'https://space-sign.ai/chinese/products/e-signature',
+            'x-default': 'https://space-sign.ai/electronic-signature-software',
+        },
     },
   robots: {
     index: true,

@@ -10,8 +10,15 @@ export const metadata: Metadata = {
   description:
     'Discover how Space Sign provides tailored e-signature solutions for every industry, from healthcare to real estate.',
   alternates: {
-    canonical: '/industries',
-  },
+        canonical: '/industries',
+        languages: {
+            'en': 'https://space-sign.ai/industries',
+            'de': 'https://space-sign.ai/de/industries',
+            'ja': 'https://space-sign.ai/ja-jp/industries',
+            'zh': 'https://space-sign.ai/chinese/industries',
+            'x-default': 'https://space-sign.ai/industries',
+        },
+    },
 };
 const industriesItems = [
   {

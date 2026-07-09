@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import BlogPost from '@/components/BlogPost';
+import { getBlogLanguages } from '@/lib/hreflangMap';
 
 // German blog post data
 const blogPostsData: {
@@ -117,13 +118,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         title: `${post.title} | Space Sign Blog`,
         description: post.description,
         keywords: post.keywords,
+        alternates: {
+            canonical: `/de/blog/${slug}`,
+            languages: getBlogLanguages(slug),
+        },
         openGraph: {
             title: post.title,
             description: post.description,
             type: 'article',
             images: [post.image],
         },
-        };
+    };
 }
 
 export default async function GermanBlogPostPage({ params }: Props) {

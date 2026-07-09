@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     url: "/audit-trail-explained",
   },
   alternates: {
-    canonical: "/audit-trail-explained",
-  },
+        canonical: '/audit-trail-explained',
+        languages: {
+            'en': 'https://space-sign.ai/audit-trail-explained',
+            'de': 'https://space-sign.ai/de/audit-trail-explained',
+            'ja': 'https://space-sign.ai/ja-jp/audit-trail-explained',
+            'zh': 'https://space-sign.ai/chinese/audit-trail-explained',
+            'x-default': 'https://space-sign.ai/audit-trail-explained',
+        },
+    },
 };
 
 export default function AuditTrailPage() {
