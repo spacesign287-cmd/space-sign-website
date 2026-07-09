@@ -2,7 +2,7 @@ import { Instagram, Linkedin, Twitter, Youtube, Github } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ecosystemLinks } from '@/data/ecosystem-links';
-
+//this is the footer component for the website. It includes the company logo, description, social media links, and various navigation links to different sections of the website. The footer is styled with a dark background and light text, and it is responsive to different screen sizes.
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-white/15 bg-black pb-8 pt-16">
