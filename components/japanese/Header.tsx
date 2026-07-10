@@ -1,11 +1,11 @@
 'use client';
 
 import { useEffect, useState, useRef } from 'react';
-import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles } from 'lucide-react';
-
+import { usePathname } from 'next/navigation';
+import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles, Mail, MapPin } from 'lucide-react';
+import PhoneSelector from '../PhoneSelector';
 
 interface MenuItem {
     name: string;
@@ -15,11 +15,6 @@ interface MenuItem {
     isScrollLink?: boolean;
     description?: string;
 }
-
-const contactItems: MenuItem[] = [
-    { name: '+1 916-969-0451', href: 'tel:+19169690451', icon: Phone, flag: 'USA' },
-    { name: '+65 8611 1900', href: 'tel:+6586111900', icon: Phone, flag: '🇸🇬' },
-];
 
 const industriesItems: MenuItem[] = [
     { name: '会計・税務', href: '/ja-jp/industries/accounting-and-tax', icon: Calculator, description: '時間を節約し、コンプライアンス要件をサポートします。' },
@@ -69,10 +64,8 @@ export default function JapaneseHeader() {
     const BOOK_DEMO_PATH = '/ja-jp/request-a-demo';
     const pathname = usePathname();
 
-    // Helper function to check if current path matches menu item
     const isActivePath = (itemHref: string) => {
         if (pathname === itemHref) return true;
-        // Check if current path starts with item href (for sub-routes)
         if (pathname.startsWith(itemHref) && itemHref !== '/ja-jp') return true;
         return false;
     };
@@ -142,7 +135,6 @@ export default function JapaneseHeader() {
                         : 'border border-white/40 bg-transparent'
                     }`}
             >
-                {/* Glow & border effects */}
                 <div className="absolute inset-0">
                     <div className="absolute inset-0 rounded-lg border border-white/20 [mask-image:linear-gradient(to_bottom,black,transparent)]"></div>
                     <div className="absolute inset-0 rounded-lg border border-white/40 [mask-image:linear-gradient(to_top,transparent,black)]"></div>
@@ -190,7 +182,6 @@ export default function JapaneseHeader() {
                             className={`flex flex-1 items-center justify-between rounded-2xl lg:border lg:border-white lg:p-2.5 ${scrolled ? 'lg:backdrop-blur-xl' : 'lg:backdrop-blur-md'
                                 }`}
                         >
-                            {/* Logo */}
                             <div className="flex items-center">
                                 <Link
                                     href="/ja-jp"
@@ -208,10 +199,7 @@ export default function JapaneseHeader() {
                                 </Link>
                             </div>
 
-                            {/* Desktop: Products + Industries Dropdown + Contact Numbers + Buttons */}
                             <div className="hidden items-center gap-4 lg:flex" ref={dropdownRef}>
-
-                                {/* Products Dropdown */}
                                 <div
                                     className="relative group"
                                     onMouseEnter={handleProductsMouseEnter}
@@ -235,7 +223,6 @@ export default function JapaneseHeader() {
                                         />
                                     </Link>
 
-                                    {/* Products Dropdown Menu */}
                                     {showProducts && (
                                         <div
                                             className="absolute top-full left-0 mt-2 w-[720px] max-w-screen-lg rounded-2xl bg-white shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
@@ -245,7 +232,6 @@ export default function JapaneseHeader() {
                                             onMouseLeave={handleProductsMouseLeave}
                                         >
                                             <div className="flex">
-                                                {/* Left: categories */}
                                                 <div className="w-[220px] flex-shrink-0 bg-white p-4 border-r border-gray-200">
                                                     <div className="space-y-1">
                                                         {Object.keys(productsMenuItems).map((category) => (
@@ -264,7 +250,6 @@ export default function JapaneseHeader() {
                                                     </div>
                                                 </div>
 
-                                                {/* Right: items for active category */}
                                                 <div className="flex-1 p-6 bg-white">
                                                     <div className="grid grid-cols-2 gap-x-6 gap-y-4">
                                                         {productsMenuItems[activeProductCategory]?.map((item: MenuItem) => {
@@ -298,7 +283,6 @@ export default function JapaneseHeader() {
                                     )}
                                 </div>
 
-                                {/* Industries Dropdown */}
                                 <div
                                     className="relative group"
                                     onMouseEnter={handleIndustriesMouseEnter}
@@ -322,7 +306,6 @@ export default function JapaneseHeader() {
                                         />
                                     </Link>
 
-                                    {/* Industries Dropdown Menu */}
                                     {showIndustries && (
                                         <div
                                             className="absolute top-full left-0 mt-2 w-[900px] max-w-screen-lg rounded-2xl bg-white shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
@@ -363,7 +346,6 @@ export default function JapaneseHeader() {
                                     )}
                                 </div>
 
-                                {/* Enterprise Link */}
                                 <div>
                                     <Link
                                         href="/ja-jp/enterprise"
@@ -374,7 +356,6 @@ export default function JapaneseHeader() {
                                     </Link>
                                 </div>
 
-                                {/* Blog Link */}
                                 <div>
                                     <Link
                                         href="/ja-jp/blog"
@@ -385,18 +366,8 @@ export default function JapaneseHeader() {
                                     </Link>
                                 </div>
 
-                                {/* Contact Numbers */}
-                                {contactItems.map((item) => (
-                                    <a
-                                        key={item.name}
-                                        href={item.href}
-                                        className="flex items-center gap-2 text-white/70 transition-colors hover:text-white cursor-pointer"
-                                    >
-                                        {item.flag && <span className="text-sm">{item.flag}</span>}
-                                        {item.icon && <item.icon className="h-4 w-4" />}
-                                        <span className="text-sm">{item.name}</span>
-                                    </a>
-                                ))}
+                                {/* Phone Selector */}
+                                <PhoneSelector locale="ja" />
 
                                 <div className="ml-2 flex items-center gap-3">
                                     {renderButton(PRICING_PATH, '料金')}
@@ -405,7 +376,6 @@ export default function JapaneseHeader() {
                                 </div>
                             </div>
 
-                            {/* Mobile Menu Toggle */}
                             <div>
                                 <button
                                     type="button"
@@ -422,7 +392,6 @@ export default function JapaneseHeader() {
                 </div>
             </header>
 
-            {/* Mobile Menu */}
             {isMenuOpen && (
                 <div
                     className={`fixed inset-0 z-30 overflow-y-auto bg-gradient-to-br from-[#2c3e5f]/95 via-[#4a3d6f]/95 to-[#6b4c7f]/95 backdrop-blur-xl lg:hidden ${MOBILE_MENU_PADDING_TOP}`}
@@ -437,7 +406,6 @@ export default function JapaneseHeader() {
                                 ホーム
                             </Link>
 
-                            {/* Products Section */}
                             <div className="border-b border-white/10 pb-4">
                                 <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/60">
                                     製品
@@ -469,7 +437,6 @@ export default function JapaneseHeader() {
                                 </div>
                             </div>
 
-                            {/* Industries Section */}
                             <div className="border-b border-white/10 pb-4">
                                 <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/60">
                                     業界
@@ -494,7 +461,6 @@ export default function JapaneseHeader() {
                                 </div>
                             </div>
 
-                            {/* Enterprise Link */}
                             <div className="border-b border-white/10 pb-4">
                                 <Link
                                     href="/ja-jp/enterprise"
@@ -505,7 +471,6 @@ export default function JapaneseHeader() {
                                 </Link>
                             </div>
 
-                            {/* Blog Link */}
                             <div className="border-b border-white/10 pb-4">
                                 <Link
                                     href="/ja-jp/blog"
@@ -516,7 +481,6 @@ export default function JapaneseHeader() {
                                 </Link>
                             </div>
 
-                            {/* Language Switcher */}
                             <div className="border-b border-white/10 pb-4">
                                 <Link
                                     href="/"
@@ -527,19 +491,13 @@ export default function JapaneseHeader() {
                                 </Link>
                             </div>
 
-                            {/* Contact Numbers */}
-                            {contactItems.map((item) => (
-                                <a
-                                    key={item.name}
-                                    href={item.href}
-                                    className="flex w-full items-center gap-3 border-b border-white/10 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
-                                    onClick={() => setIsMenuOpen(false)}
-                                >
-                                    {item.flag && <span className="text-sm">{item.flag}</span>}
-                                    {item.icon && <item.icon className="h-5 w-5" />}
-                                    {item.name}
-                                </a>
-                            ))}
+                            {/* Phone Selector Section */}
+                            <div className="border-b border-white/10 pb-4 flex justify-between items-center">
+                                <span className="text-sm font-semibold uppercase tracking-wider text-white/60">
+                                    グローバルオフィス
+                                </span>
+                                <PhoneSelector locale="ja" />
+                            </div>
 
                             <div className="mt-6 border-t border-white/10 pt-6">
                                 <div className="flex flex-col gap-4">

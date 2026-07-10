@@ -10,6 +10,7 @@ import EnglishWrapper from '@/components/EnglishWrapper'
 import Script from 'next/script'
 import type { Metadata } from 'next'
 import BlogPreview from '@/components/BlogPreview'
+import GlobalPresence from '@/components/GlobalPresence'
  
 
 export const metadata: Metadata = {
@@ -146,6 +147,9 @@ export default function Home() {
           // "Looking for ready-to-use agreements? Join the Contract Starter Kit waitlist."
           // linking to /contract-starter-kit.
           */}
+
+          {/* Global Presence Section */}
+          <GlobalPresence locale="en" />
 
           {/* Frequently Asked Questions */}
           <section aria-label="Frequently asked questions about SpaceSign">

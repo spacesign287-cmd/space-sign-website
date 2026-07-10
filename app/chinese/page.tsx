@@ -7,6 +7,7 @@ import ChineseFAQ from '@/components/chinese/SpaceSignFAQ'
 import ChineseAILayerShowcase from '@/components/chinese/AILayerShowcase'
 import ChineseBrandFAQ from '@/components/chinese/BrandFAQ'
 import type { Metadata } from 'next'
+import GlobalPresence from '@/components/GlobalPresence'
 
 export const metadata: Metadata = {
     alternates: {
@@ -61,6 +62,8 @@ export default function ChineseHome() {
           align="left"
         />
         <ChineseIntegrations/>
+        {/* Global Presence Section */}
+        <GlobalPresence locale="zh" />
         <ChineseFAQ/>
       </section>
     </main>
