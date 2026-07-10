@@ -6,6 +6,7 @@ import GermanIntegrationSignature from '@/components/german/IntegrationSignature
 import GermanFAQ from '@/components/german/SpaceSignFAQ';
 import GermanAILayerShowcase from '@/components/german/AILayerShowcase';
 import GermanBrandFAQ from '@/components/german/BrandFAQ';
+import GlobalPresence from '@/components/GlobalPresence';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -132,6 +133,9 @@ export default function GermanHomePage() {
         <section aria-label="Software-Integrationen und Partnerschaften">
           <GermanIntegrations />
         </section>
+        
+        {/* Global Presence Section */}
+        <GlobalPresence locale="de" />
         
         {/* Häufig gestellte Fragen */}
         <section aria-label="Häufig gestellte Fragen zu SpaceSign">

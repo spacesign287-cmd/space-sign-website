@@ -35,22 +35,28 @@ export default function Footer() {
               2500 MARCONI AVE, STE 101, SACRAMENTO, CA 95821
             </p>
 
-            <div className="mt-6 flex gap-3">
-              <a href="https://x.com/SpaceSign77" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="Twitter">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href="https://www.instagram.com/spacesign77/" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="Instagram">
-                <Instagram className="h-5 w-5" />
-              </a>
-              <a href="https://www.youtube.com/@spacesign-u4h" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="YouTube">
-                <Youtube className="h-5 w-5" />
-              </a>
-              <a href="https://www.linkedin.com/company/space-sign-ai/" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="LinkedIn">
-                <Linkedin className="h-5 w-5" />
-              </a>
-              <a href="https://github.com/pmspaceai7-wq/space-sign" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="GitHub">
-                <Github className="h-5 w-5" />
-              </a>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <div className="flex gap-3">
+                <a href="https://x.com/SpaceSign77" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="Twitter">
+                  <Twitter className="h-5 w-5" />
+                </a>
+                <a href="https://www.instagram.com/spacesign77/" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="Instagram">
+                  <Instagram className="h-5 w-5" />
+                </a>
+                <a href="https://www.youtube.com/@spacesign-u4h" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="YouTube">
+                  <Youtube className="h-5 w-5" />
+                </a>
+                <a href="https://www.linkedin.com/company/space-sign-ai/" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="LinkedIn">
+                  <Linkedin className="h-5 w-5" />
+                </a>
+                <a href="https://github.com/pmspaceai7-wq/space-sign" target="_blank" rel="noopener noreferrer" className="text-white/50 transition-all hover:-translate-y-1 hover:text-white" aria-label="GitHub">
+                  <Github className="h-5 w-5" />
+                </a>
+              </div>
+              <span className="text-white/30 text-sm">|</span>
+              <Link href="/social-media-platforms" className="text-sm text-white/50 hover:text-white transition-colors">
+                All Platforms
+              </Link>
             </div>
           </div>
 
@@ -122,7 +128,7 @@ export default function Footer() {
                     Blog
                   </Link>
                   <Link href="/videos" className="text-sm text-white/50 transition-colors hover:text-white">
-                    Demo
+                    Video
                   </Link>
                 </div>
               </div>

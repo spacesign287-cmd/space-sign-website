@@ -4,8 +4,8 @@ import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles } from 'lucide-react';
-
+import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles, Mail, MapPin } from 'lucide-react';
+import PhoneSelector from '../PhoneSelector';
 
 interface MenuItem {
     name: string;
@@ -15,11 +15,6 @@ interface MenuItem {
     isScrollLink?: boolean;
     description?: string;
 }
-
-const contactItems: MenuItem[] = [
-    { name: '+1 916-969-0451', href: 'tel:+19169690451', icon: Phone, flag: 'USA' },
-    { name: '+65 8611 1900', href: 'tel:+6586111900', icon: Phone, flag: '🇸🇬' },
-];
 
 const industriesItems: MenuItem[] = [
     { name: 'Buchhaltung & Steuern', href: '/de/industries/accounting-and-tax', icon: Calculator, description: 'Zeit sparen und Compliance-Anforderungen unterstützen.' },
@@ -281,14 +276,8 @@ export default function GermanHeader() {
                                     </Link>
                                 </div>
 
-                                {/* Contact Numbers */}
-                                {contactItems.map((item) => (
-                                    <a key={item.name} href={item.href} className="flex items-center gap-2 text-white/70 transition-colors hover:text-white cursor-pointer">
-                                        {item.flag && <span className="text-sm">{item.flag}</span>}
-                                        {item.icon && <item.icon className="h-4 w-4" />}
-                                        <span className="text-sm">{item.name}</span>
-                                    </a>
-                                ))}
+                                {/* Phone Selector */}
+                                <PhoneSelector locale="de" />
 
                                 <div className="ml-2 flex items-center gap-3">
                                     {renderButton(PRICING_PATH, 'Preise')}
@@ -375,16 +364,14 @@ export default function GermanHeader() {
                                 <Link href="/" className="block py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer" onClick={() => setIsMenuOpen(false)}>
                                     English
                                 </Link>
+                                {/* Phone Selector Section */}
+                                <div className="border-b border-white/10 pb-4 flex justify-between items-center">
+                                    <span className="text-sm font-semibold uppercase tracking-wider text-white/60">
+                                        Kontakt
+                                    </span>
+                                    <PhoneSelector locale="de" />
+                                </div>
                             </div>
-
-                            {/* Contact Numbers */}
-                            {contactItems.map((item) => (
-                                <a key={item.name} href={item.href} className="flex w-full items-center gap-3 border-b border-white/10 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer" onClick={() => setIsMenuOpen(false)}>
-                                    {item.flag && <span className="text-sm">{item.flag}</span>}
-                                    {item.icon && <item.icon className="h-5 w-5" />}
-                                    {item.name}
-                                </a>
-                            ))}
 
                             <div className="mt-6 border-t border-white/10 pt-6">
                                 <div className="flex flex-col gap-4">

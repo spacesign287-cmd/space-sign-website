@@ -1,5 +1,6 @@
 import JapaneseHero from '@/components/japanese/Hero'
 import type { Metadata } from 'next'
+import GlobalPresence from '@/components/GlobalPresence'
 
 export const metadata: Metadata = {
     alternates: {
@@ -39,6 +40,7 @@ export default function JapaneseHome() {
         <main className="overflow-x-hidden">
             <section className="grid-pattern-bg min-h-screen flex flex-col items-center justify-center px-4">
                 <JapaneseHero />
+                <GlobalPresence locale="ja" />
             </section>
         </main>
     )
