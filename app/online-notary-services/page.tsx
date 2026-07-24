@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Online Notary Services & Remote Digital Notarization | SpaceSign',
+  title: 'Online Notary Services & Remote Digital Notarization',
   description: 'Secure online notary services with AI-powered document analysis. Get documents notarized remotely 24/7 with RON-compliant electronic notarization. Licensed notaries available instantly.',
   keywords: [
     // Primary RON keywords
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     'AI notarization platform',
   ],
   openGraph: {
-    title: 'Online Notary Services & Remote Digital Notarization | SpaceSign',
+    title: 'Online Notary Services & Remote Digital Notarization',
     description: 'Secure online notary services with AI-powered document analysis. Get documents notarized remotely 24/7 with licensed notaries.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Online Notary Services & Remote Digital Notarization | SpaceSign',
+    title: 'Online Notary Services & Remote Digital Notarization',
     description: 'Secure online notary services with AI document analysis. Licensed notaries available 24/7.',
     images: ['/images/spacesign-notary-twitter.jpg'],
     creator: '@spacesign',
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Online Notary Services',

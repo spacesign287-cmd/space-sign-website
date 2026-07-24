@@ -11,7 +11,7 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/blog',
         },
     },
-    title: 'Blog | Space Sign',
+    title: 'Blog',
     description: 'Entdecken Sie Einblicke, Best Practices und Anleitungen zu E-Signaturen, digitaler Transformation und Vertragsmanagement.',
 };
 

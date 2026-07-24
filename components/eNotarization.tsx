@@ -1,6 +1,7 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion } from 'framer-motion';
 import {
   Shield,
@@ -219,6 +220,32 @@ export default function ENotarization() {
         className="bg-white"
       />
 
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "Remote online notarization is one of the few digital transformation initiatives that delivers
+              immediate ROI — reducing notarization time from days to minutes while maintaining the same legal
+              assurance as in-person visits. The key is pairing secure video verification with AI that can
+              flag document inconsistencies in real time."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                MR
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Marcus Rivera</p>
+                <p className="text-xs text-gray-500">Head of Product, SpaceSign</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURES */}
       <section className="py-12 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -284,6 +311,62 @@ export default function ENotarization() {
       </section>
 
       {/* ONLINE NOTARY SERVICES FAQ SECTION */}
+      <Script id="enotarization-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is Remote Online Notarization (RON)?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Remote Online Notarization (RON) allows you to get documents notarized online through a secure video call with a licensed notary. It is legally valid, fully compliant with state regulations, and eliminates the need for in-person meetings.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Are online notarizations legally binding in all states?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, online notarizations performed through SpaceSign are legally binding and accepted in all 50 states. Our RON platform complies with state-specific requirements and provides tamper-evident digital records with full audit trails.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does AI enhance the online notarization process?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign AI analyzes documents before notarization to identify required signatures, detect potential issues, and ensure all necessary elements are present. This reduces delays and ensures a smooth notarization process.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What types of documents can be notarized online?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Most documents can be notarized online including power of attorney forms, real estate documents, legal affidavits, business contracts, loan documents, and personal agreements. Some states may have restrictions on specific document types like wills.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How long does an online notarization session take?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Most online notarization sessions take 5-15 minutes to complete. The process includes identity verification, document review with the notary, signing, and receiving your notarized documents instantly.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is online notarization secure and private?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Absolutely. SpaceSign uses bank-level encryption, secure video technology, and tamper-evident digital seals. All notarization sessions are recorded and stored securely for compliance, and your personal information is protected with enterprise-grade security.',
+              },
+            },
+          ],
+        })}
+      </Script>
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">

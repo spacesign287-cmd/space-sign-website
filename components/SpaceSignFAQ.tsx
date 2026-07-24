@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Script from 'next/script';
 
 interface FAQ {
   question: string;
@@ -73,8 +74,25 @@ export default function FAQ() {
     },
   ];
 
+  const schemaFaqs = faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: typeof f.answer === 'string' ? f.answer : String(f.answer?.toString() || ''),
+    },
+  }));
+
   return (
-    <section className="py-12 text-gray-900 md:py-20">
+    <>
+      <Script id="spacesign-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: schemaFaqs,
+        })}
+      </Script>
+      <section className="py-12 text-gray-900 md:py-20">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6">
         {/* Centered Header */}
         <div className="mb-12 text-center md:mb-16">
@@ -115,5 +133,6 @@ export default function FAQ() {
         </div>
       </div>
     </section>
+    </>
   );
 }

@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import DigitalSignatureSoftware from '@/components/DigitalSignatureSoftware';
 
 export const metadata: Metadata = {
-  title: 'Best Digital Signature Software 2026 | AI-Powered | SpaceSign',
+  title: 'Best Digital Signature Software 2026 | AI-Powered',
   description: 'Award-winning digital signature software with AI contract analysis. Sign legally, detect risks, integrate 500+ apps. Free trial available for businesses of all sizes.',
   keywords: [
     // Primary keyword target
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     'API digital signature software',
   ],
   openGraph: {
-    title: 'Best Digital Signature Software 2026 | AI-Powered | SpaceSign',
+    title: 'Best Digital Signature Software 2026 | AI-Powered',
     description: 'Award-winning digital signature software with AI contract analysis. Sign legally, detect risks, integrate 500+ apps.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -47,20 +47,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Digital Signature Software 2026 | AI-Powered | SpaceSign',
+    title: 'Best Digital Signature Software 2026 | AI-Powered',
     description: 'Award-winning digital signature software with AI contract analysis. Sign legally, detect risks, integrate 500+ apps.',
     images: ['/images/digital-signature-software-twitter.jpg'],
     creator: '@spacesign',
   },
   alternates: {
         canonical: '/digital-signature-software',
-        languages: {
-            'en': 'https://space-sign.ai/digital-signature-software',
-            'de': 'https://space-sign.ai/de/digital-signature-software',
-            'ja': 'https://space-sign.ai/ja-jp/digital-signature-software',
-            'zh': 'https://space-sign.ai/chinese/digital-signature-software',
-            'x-default': 'https://space-sign.ai/digital-signature-software',
-        },
     },
   robots: {
     index: true,
@@ -70,7 +63,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Digital Signature Software',

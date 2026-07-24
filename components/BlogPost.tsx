@@ -87,6 +87,109 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
         continue;
       }
 
+      // Definition block
+      if (line.startsWith(':::definition')) {
+        let defLines: string[] = [];
+        i++;
+        while (i < lines.length && !lines[i].startsWith(':::')) {
+          if (lines[i].trim()) defLines.push(lines[i].trim());
+          i++;
+        }
+        const defText = defLines.join(' ');
+        elements.push(
+          <div key={`def-${i}`} className="bg-blue-50 border-l-4 border-blue-500 rounded-r-xl p-6 my-8 not-prose">
+            <span className="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-bold uppercase tracking-wide mb-3">Definition</span>
+            <p className="text-gray-800 leading-relaxed text-base">{processInlineFormatting(defText)}</p>
+          </div>
+        );
+        i++;
+        continue;
+      }
+
+      // Stat block
+      if (line.startsWith(':::stat')) {
+        let statLines: string[] = [];
+        i++;
+        while (i < lines.length && !lines[i].startsWith(':::')) {
+          if (lines[i].trim()) statLines.push(lines[i].trim());
+          i++;
+        }
+        const statText = statLines.join(' ');
+        const statMatch = statText.match(/^"([^"]+)"\s*([—–-]|—)\s*(.+)$/);
+        elements.push(
+          <div key={`stat-${i}`} className="bg-gradient-to-r from-green-50 to-emerald-50 border border-green-200 rounded-xl p-6 my-8 not-prose">
+            <p className="text-2xl font-bold text-green-700 mb-1">
+              {statMatch ? statMatch[1] : statText}
+            </p>
+            {statMatch && (
+              <p className="text-sm text-gray-500 font-medium">— {processInlineFormatting(statMatch[3])}</p>
+            )}
+          </div>
+        );
+        i++;
+        continue;
+      }
+
+      // Tip block
+      if (line.startsWith(':::tip')) {
+        let tipLines: string[] = [];
+        i++;
+        while (i < lines.length && !lines[i].startsWith(':::')) {
+          if (lines[i].trim()) tipLines.push(lines[i].trim());
+          i++;
+        }
+        const tipText = tipLines.join(' ');
+        elements.push(
+          <div key={`tip-${i}`} className="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-6 my-8 not-prose">
+            <span className="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wide mb-3">Tip</span>
+            <p className="text-gray-800 leading-relaxed text-base">{processInlineFormatting(tipText)}</p>
+          </div>
+        );
+        i++;
+        continue;
+      }
+
+      // FAQ block
+      if (line.startsWith(':::faq')) {
+        let faqLines: string[] = [];
+        i++;
+        while (i < lines.length && !lines[i].startsWith(':::')) {
+          if (lines[i].trim()) faqLines.push(lines[i].trim());
+          i++;
+        }
+        const faqItems: { q: string; a: string }[] = [];
+        let currentQ = '';
+        let currentA = '';
+        for (const fLine of faqLines) {
+          if (fLine.startsWith('**Q:**')) {
+            if (currentQ) {
+              faqItems.push({ q: currentQ, a: currentA });
+              currentA = '';
+            }
+            currentQ = fLine.replace('**Q:**', '').trim();
+          } else if (fLine.startsWith('**A:**')) {
+            currentA = fLine.replace('**A:**', '').trim();
+          } else if (currentA) {
+            currentA += ' ' + fLine;
+          }
+        }
+        if (currentQ) faqItems.push({ q: currentQ, a: currentA });
+
+        elements.push(
+          <div key={`faq-${i}`} className="bg-gray-50 rounded-xl p-6 my-8 not-prose space-y-4">
+            <h3 className="text-lg font-bold text-gray-900">Frequently Asked Questions</h3>
+            {faqItems.map((item, idx) => (
+              <div key={idx} className="border-b border-gray-200 pb-4 last:border-0 last:pb-0">
+                <p className="font-semibold text-gray-900 mb-1">{item.q}</p>
+                <p className="text-gray-600 text-sm">{processInlineFormatting(item.a)}</p>
+              </div>
+            ))}
+          </div>
+        );
+        i++;
+        continue;
+      }
+
       // Grid block
       if (line.startsWith(':::grid')) {
         let gridLines: string[] = [];

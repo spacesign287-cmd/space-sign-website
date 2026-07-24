@@ -218,7 +218,7 @@ export default function IndustriesList({ industries }: IndustriesListProps) {
               <div className="relative h-24 w-full overflow-hidden">
                 <Image
                   src={imageSrc}
-                  alt={`${item.name} industry`}
+                  alt={`${item.name} workplace showing relevant industry professionals`}
                   fill
                   className="object-cover object-center transition-transform duration-300 group-hover:scale-110"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"

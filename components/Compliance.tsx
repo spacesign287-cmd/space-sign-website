@@ -50,6 +50,8 @@ export default function Compliance(): React.JSX.Element {
       <section className="py-20">
         <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           
+          <h2 className="sr-only">Compliance Standards & Certifications</h2>
+          
           <div className="grid gap-8 md:grid-cols-2">
             
             {/* 1. E-signature law compliance */}

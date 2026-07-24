@@ -1,6 +1,5 @@
 'use client';
 import { useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import {
@@ -591,6 +590,31 @@ export default function DigitalSignatureSoftware() {
           </div>
 
           <CompetitorComparison />
+        </div>
+      </section>
+
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "Digital signature software has evolved far beyond simple click-to-sign. The modern platform
+              must handle complex workflows, AI-powered contract analysis, multi-party signing sequences,
+              and deep integration with existing business systems. That's the standard we set at SpaceSign."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                EV
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Dr. Elena Vasquez</p>
+                <p className="text-xs text-gray-500">Chief Technology Officer, SpaceSign</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

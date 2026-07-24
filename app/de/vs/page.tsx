@@ -4,14 +4,14 @@ export const metadata = {
     alternates: {
         canonical: '/de/vs',
         languages: {
-            'en': 'https://space-sign.ai/vs',
+            'en': 'https://space-sign.ai/compare',
             'de': 'https://space-sign.ai/de/vs',
             'ja': 'https://space-sign.ai/ja-jp/vs',
             'zh': 'https://space-sign.ai/chinese/vs',
-            'x-default': 'https://space-sign.ai/vs',
+            'x-default': 'https://space-sign.ai/compare',
         },
     },
-    title: 'E-Signatur-Vergleich | Space Sign',
+    title: 'E-Signatur-Vergleich',
     description: 'Vergleichen Sie Space Sign mit anderen E-Signatur-Plattformen. Sehen Sie, wie wir uns von DocuSign, Adobe Sign und anderen abheben.',
 };
 

@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Transform Legal Workflows with AI | SpaceSign',
+  title: 'Legal eSignature & AI Contract Management',
   description:
     'Elevate legal practice with AI-powered agreements. Automate document drafting, review, and client collaboration for efficient legal operations.',
   alternates: {

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
             'x-default': 'https://space-sign.ai/online-notary-services',
         },
     },
-  title: 'Online Notar-Dienste & Digitale Fernbeglaubigung | SpaceSign',
+  title: 'Online Notar-Dienste & Digitale Fernbeglaubigung',
   description: 'Sichere Online-Notar-Dienste mit KI-gestützter Dokumentenanalyse. Lassen Sie Dokumente 24/7 aus der Ferne beglaubigen mit RON-konformer elektronischer Beglaubigung. Lizenzierte Notare sofort verfügbar.',
   keywords: [
     // Primäre RON-Keywords
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     'KI beglaubigungsplattform',
   ],
   openGraph: {
-    title: 'Online Notar-Dienste & Digitale Fernbeglaubigung | SpaceSign',
+    title: 'Online Notar-Dienste & Digitale Fernbeglaubigung',
     description: 'Sichere Online-Notar-Dienste mit KI-gestützter Dokumentenanalyse. Lassen Sie Dokumente 24/7 aus der Ferne beglaubigen mit lizenzierten Notaren.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Online Notar-Dienste & Digitale Fernbeglaubigung | SpaceSign',
+    title: 'Online Notar-Dienste & Digitale Fernbeglaubigung',
     description: 'Sichere Online-Notar-Dienste mit KI-Dokumentenanalyse. Lizenzierte Notare 24/7 verfügbar.',
     images: ['/images/spacesign-notary-twitter.jpg'],
     creator: '@spacesign',
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Online Notar-Dienste',

@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion, AnimatePresence } from 'framer-motion';
 import AILayerShowcase from '@/components/AILayerShowcase';
 import {
@@ -101,6 +102,18 @@ export default function IntelligentAgreementManagement() {
       q: 'Can IAM connect to our systems?',
       a: 'SpaceSign integrates with CRM, document stores, and workflow platforms. You can sync metadata, push signed PDFs, and trigger business processes via pre-built connectors or our API.',
     },
+    {
+      q: 'How does IAM handle contract renewals and expirations?',
+      a: 'IAM automatically tracks contract end dates, sends renewal reminders, and can trigger approval workflows for renewals. You can configure automated renegotiation prompts and keep a full history of each contract across renewal cycles.',
+    },
+    {
+      q: 'What types of contracts can I manage with IAM?',
+      a: 'IAM supports all common contract types including NDAs, service agreements, employment contracts, vendor agreements, SaaS terms, procurement contracts, and partnership agreements. Custom contract types can be configured to match your business needs.',
+    },
+    {
+      q: 'Can teams collaborate on contract reviews within IAM?',
+      a: 'Yes. IAM supports real-time collaboration with role-based commenting, approval workflows, and version tracking. Legal, finance, and operations teams can review clauses side by side, leave feedback, and track review status in one place.',
+    },
   ];
 
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -173,7 +186,7 @@ export default function IntelligentAgreementManagement() {
               <div className="rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/images/iam2.png"
-                  alt="Intelligent agreement management preview"
+                  alt="Intelligent agreement management dashboard showing contract analytics and AI insights"
                   width={900}
                   height={600}
                   className="w-full h-auto object-cover"
@@ -367,6 +380,70 @@ export default function IntelligentAgreementManagement() {
       </section>
 
       {/* FAQ */}
+      <Script id="iam-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is Intelligent Agreement Management (IAM)?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'IAM combines AI, automation and governance to manage the full contract lifecycle — from authoring and review to signature, storage and renewal. It turns agreements from static files into actionable business workflows.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does AI improve contract reviews?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'AI highlights key clauses, extracts dates and obligations, flags risky language and suggests standard replacements so reviewers focus on decisions, not searching documents.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is IAM secure and compliant?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. SpaceSign applies encryption in transit and at rest, role-based access controls, tamper-evident audit trails and configurable retention policies to meet legal and regulatory requirements.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can IAM connect to our systems?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign integrates with CRM, document stores, and workflow platforms. You can sync metadata, push signed PDFs, and trigger business processes via pre-built connectors or our API.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does IAM handle contract renewals and expirations?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'IAM automatically tracks contract end dates, sends renewal reminders, and can trigger approval workflows for renewals. You can configure automated renegotiation prompts and keep a full history of each contract across renewal cycles.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What types of contracts can I manage with IAM?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'IAM supports all common contract types including NDAs, service agreements, employment contracts, vendor agreements, SaaS terms, procurement contracts, and partnership agreements. Custom contract types can be configured to match your business needs.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can teams collaborate on contract reviews within IAM?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. IAM supports real-time collaboration with role-based commenting, approval workflows, and version tracking. Legal, finance, and operations teams can review clauses side by side, leave feedback, and track review status in one place.',
+              },
+            },
+          ],
+        })}
+      </Script>
       <section className="py-12 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
@@ -437,6 +514,33 @@ export default function IntelligentAgreementManagement() {
           <Integrations />
         </div>
       </section>
+
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "Intelligent agreement management is the missing layer between signing and actually getting work done.
+              When every contract becomes searchable, analyzable, and actionable — with automated renewals,
+              obligation tracking, and risk alerts — legal teams shift from being bottlenecks to being
+              strategic enablers of business velocity."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                EV
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Dr. Elena Vasquez</p>
+                <p className="text-xs text-gray-500">Chief Technology Officer, SpaceSign</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
 
       {/* FINAL CTA */}
       <section className="py-12">

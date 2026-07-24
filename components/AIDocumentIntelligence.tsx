@@ -1,6 +1,7 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion } from 'framer-motion';
 import {
   Sparkles,
@@ -658,6 +659,33 @@ export default function AIDocumentIntelligence() {
         </div>
       </section>
 
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "AI document intelligence is fundamentally changing how businesses interact with their contracts.
+              Instead of lawyers spending hours reading every clause, AI can surface risks, extract obligations,
+              and answer complex questions in seconds — with accuracy that improves as the model learns from
+              each document it processes."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                JL
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Dr. James Liu</p>
+                <p className="text-xs text-gray-500">AI Research Lead, SpaceSign</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
       {/* CTA SECTION */}
       <section className="py-16 bg-gradient-to-r from-purple-600 to-indigo-600">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
@@ -683,6 +711,89 @@ export default function AIDocumentIntelligence() {
             >
               View Plans & Pricing
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ SECTION */}
+      <Script id="aidoc-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is AI document intelligence?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'AI document intelligence uses machine learning to automatically read, understand, and extract insights from contracts and documents. It identifies clauses, detects risks, answers questions via chat, and compares document versions without manual review.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How accurate is SpaceSign AI document analysis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign PACE AI achieves 95%+ accuracy on clause extraction and metadata identification. Performance varies by document type and complexity. Users should review AI-generated outputs before relying on them for legal or business decisions.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can AI analyze scanned documents and PDFs?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. SpaceSign AI processes both native PDFs and scanned documents using optical character recognition (OCR). It extracts text, identifies clauses, and makes documents searchable regardless of their original format.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Does AI document intelligence replace lawyers?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'No. AI document intelligence assists by identifying clauses, generating summaries, and highlighting risks, but it does not replace qualified legal counsel. Customers remain responsible for reviewing agreements before execution.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What types of clauses can the AI identify?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign AI can identify and extract key clause types including confidentiality, termination, payment, liability, governing law, force majeure, indemnification, and non-compete clauses, helping you quickly locate critical contract terms.',
+              },
+            },
+          ],
+        })}
+      </Script>
+
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900">AI Document Intelligence FAQ</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Common questions about AI-powered contract analysis and intelligent document processing.
+            </p>
+          </div>
+          <div className="space-y-8">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">What is AI document intelligence?</h3>
+              <p className="text-gray-600">AI document intelligence uses machine learning to automatically read, understand, and extract insights from contracts and documents. It identifies clauses, detects risks, answers questions via chat, and compares document versions without manual review.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">How accurate is SpaceSign AI document analysis?</h3>
+              <p className="text-gray-600">SpaceSign PACE AI achieves 95%+ accuracy on clause extraction and metadata identification. Performance varies by document type and complexity. Users should review AI-generated outputs before relying on them for legal or business decisions.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Can AI analyze scanned documents and PDFs?</h3>
+              <p className="text-gray-600">Yes. SpaceSign AI processes both native PDFs and scanned documents using optical character recognition (OCR). It extracts text, identifies clauses, and makes documents searchable regardless of their original format.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Does AI document intelligence replace lawyers?</h3>
+              <p className="text-gray-600">No. AI document intelligence assists by identifying clauses, generating summaries, and highlighting risks, but it does not replace qualified legal counsel. Customers remain responsible for reviewing agreements before execution.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">What types of clauses can the AI identify?</h3>
+              <p className="text-gray-600">SpaceSign AI can identify and extract key clause types including confidentiality, termination, payment, liability, governing law, force majeure, indemnification, and non-compete clauses, helping you quickly locate critical contract terms.</p>
+            </div>
           </div>
         </div>
       </section>

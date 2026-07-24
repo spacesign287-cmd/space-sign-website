@@ -6,8 +6,15 @@ import DigitalSignatureSoftware from '@/components/german/DigitalSignatureSoftwa
 export const metadata: Metadata = {
     alternates: {
         canonical: '/de/digitale-signatur-software',
+        languages: {
+            'en': 'https://space-sign.ai/electronic-signature-software',
+            'de': 'https://space-sign.ai/de/digitale-signatur-software',
+            'ja': 'https://space-sign.ai/ja-jp/products/e-signature',
+            'zh': 'https://space-sign.ai/chinese/products/e-signature',
+            'x-default': 'https://space-sign.ai/electronic-signature-software',
+        },
     },
-  title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt | SpaceSign',
+  title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt',
   description: 'Preisgekrönte digitale Signatur-Software mit KI-Vertragsanalyse. Signieren Sie rechtsgültig, erkennen Sie Risiken, integrieren Sie über 500 Apps. Kostenlose Testversion für Unternehmen aller Größen.',
   keywords: [
     // Primäres Keyword
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
     'enterprise digitale signatur software',
   ],
   openGraph: {
-    title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt | SpaceSign',
+    title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt',
     description: 'Preisgekrönte digitale Signatur-Software mit KI-Vertragsanalyse. Signieren Sie rechtsgültig, erkennen Sie Risiken, integrieren Sie über 500 Apps.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -46,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt | SpaceSign',
+    title: 'Beste Digitale Signatur-Software 2026 | KI-gestützt',
     description: 'Preisgekrönte digitale Signatur-Software mit KI-Vertragsanalyse. Signieren Sie rechtsgültig, erkennen Sie Risiken, integrieren Sie über 500 Apps.',
     images: ['/images/digital-signature-software-twitter.jpg'],
     creator: '@spacesign',
@@ -59,7 +66,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Digitale Signatur Software',

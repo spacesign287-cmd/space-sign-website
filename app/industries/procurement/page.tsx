@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Procurement Contract Signing | SpaceSign',
+  title: 'Procurement eSignature & AI Contract Management',
   description:
     'Transform procurement processes with intelligent contracts. Automate sourcing, vendor management, and compliance for cost-effective operations.',
   alternates: {

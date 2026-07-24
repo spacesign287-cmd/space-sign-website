@@ -4,7 +4,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'AI Document Signing for Oil & Gas | SpaceSign',
+  title: 'Oil & Gas eSignature & AI Document Signing',
   description:
     "Optimize oil and gas operations with SpaceSign's AI-powered document automation. Simplify compliance, safety, and field workflows securely and efficiently.",
   alternates: {

@@ -7,15 +7,11 @@ import videosData from "@/data/videos.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Video Library | Space Sign",
+  title: "Video Library",
   description: "Watch Space Sign product demonstrations, tutorials, and feature highlights. Learn how our AI-powered contract analysis and e-signature platform simplifies document workflows.",
   alternates: {
         canonical: '/videos',
         languages: {
-            'en': 'https://space-sign.ai/videos',
-            'de': 'https://space-sign.ai/de/videos',
-            'ja': 'https://space-sign.ai/ja-jp/videos',
-            'zh': 'https://space-sign.ai/chinese/videos',
             'x-default': 'https://space-sign.ai/videos',
         },
     },
