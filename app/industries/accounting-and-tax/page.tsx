@@ -4,7 +4,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Accounting and Tax eSignature | SpaceSign',
+  title: 'Accounting & Tax eSignature & Document Signing',
   description:
     'Streamline accounting and tax workflows with SpaceSign. Send, sign, and manage documents securely with AI-powered automation, analytics, and full compliance.',
   alternates: {

@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Nonprofit eSignature Solution | SpaceSign',
+  title: 'Nonprofit eSignature & Document Signing',
   description:
     'Amplify nonprofit impact with AI-powered contracts. Streamline grants, partnerships, and operations for greater social good.',
   alternates: {

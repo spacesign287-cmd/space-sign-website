@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Life Sciences Contract Signing | SpaceSign',
+  title: 'Life Sciences eSignature & AI Contract Management',
   description:
     'Fast-track life sciences innovation with AI-driven contracts. Automate research agreements, trials, and compliance for breakthrough discoveries.',
   alternates: {

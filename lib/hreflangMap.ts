@@ -36,9 +36,35 @@ function registerGroup(group: HreflangSet) {
   lookupMap[group.zh] = group;
 }
 
+// German duplicate of elektronische-signatur-software — maps to same hreflang group
+const deDigitalSignatureGroup: HreflangSet = {
+  en: '/electronic-signature-software',
+  de: '/de/digitale-signatur-software',
+  ja: '/ja-jp/products/e-signature',
+  zh: '/chinese/products/e-signature'
+};
+
+// EN-only pages (no DE/JA/ZH equivalent) — should only declare x-default
+const enOnlyPaths = new Set([
+  '/ai-systems-reference',
+  '/ai-trust',
+  '/audit-trail-explained',
+  '/compliance',
+  '/contract-starter-kit',
+  '/contract-template-library',
+  '/digital-signature-software',
+  '/security',
+  '/signature-readiness-checklist',
+  '/social-media-platforms',
+  '/videos',
+  '/vs/adobe-sign',
+  '/vs/pandadoc',
+]);
+
 registerGroup(notaryGroup);
 registerGroup(signatureGroup);
 registerGroup(homepageGroup);
+registerGroup(deDigitalSignatureGroup);
 
 export function getHreflangSet(canonicalPath: string): HreflangSet {
   // Normalize path (ensure leading slash, no trailing slash unless it is just '/')
@@ -55,7 +81,7 @@ export function getHreflangSet(canonicalPath: string): HreflangSet {
     return lookupMap[normalized];
   }
 
-  // Fallback: derive paths by stripping/adding locale prefixes
+  // Derive EN path from the canonical path (strip locale prefix)
   let enPath = normalized;
   if (normalized.startsWith('/de/')) {
     enPath = normalized.substring(3);
@@ -79,6 +105,27 @@ export function getHreflangSet(canonicalPath: string): HreflangSet {
     enPath = enPath.slice(0, -1);
   }
 
+  // For EN-only pages, return only EN variant (no DE/JA/ZH)
+  if (enOnlyPaths.has(enPath)) {
+    return {
+      en: enPath,
+      de: enPath,
+      ja: enPath,
+      zh: enPath,
+    };
+  }
+
+  // Handle /de/vs → /compare mapping
+  if (enPath === '/vs') {
+    return {
+      en: '/compare',
+      de: '/de/vs',
+      ja: '/ja-jp/vs',
+      zh: '/chinese/vs',
+    };
+  }
+
+  // Fallback: derive paths by adding locale prefixes
   return {
     en: enPath,
     de: enPath === '/' ? '/de' : `/de${enPath}`,

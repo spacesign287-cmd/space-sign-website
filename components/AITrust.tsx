@@ -90,6 +90,9 @@ export default function AITrust(): React.JSX.Element {
               </span>
             </h1>
 
+            <p className="text-base text-gray-300/80 max-w-3xl mx-auto leading-relaxed mb-4">
+              AI trust means understanding how an AI system makes decisions, how its outputs are validated, and where human oversight is required. At SpaceSign, our AI analyzes contracts, extracts clauses, detects risks, and answers document questions — but it is designed as an assistive tool that augments, not replaces, professional judgment.
+            </p>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
               Transparency about what our AI does, how it's reviewed, and where it still needs human judgment.
             </p>

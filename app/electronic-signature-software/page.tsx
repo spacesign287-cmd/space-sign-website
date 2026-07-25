@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Electronic Signature Software with AI Contract Analysis | SpaceSign',
+  title: 'Electronic Signature Software with AI Contract Analysis',
   description: 'Leading electronic signature software with AI-powered contract intelligence. Secure, legally binding e-signatures with document chat, risk detection & clause analysis. Free trial available.',
   keywords: [
     // Primary e-signature keywords
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     'SpaceSign electronic signature',
   ],
   openGraph: {
-    title: 'Electronic Signature Software with AI Contract Analysis | SpaceSign',
+    title: 'Electronic Signature Software with AI Contract Analysis',
     description: 'Leading electronic signature software with AI-powered contract intelligence. Secure, legally binding e-signatures with document chat and risk detection.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Electronic Signature Software with AI Contract Analysis | SpaceSign',
+    title: 'Electronic Signature Software with AI Contract Analysis',
     description: 'Leading electronic signature software with AI-powered contract intelligence. Secure, legally binding e-signatures.',
     images: ['/images/spacesign-esignature-twitter.jpg'],
     creator: '@spacesign',
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Electronic Signature Software',

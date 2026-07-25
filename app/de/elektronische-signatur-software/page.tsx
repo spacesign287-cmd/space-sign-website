@@ -14,7 +14,7 @@ export const metadata: Metadata = {
             'x-default': 'https://space-sign.ai/electronic-signature-software',
         },
     },
-  title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse | SpaceSign',
+  title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse',
   description: 'Führende elektronische Signatur-Software mit KI-gestützter Vertragsintelligenz. Sichere, rechtlich bindende E-Signaturen mit Dokumenten-Chat, Risikoerkennung & Klauselanalyse. Kostenlose Testversion verfügbar.',
   keywords: [
     // Primäre E-Signatur-Keywords
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     'SpaceSign elektronische signatur',
   ],
   openGraph: {
-    title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse | SpaceSign',
+    title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse',
     description: 'Führende elektronische Signatur-Software mit KI-gestützter Vertragsintelligenz. Sichere, rechtlich bindende E-Signaturen mit Dokumenten-Chat und Risikoerkennung.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse | SpaceSign',
+    title: 'Elektronische Signatur-Software mit KI-Vertragsanalyse',
     description: 'Führende elektronische Signatur-Software mit KI-gestützter Vertragsintelligenz. Sichere, rechtlich bindende E-Signaturen.',
     images: ['/images/spacesign-esignature-twitter.jpg'],
     creator: '@spacesign',
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
       follow: true,
       'max-video-preview': -1,
       'max-image-preview': 'large',
-      'max-snippet': -1,
+      'max-snippet': 160,
     },
   },
   category: 'Elektronische Signatur Software',

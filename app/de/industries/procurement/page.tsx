@@ -11,7 +11,7 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/industries/procurement',
         },
     },
-    title: 'Beschaffung | Space Sign',
+    title: 'Beschaffung',
     description: 'E-Signatur-Lösungen für Beschaffungsteams. Lieferantenverträge, Bestellungen und Beschaffungsdokumente optimieren.',
 };
 

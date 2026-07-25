@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Insurance Contract Signing AI | SpaceSign',
+  title: 'Insurance eSignature & AI Document Signing',
   description:
     'Transform insurance workflows with AI-powered agreements. Automate policies, claims, and compliance for faster, more secure operations.',
   alternates: {

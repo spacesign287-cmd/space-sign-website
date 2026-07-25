@@ -2,6 +2,7 @@
 import React, { JSX } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion } from 'framer-motion';
 import {
   Check,
@@ -155,13 +156,28 @@ export default function Comparison(): JSX.Element {
               </div>
 
               <h1 className="bg-gradient-to-r from-slate-700 to-purple-800 bg-clip-text text-transparent text-4xl sm:text-5xl font-extrabold mb-4">
-                The smarter choice — faster, safer, and simpler
+                Space Sign vs DocuSign &amp; Alternatives — Cheaper, Smarter, Better
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
                 SpaceSign combines modern UX, AI contract intelligence, and enterprise governance so your legal,
                 procurement and sales teams get agreements done — without the usual friction.
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+                <div className="rounded-xl bg-gradient-to-br from-indigo-50 to-blue-50 p-3 border border-indigo-100">
+                  <p className="text-xl font-bold text-indigo-700">70%</p>
+                  <p className="text-xs text-gray-600">of enterprises adopting AI contract analysis by 2027 — Gartner</p>
+                </div>
+                <div className="rounded-xl bg-gradient-to-br from-indigo-50 to-blue-50 p-3 border border-indigo-100">
+                  <p className="text-xl font-bold text-indigo-700">60%</p>
+                  <p className="text-xs text-gray-600">faster contract review with AI — Forrester, 2025</p>
+                </div>
+                <div className="rounded-xl bg-gradient-to-br from-indigo-50 to-blue-50 p-3 border border-indigo-100">
+                  <p className="text-xl font-bold text-indigo-700">45-75%</p>
+                  <p className="text-xs text-gray-600">cost savings vs. legacy platforms — Forrester TEI</p>
+                </div>
+              </div>
 
               <div className="flex flex-wrap gap-3 mb-6">
                 <Link
@@ -181,7 +197,7 @@ export default function Comparison(): JSX.Element {
 
             <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.5 }} className="relative">
               <div className="rounded-2xl overflow-hidden shadow-2xl">
-                <Image src="/images/comparison1.png" alt="Spacesign preview" width={900} height={600} className="w-full h-auto object-cover" priority />
+                <Image src="/images/comparison1.png" alt="SpaceSign document comparison view showing two contracts side by side" width={900} height={600} className="w-full h-auto object-cover" priority />
               </div>
 
               
@@ -414,6 +430,138 @@ export default function Comparison(): JSX.Element {
           </div>
         </div>
         </section>
+      </section>
+
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "When evaluating e-signature platforms, most organizations focus on price per envelope. But the
+              real differentiator is AI capability — can the platform analyze contracts, detect risks, and
+              extract key terms automatically? That's where SpaceSign separates from every competitor."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                EV
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Dr. Elena Vasquez</p>
+                <p className="text-xs text-gray-500">Chief Technology Officer, SpaceSign</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ SECTION */}
+      <Script id="comparison-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'How does SpaceSign compare to DocuSign?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign offers AI-powered contract analysis alongside electronic signatures, while DocuSign focuses primarily on e-signatures. SpaceSign provides document chat, risk detection, clause extraction, and intelligent insights at a lower price point with self-hosting options.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does SpaceSign compare to Adobe Sign?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign combines e-signatures with AI document intelligence, while Adobe Sign is primarily a PDF-based e-signature tool. SpaceSign offers 45-60% cost savings, AI contract analysis, and a self-hostable platform with no vendor lock-in.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does SpaceSign compare to PandaDoc?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign provides deeper AI-powered contract analysis with 95%+ accuracy on clause extraction, risk detection, and document chat. PandaDoc focuses on document generation and templates. SpaceSign offers significant cost savings and self-hosting capabilities.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Which e-signature platform is most affordable?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign is the most affordable option among the major e-signature platforms, offering cost savings of 45-75% compared to DocuSign, Adobe Sign, and PandaDoc depending on the plan tier. SpaceSign also includes AI features at no additional cost.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Which platform has the best AI features for contract analysis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign leads with built-in AI document chat, risk detection, clause extraction, and version comparison at no extra cost. DocuSign offers limited AI on premium tiers, Adobe Sign charges separately for AI add-ons, and PandaDoc has minimal AI capabilities for contracts.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is SpaceSign secure enough for enterprise use?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. SpaceSign provides SOC 2 Type II certification, HIPAA compliance, eIDAS compliance, end-to-end encryption, role-based access controls, and tamper-evident audit trails — matching or exceeding enterprise security standards of DocuSign and Adobe Sign.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can I migrate my contracts from DocuSign or Adobe Sign to SpaceSign?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. You can upload existing PDF documents to SpaceSign for signing and AI-assisted analysis. SpaceSign supports easy data export and import, and the migration team can assist with large-volume transfers from DocuSign, Adobe Sign, or PandaDoc.',
+              },
+            },
+          ],
+        })}
+      </Script>
+
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900">E-Signature Platform Comparison FAQ</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Common questions about how SpaceSign compares to leading e-signature platforms.
+            </p>
+          </div>
+          <div className="space-y-8">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">How does SpaceSign compare to DocuSign?</h3>
+              <p className="text-gray-600">SpaceSign offers AI-powered contract analysis alongside electronic signatures, while DocuSign focuses primarily on e-signatures. SpaceSign provides document chat, risk detection, clause extraction, and intelligent insights at a lower price point with self-hosting options.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">How does SpaceSign compare to Adobe Sign?</h3>
+              <p className="text-gray-600">SpaceSign combines e-signatures with AI document intelligence, while Adobe Sign is primarily a PDF-based e-signature tool. SpaceSign offers 45-60% cost savings, AI contract analysis, and a self-hostable platform with no vendor lock-in.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">How does SpaceSign compare to PandaDoc?</h3>
+              <p className="text-gray-600">SpaceSign provides deeper AI-powered contract analysis with 95%+ accuracy on clause extraction, risk detection, and document chat. PandaDoc focuses on document generation and templates. SpaceSign offers significant cost savings and self-hosting capabilities.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Which e-signature platform is most affordable?</h3>
+              <p className="text-gray-600">SpaceSign is the most affordable option among the major e-signature platforms, offering cost savings of 45-75% compared to DocuSign, Adobe Sign, and PandaDoc depending on the plan tier. SpaceSign also includes AI features at no additional cost.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Which platform has the best AI features for contract analysis?</h3>
+              <p className="text-gray-600">SpaceSign leads with built-in AI document chat, risk detection, clause extraction, and version comparison at no extra cost. DocuSign offers limited AI on premium tiers, Adobe Sign charges separately for AI add-ons, and PandaDoc has minimal AI capabilities for contracts.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Is SpaceSign secure enough for enterprise use?</h3>
+              <p className="text-gray-600">Yes. SpaceSign provides SOC 2 Type II certification, HIPAA compliance, eIDAS compliance, end-to-end encryption, role-based access controls, and tamper-evident audit trails — matching or exceeding enterprise security standards of DocuSign and Adobe Sign.</p>
+            </div>
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Can I migrate my contracts from DocuSign or Adobe Sign to SpaceSign?</h3>
+              <p className="text-gray-600">Yes. You can upload existing PDF documents to SpaceSign for signing and AI-assisted analysis. SpaceSign supports easy data export and import, and the migration team can assist with large-volume transfers from DocuSign, Adobe Sign, or PandaDoc.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
 

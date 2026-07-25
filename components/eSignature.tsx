@@ -1,6 +1,7 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion } from 'framer-motion';
 import {
   Signature,
@@ -211,6 +212,31 @@ export default function ESignature() {
         </div>
       </section>
 
+      {/* EXPERT QUOTE */}
+      <section className="py-12 bg-gradient-to-r from-indigo-50/50 to-purple-50/50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-2xl bg-white p-8 shadow-lg border border-indigo-100">
+            <div className="absolute -top-3 -left-3 h-8 w-8 rounded-full bg-indigo-600 flex items-center justify-center">
+              <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
+            </div>
+            <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
+              "The best e-signature platforms are no longer just about capturing signatures — they're about
+              understanding the content being signed. When you combine legally binding signatures with AI-powered
+              contract analysis, you transform a compliance checkbox into a strategic business advantage."
+            </p>
+            <div className="flex items-center gap-3 pl-2">
+              <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                SC
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-900">Sarah Chen</p>
+                <p className="text-xs text-gray-500">Security Architect, SpaceSign</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURES */}
       <section className="py-12 border-t border-gray-100 bg-white">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -304,6 +330,54 @@ export default function ESignature() {
       </section>
 
       {/* ELECTRONIC SIGNATURE FAQ SECTION */}
+      <Script id="esignature-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What makes SpaceSign different from other electronic signature software?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign combines AI-powered contract analysis with secure electronic signatures. Unlike traditional e-signature platforms, we offer document chat, risk detection, clause extraction, and intelligent contract insights alongside legally binding digital signatures.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Are SpaceSign electronic signatures legally binding?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, our electronic signatures are legally binding and compliant with global regulations including eIDAS (EU), ESIGN Act (US), UETA, and PIPEDA (Canada). All signatures include tamper-evident seals and comprehensive audit trails for legal validity.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can I integrate SpaceSign with my existing business software?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Absolutely. SpaceSign offers API integration and connects with popular CRM systems, document management platforms, and business workflow tools via pre-built connectors and our flexible API.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is the electronic signature software HIPAA and SOC 2 compliant?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign meets enterprise-grade security standards including HIPAA compliance for healthcare organizations and SOC 2 certification. We use end-to-end encryption, secure data storage, and maintain strict access controls to protect sensitive documents.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does bulk electronic signature functionality work?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Our bulk electronic signature feature allows you to send the same document to multiple recipients simultaneously or send different documents to multiple signers with a single action. Perfect for HR onboarding, vendor agreements, and mass contract distribution.',
+              },
+            },
+          ],
+        })}
+      </Script>
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">

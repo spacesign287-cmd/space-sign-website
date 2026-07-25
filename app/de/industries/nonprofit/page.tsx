@@ -11,7 +11,7 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/industries/nonprofit',
         },
     },
-    title: 'Non-Profit | Space Sign',
+    title: 'Non-Profit',
     description: 'E-Signatur-Lösungen für gemeinnützige Organisationen. Spendervereinbarungen, Freiwilligenformulare und Zuschussanträge optimieren.',
 };
 

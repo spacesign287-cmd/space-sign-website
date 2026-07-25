@@ -11,7 +11,7 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/products/e-signature',
         },
     },
-    title: 'E-Signatur | Space Sign',
+    title: 'E-Signatur',
     description: 'Sichere, rechtsgültige elektronische Signaturen mit Space Sign. Dokumente von überall senden, signieren und verwalten mit KI-gestützter Automatisierung.',
 };
 
