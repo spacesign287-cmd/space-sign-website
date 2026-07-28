@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Request a Demo | Space Sign',
   description:
-    'Schedule a personalized demo of Space Sign to see our e-signature platform in action. See how we can streamline your document workflows.',
+    'Book a personalized Space Sign demo and see our AI-powered e-signature platform in action. Streamline contracts, approvals, and document workflows today.',
   alternates: {
         canonical: '/request-a-demo',
         languages: {

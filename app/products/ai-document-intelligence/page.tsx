@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
-  description: 'Upload any document and let PACE AI extract metadata, analyze clauses, chat with your contracts, and compare versions with 95%+ accuracy. See document differences, obligations, and risks instantly.',
+  description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — 95%+ accuracy. See differences and risks instantly. Try free.',
   keywords: 'ai document analysis, document chat, metadata extraction, ai document comparison, contract intelligence, document ai, pace ai, clause extraction, document insights',
   alternates: {
         canonical: '/products/ai-document-intelligence',
@@ -52,6 +52,70 @@ export default function AIDocumentIntelligencePage() {
             'Risk detection',
             'Metadata extraction',
             '95%+ accuracy',
+          ],
+        })}
+      </Script>
+      <Script id="ai-document-intelligence-faq" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is AI document intelligence?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'AI document intelligence uses artificial intelligence to automatically analyze, extract, and interpret information from documents. SpaceSign AI Document Intelligence powered by PACE AI can extract metadata, identify clauses, compare document versions, detect risks, and let you chat with your documents to find information instantly.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How accurate is SpaceSign AI document analysis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign AI document analysis achieves 95%+ accuracy for metadata extraction and clause detection. The PACE AI engine continuously improves through machine learning, and accuracy varies by document type and complexity. Complex legal contracts may have slightly lower accuracy than standardized forms.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What types of documents can I upload for AI analysis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'You can upload PDF, Word (DOCX), and image-based documents including contracts, agreements, NDAs, lease agreements, purchase orders, service agreements, and more. The system supports both scanned documents and native digital files.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can I chat with my documents?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign AI Document Intelligence includes a document chat feature that lets you ask natural language questions about your document content. Simply upload a document and start asking questions like "What is the termination clause?" or "When does this contract expire?"',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does clause extraction work?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Clause extraction uses AI to automatically identify and categorize clauses within your documents, such as termination, confidentiality, indemnification, and governing law clauses. The system highlights each clause, provides a plain-language summary, and flags potential risks or unusual wording.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does AI document comparison work?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'AI document comparison analyzes two versions of a document side-by-side and automatically highlights additions, deletions, and modifications. It goes beyond simple redlining by identifying semantic changes, such as altered dates, updated terms, and modified obligations.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is my document data secure during AI analysis?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign employs SOC 2 compliant security practices with end-to-end encryption for all documents uploaded for AI analysis. Documents are processed in isolated environments, and you maintain full control over data retention and deletion.',
+              },
+            },
           ],
         })}
       </Script>

@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Legal eSignature & AI Contract Management',
   description:
-    'Elevate legal practice with AI-powered agreements. Automate document drafting, review, and client collaboration for efficient legal operations.',
+    'Elevate legal practice with AI-powered agreement management. Automate document drafting, review, and client collaboration for efficient legal operations.',
   alternates: {
         canonical: '/industries/legal',
         languages: {

@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "postbuild": "next-sitemap && node scripts/ping-indexnow.js"
+    "postbuild": "next-sitemap && node scripts"
   },
   "dependencies": {
     "@apollo/client": "^4.0.9",

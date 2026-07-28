@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'About Us',
-    description: 'Learn more about Space Sign, our mission, values, and the team dedicated to providing top-notch e-signature solutions.',
+    description: 'Learn about Space Sign and our mission in AI e-signature and contract management. Meet the team building intelligent document workflows for every industry.',
     alternates: {
         canonical: '/aboutus',
         languages: {

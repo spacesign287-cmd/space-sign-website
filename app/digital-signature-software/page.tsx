@@ -4,7 +4,7 @@ import DigitalSignatureSoftware from '@/components/DigitalSignatureSoftware';
 
 export const metadata: Metadata = {
   title: 'Best Digital Signature Software 2026 | AI-Powered',
-  description: 'Award-winning digital signature software with AI contract analysis. Sign legally, detect risks, integrate 500+ apps. Free trial available for businesses of all sizes.',
+  description: 'Award-winning digital signature software with AI contract analysis. Sign legally, detect risks, integrate 500+ apps. Free trial for businesses of all sizes.',
   keywords: [
     // Primary keyword target
     'digital signature software',
