@@ -103,10 +103,6 @@ export default function Construction() {
                 </span>{' '}
                  for Construction | SpaceSign
               </h1>
-
-              <p className="text-base text-gray-600 leading-relaxed max-w-xl mb-3">
-                AI-powered contract management for construction digitizes how architecture, engineering, and construction teams create, review, approve, and sign project documents. It replaces paper-based change orders, submittals, and contracts with automated workflows that reduce delays, prevent document errors, and ensure compliance from bid to closeout.
-              </p>
               <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">
                 SPACESIGN digitizes contracts, speeds approvals, and ensures compliance across
                 architecture, engineering, and construction workflows—from bid to project closeout.

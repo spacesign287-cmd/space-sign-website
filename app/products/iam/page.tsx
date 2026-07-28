@@ -26,7 +26,7 @@ export default function IamPage() {
           name: 'SpaceSign Intelligent Agreement Management',
           applicationCategory: 'BusinessApplication',
           operatingSystem: 'Web-based',
-          description: 'AI-powered agreement management platform combining contract lifecycle management, automated workflows, intelligent review, and governance for the full contract lifecycle.',
+          description: 'AI-powered agreement management combining contract lifecycle management, automated workflows, intelligent review, and governance — all in one platform.',
           offers: {
             '@type': 'Offer',
             price: '0',
@@ -49,6 +49,70 @@ export default function IamPage() {
             'Risk detection',
             'Renewal management',
             'Audit trails',
+          ],
+        })}
+      </Script>
+      <Script id="iam-faq" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is Intelligent Agreement Management (IAM)?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Intelligent Agreement Management (IAM) is a comprehensive contract lifecycle management platform that combines AI-powered contract review, automated workflows, clause extraction, risk detection, renewal management, and governance — all in one unified system. SpaceSign IAM helps businesses create, negotiate, approve, sign, and manage agreements more efficiently.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does AI automate contract review in IAM?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign IAM uses AI to automatically review contracts against predefined playbooks and policies. It identifies risky clauses, deviations from standard terms, missing provisions, and compliance issues. The AI provides plain-language recommendations and suggested redlines, reducing review time from hours to minutes.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can I manage contract renewals and expirations?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign IAM includes automated renewal management with configurable alerts and notifications. You can set reminders days or months before contract expiration, automate renewal approvals, and track all renewal activities from a centralized dashboard.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does clause extraction benefit my business?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Clause extraction automatically identifies and categorizes key contract provisions such as termination, confidentiality, indemnification, auto-renewal, and force majeure. This enables instant visibility into obligations across your entire contract portfolio, supports compliance audits, and helps negotiate better terms.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What types of agreements can I manage with IAM?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'SpaceSign IAM supports all common agreement types including vendor contracts, customer agreements, NDAs, employment contracts, lease agreements, SaaS subscriptions, partnership agreements, service level agreements, and procurement contracts.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Does IAM integrate with existing business tools?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign IAM offers API-based integrations with popular CRM, ERP, and productivity platforms including Salesforce, HubSpot, and Slack. You can trigger contract workflows directly from your existing tools and sync agreement data across your tech stack.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is there a free trial for Intelligent Agreement Management?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, SpaceSign offers a free trial of the IAM platform so you can experience AI-powered contract management firsthand. The free tier includes document upload, AI contract review, clause extraction, and basic workflow automation.',
+              },
+            },
           ],
         })}
       </Script>

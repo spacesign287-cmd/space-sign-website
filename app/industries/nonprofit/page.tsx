@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Nonprofit eSignature & Document Signing',
   description:
-    'Amplify nonprofit impact with AI-powered contracts. Streamline grants, partnerships, and operations for greater social good.',
+    'Amplify nonprofit impact with AI-powered contract management. Streamline grants, partnerships, and volunteer agreements for greater social good. Try it free.',
   alternates: {
         canonical: '/industries/nonprofit',
         languages: {

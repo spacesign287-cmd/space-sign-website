@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Online Notary Services & Remote Digital Notarization',
-  description: 'Secure online notary services with AI-powered document analysis. Get documents notarized remotely 24/7 with RON-compliant electronic notarization. Licensed notaries available instantly.',
+  description: 'Secure online notary services with AI-powered document analysis. Notarize documents remotely 24/7 — RON-compliant, licensed notaries ready. Free trial.',
   keywords: [
     // Primary RON keywords
     'online notary services',
@@ -85,11 +85,11 @@ export const metadata: Metadata = {
 // Enhanced JSON-LD structured data for online notary services
 const structuredData = {
   '@context': 'https://schema.org',
-  '@type': ['Service', 'ProfessionalService'],
+  '@type': ['Service', 'ProfessionalService', 'LocalBusiness'],
   name: 'SpaceSign Online Notary Services',
   alternateName: 'SpaceSign Remote Online Notarization (RON)',
   description: 'AI-powered online notary services with remote digital notarization, document analysis, and 24/7 licensed notary availability.',
-  serviceType: 'Remote Online Notarization (RON)',
+  serviceType: 'Online Notarization',
   url: 'https://space-sign.ai/online-notary-services',
   image: 'https://space-sign.ai/images/spacesign-notary-hero.jpg',
   provider: {

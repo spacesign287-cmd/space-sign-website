@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Enterprise Solutions',
-  description: 'Fully customized e-signature and document management solutions for large organizations with complex compliance needs. Dedicated support, advanced integrations, and enterprise-grade security.',
+  description: 'Enterprise e-signature solution with AI contract analysis, custom integrations, dedicated support, and SOC 2 compliance. Built for organizations with complex document workflows.',
   alternates: {
         canonical: '/enterprise',
         languages: {

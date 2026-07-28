@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Official Social Media Platforms & Channels',
-    description: 'Find all official Space Sign handles, communities, and confirmed public listings in one place.',
+    description: 'Find official Space Sign social media handles, community channels, and verified public listings. Follow us on LinkedIn, Twitter, YouTube, and more today.',
     alternates: {
         canonical: '/social-media-platforms',
         languages: {

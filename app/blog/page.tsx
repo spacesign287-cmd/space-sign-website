@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Blog | Space Sign - E-Signature Insights & Best Practices',
-    description: 'Explore the latest insights on digital signatures, document automation, compliance, and how AI is transforming agreement workflows. Tips, guides, and industry news.',
+    description: 'Explore expert insights on e-signatures, AI contract analysis, document automation, and compliance. Tips, guides, and industry news to transform your agreement workflows.',
     keywords: [
         'e-signature blog',
         'digital signature tips',

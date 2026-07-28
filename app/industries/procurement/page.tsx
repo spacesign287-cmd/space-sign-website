@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Procurement eSignature & AI Contract Management',
   description:
-    'Transform procurement processes with intelligent contracts. Automate sourcing, vendor management, and compliance for cost-effective operations.',
+    'Transform procurement with AI-powered contract management. Automate sourcing, vendor negotiations, and compliance for cost-effective operations. Try it free.',
   alternates: {
         canonical: '/industries/procurement',
         languages: {

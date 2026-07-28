@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'eSignature and PDF Signing Tool | SpaceSign',
-  description: 'Create digital signatures online with our handwritten signature generator. Draw signatures, sign PDFs online securely. Legal e-signature solutions for businesses.',
+  description: 'Create digital signatures online with our handwritten signature generator. Draw and sign PDFs securely. Legal e-signature solutions for every business.',
   keywords: 'handwritten signature generator, draw signature, sign pdf online, electronic signature, digital signature maker',
   alternates: {
         canonical: '/products/e-signature',

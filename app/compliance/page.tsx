@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "Compliance at Space Sign â€” Trust Center",
-  description: "Learn about e-signature legality (ESIGN, UETA, eIDAS), healthcare compliance (HIPAA), and certifications at Space Sign.",
+  description: "Stay compliant with Space Sign — ESIGN, UETA, eIDAS, and HIPAA compliant e-signatures. Legally binding digital agreements trusted by businesses worldwide.",
   keywords: "compliance, e-signature legality, HIPAA, GDPR, SOC 2, ISO 27001",
   openGraph: {
     title: "Compliance at Space Sign â€” Trust Center",

@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Careers',
-    description: 'Join the Space Sign team and help shape the future of digital document solutions. Explore our current job openings and career opportunities.',
+    description: 'Join Space Sign to build the future of AI-powered e-signature and contract management. Explore open roles in engineering, product, design, and marketing.',
     alternates: {
         canonical: '/careers',
         languages: {

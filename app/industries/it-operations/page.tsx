@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'IT Operations eSignature & AI Contract Management',
   description:
-    'Revolutionize IT operations with AI-driven contracts. Automate vendor management, compliance, and service agreements for seamless IT workflows.',
+    'Revolutionize IT operations with AI-driven contracts. Automate vendor agreements, compliance, and service workflows for seamless IT operations. Try free.',
   alternates: {
         canonical: '/industries/it-operations',
         languages: {

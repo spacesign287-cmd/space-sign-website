@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Electronic Signature Software with AI Contract Analysis',
-  description: 'Leading electronic signature software with AI-powered contract intelligence. Secure, legally binding e-signatures with document chat, risk detection & clause analysis. Free trial available.',
+  description: 'Leading electronic signature software with AI contract intelligence. Secure, legally binding e-signatures with document chat and risk detection. Try free.',
   keywords: [
     // Primary e-signature keywords
     'electronic signature software',
