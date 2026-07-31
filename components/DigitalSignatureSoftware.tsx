@@ -46,7 +46,8 @@ const DigitalSignatureTool = () => {
             value={signatureText}
             onChange={(e) => setSignatureText(e.target.value)}
             placeholder="Enter your full name"
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent"
+            autoComplete="name"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg text-base focus:ring-2 focus:ring-purple-600 focus:border-transparent"
           />
 
           <label className="block text-sm font-medium text-gray-700 mb-2 mt-4">Email (Optional)</label>
@@ -55,7 +56,8 @@ const DigitalSignatureTool = () => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="your@email.com"
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent"
+            autoComplete="email"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg text-base focus:ring-2 focus:ring-purple-600 focus:border-transparent"
           />
         </div>
 

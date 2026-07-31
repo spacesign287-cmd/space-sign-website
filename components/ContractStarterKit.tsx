@@ -196,9 +196,10 @@ export default function ContractStarterKit(): React.JSX.Element {
                     required
                     disabled={loading}
                     placeholder="Enter your name"
+                    autoComplete="name"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-250 dark:border-gray-850 bg-white dark:bg-gray-950 focus:outline-none focus:ring-2 focus:ring-purple-200 focus:border-purple-600 text-sm transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-250 dark:border-gray-850 bg-white dark:bg-gray-950 focus:outline-none focus:ring-2 focus:ring-purple-200 focus:border-purple-600 text-base transition-all"
                   />
                 </div>
               </div>
@@ -216,9 +217,10 @@ export default function ContractStarterKit(): React.JSX.Element {
                     required
                     disabled={loading}
                     placeholder="Enter your email"
+                    autoComplete="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-250 dark:border-gray-855 bg-white dark:bg-gray-950 focus:outline-none focus:ring-2 focus:ring-purple-200 focus:border-purple-600 text-sm transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-250 dark:border-gray-855 bg-white dark:bg-gray-950 focus:outline-none focus:ring-2 focus:ring-purple-200 focus:border-purple-600 text-base transition-all"
                   />
                 </div>
               </div>

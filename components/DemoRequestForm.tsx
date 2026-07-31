@@ -202,11 +202,12 @@ export default function DemoRequest() {
                         type="text"
                         name="firstName"
                         id="firstName"
+                        autoComplete="given-name"
                         value={formData.firstName}
                         onChange={handleChange}
                         className={`block w-full rounded-lg border-2 ${
                           errors.firstName ? 'border-red-500' : 'border-gray-200'
-                        } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
+                        } bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
                         placeholder="John"
                       />
                       {errors.firstName && (
@@ -224,11 +225,12 @@ export default function DemoRequest() {
                         type="text"
                         name="lastName"
                         id="lastName"
+                        autoComplete="family-name"
                         value={formData.lastName}
                         onChange={handleChange}
                         className={`block w-full rounded-lg border-2 ${
                           errors.lastName ? 'border-red-500' : 'border-gray-200'
-                        } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
+                        } bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
                         placeholder="Doe"
                       />
                       {errors.lastName && (
@@ -249,11 +251,12 @@ export default function DemoRequest() {
                       type="email"
                       name="email"
                       id="email"
+                      autoComplete="email"
                       value={formData.email}
                       onChange={handleChange}
                       className={`block w-full rounded-lg border-2 ${
                         errors.email ? 'border-red-500' : 'border-gray-200'
-                      } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
+                      } bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
                       placeholder="john.doe@company.com"
                     />
                     {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
@@ -271,12 +274,13 @@ export default function DemoRequest() {
                       type="tel"
                       name="phoneNumber"
                       id="phoneNumber"
+                      autoComplete="tel"
                       value={formData.phoneNumber}
                       onChange={handleChange}
                       placeholder="+1 234 567 8900"
                       className={`block w-full rounded-lg border-2 ${
                         errors.phoneNumber ? 'border-red-500' : 'border-gray-200'
-                      } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
+                      } bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
                     />
                     {errors.phoneNumber && (
                       <p className="mt-1 text-xs text-red-500">{errors.phoneNumber}</p>
@@ -295,11 +299,12 @@ export default function DemoRequest() {
                       type="text"
                       name="company"
                       id="company"
+                      autoComplete="organization"
                       value={formData.company}
                       onChange={handleChange}
                       className={`block w-full rounded-lg border-2 ${
                         errors.company ? 'border-red-500' : 'border-gray-200'
-                      } bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
+                      } bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200`}
                       placeholder="company name"
                     />
                     {errors.company && (
@@ -318,9 +323,10 @@ export default function DemoRequest() {
                     <select
                       id="companySize"
                       name="companySize"
+                      autoComplete="organization-size"
                       value={formData.companySize}
                       onChange={handleChange}
-                      className="block w-full rounded-lg border-2 border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200"
+                      className="block w-full rounded-lg border-2 border-gray-200 bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200"
                     >
                       <option value="">Please select</option>
                       <option value="1-10">1-10 employees</option>
@@ -343,10 +349,11 @@ export default function DemoRequest() {
                       id="projectDetails"
                       name="projectDetails"
                       rows={4}
+                      autoComplete="off"
                       value={formData.projectDetails}
                       onChange={handleChange}
                       maxLength={500}
-                      className="block w-full rounded-lg border-2 border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200"
+                      className="block w-full rounded-lg border-2 border-gray-200 bg-gray-50 px-4 py-3 text-base text-gray-900 transition-colors focus:border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-200"
                       placeholder="What documents do you need to sign? How many signers? Any specific requirements?"
                     />
                     <p className="mt-1 text-right text-xs text-gray-500">

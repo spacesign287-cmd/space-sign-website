@@ -794,6 +794,7 @@ export default function BlogListing() {
                 <input
                   type="text"
                   placeholder="Search articles, topics, or tags..."
+                  aria-label="Search articles"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-12 pr-4 py-4 rounded-2xl bg-white/95 backdrop-blur-sm text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-4 focus:ring-purple-500/30 shadow-xl"
@@ -903,6 +904,7 @@ export default function BlogListing() {
                         <img
                           src={post.image}
                           alt={post.title}
+                          loading="lazy"
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
@@ -1073,6 +1075,7 @@ export default function BlogListing() {
             <input
               type="email"
               placeholder="Enter your email address"
+              aria-label="Email address"
               className="flex-1 px-6 py-4 rounded-full bg-white/95 text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-4 focus:ring-purple-500/30"
             />
             <button
