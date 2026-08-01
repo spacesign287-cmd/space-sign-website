@@ -52,6 +52,7 @@ const enOnlyPaths = new Set([
   '/compliance',
   '/contract-starter-kit',
   '/contract-template-library',
+  '/digital-signature-online',
   '/digital-signature-software',
   '/security',
   '/signature-readiness-checklist',

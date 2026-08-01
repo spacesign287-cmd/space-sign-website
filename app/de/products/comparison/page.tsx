@@ -11,8 +11,8 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/products/comparison',
         },
     },
-    title: 'Produktvergleich | Space Sign',
-    description: 'Vergleichen Sie Space Sign mit anderen E-Signatur- und digitalen Notarisierungslösungen. Sehen Sie, wie wir uns von der Konkurrenz abheben.',
+    title: 'Space Sign vs DocuSign & Alternativen | Günstigere E-Signatur-Lösung',
+    description: 'Vergleichen Sie Space Sign vs DocuSign, Adobe Sign und PandaDoc – Funktionen, Preise und KI-Fähigkeiten. Kostenloser Test.',
 };
 
 export default function GermanComparisonPage() {

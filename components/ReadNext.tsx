@@ -106,6 +106,13 @@ export default function ReadNext({ currentSlug, currentTags = [], currentCategor
         <p className="text-sm font-medium text-gray-700 mb-3">Explore SpaceSign</p>
         <div className="flex flex-wrap gap-3">
           <Link
+            href="/digital-signature-online"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-purple-200 text-purple-700 hover:bg-purple-50 transition-colors text-sm font-medium"
+          >
+            Digital Signature Online
+            <ArrowRight className="h-3 w-3" />
+          </Link>
+          <Link
             href="/electronic-signature-software"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-purple-200 text-purple-700 hover:bg-purple-50 transition-colors text-sm font-medium"
           >

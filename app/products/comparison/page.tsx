@@ -4,8 +4,8 @@ import Script from 'next/script';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: '#1 Space Sign vs Docusign & Alternatives | Cheaper & Better eSignature Solutions',
-  description: 'Looking for DocuSign alternatives? Compare Space Sign vs DocuSign, Adobe Sign, and PandaDoc — features, pricing breakdown, and AI capabilities side-by-side.',
-  keywords: 'docusign pricing, docusign alternatives, docusign competitors, better than docusign, cheaper alternative to docusign',
+  description: 'Compare Space Sign vs DocuSign, Adobe Sign, and PandaDoc on features, pricing, and AI capabilities side-by-side. See why teams choose Space Sign. Free trial.',
+  keywords: 'docusign pricing, docusign alternatives, docusign competitors, better than docusign, cheaper alternative to docusign, space sign comparison, esignature comparison',
   alternates: {
         canonical: '/products/comparison',
         languages: {

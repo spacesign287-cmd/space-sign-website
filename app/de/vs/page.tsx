@@ -11,8 +11,8 @@ export const metadata = {
             'x-default': 'https://space-sign.ai/compare',
         },
     },
-    title: 'E-Signatur-Vergleich',
-    description: 'Vergleichen Sie Space Sign mit anderen E-Signatur-Plattformen. Sehen Sie, wie wir uns von DocuSign, Adobe Sign und anderen abheben.',
+    title: 'E-Signatur-Vergleich: Space Sign vs DocuSign, Adobe Sign & PandaDoc',
+    description: 'Vergleichen Sie Space Sign mit DocuSign, Adobe Sign und PandaDoc – Preise, KI-Funktionen und Sicherheit. Kostenloser Test.',
 };
 
 export default function GermanVSPage() {

@@ -815,6 +815,7 @@ export default function DigitalSignatureSoftware() {
             {[
               { title: 'SpaceSign Platform', url: '/', description: 'Learn about our AI-powered platform' },
               { title: 'Pricing Plans', url: '/pricing', description: 'Find the perfect plan for your business' },
+              { title: 'Digital Signature Online', url: '/digital-signature-online', description: 'Create digital signatures online for free' },
               { title: 'Electronic Signature Software', url: '/electronic-signature-software', description: 'Compare electronic vs digital signatures' },
               { title: 'E-Signature for Enterprise', url: '/enterprise', description: 'Enterprise-grade solutions' },
               { title: 'Healthcare Industry', url: '/industries/healthcare', description: 'HIPAA-compliant signing solutions' },
