@@ -48,7 +48,7 @@ export default function GermanFooter() {
                     {/* Logo and Description */}
                     <div className="col-span-2 md:col-span-4 lg:col-span-1">
                         <Link href="/de" className="flex items-center gap-2 mb-4">
-                            <Image src="/images/logo.jpg" alt="Space Sign" width={40} height={40} className="h-10 w-10 object-contain" />
+                            <Image src="/images/logo.jpg" alt="Space Sign" width={40} height={40} loading="lazy" className="h-10 w-10 object-contain" />
                             <span className="text-xl font-bold">SPACE-SIGN</span>
                         </Link>
                         <p className="text-gray-400 text-sm leading-relaxed mb-6">

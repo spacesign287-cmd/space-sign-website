@@ -859,6 +859,7 @@ export default function BlogListing() {
                     <img
                       src={featuredPosts[0]?.image}
                       alt={featuredPosts[0]?.title}
+                      loading="lazy"
                       className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20 z-10"></div>
@@ -966,6 +967,7 @@ export default function BlogListing() {
                       <img
                         src={post.image}
                         alt={post.title}
+                        loading="lazy"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>

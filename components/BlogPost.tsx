@@ -467,6 +467,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
             <img
               src={post.image}
               alt={post.title}
+              loading="lazy"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-purple-900/90 via-purple-800/85 to-blue-900/90"></div>

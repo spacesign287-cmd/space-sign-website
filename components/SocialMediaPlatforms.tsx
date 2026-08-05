@@ -69,7 +69,7 @@ const communityPlatforms = [
   {
     name: 'SaaSHub',
     description: 'AI Contract Analysis & Electronic Signature Platform alternative listing and comparison page.',
-    url: 'https://www.saashub.com/ai-contract-analysis-electronic-signature-platform',
+    url: 'https://www.saashub.com/spacesign-ai',
     cta: 'See Listing',
     icon: Layers
   },
@@ -79,13 +79,6 @@ const communityPlatforms = [
     url: 'https://www.f6s.com/spacesign.ai',
     cta: 'View Profile',
     icon: Briefcase
-  },
-  {
-    name: 'G2',
-    description: 'User reviews, rating verification, and customer feedback profile.',
-    url: 'https://www.g2.com/users/spacesignai',
-    cta: 'View Profile',
-    icon: Star
   },
   {
     name: 'Dev.to',
