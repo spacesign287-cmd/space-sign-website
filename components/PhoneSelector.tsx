@@ -13,7 +13,7 @@ export const officesList: OfficeData[] = [
   {
     country: 'USA',
     flag: '🇺🇸',
-    phones: ['+1 646 421 5740', '+1 979 326 9493'],
+    phones: ['+1 646 421 5740'],
     email: 'usa@pmspace.ai',
     address: '2500 MARCONI AVE, STE 101, SACRAMENTO, CA 95821 USA',
   },

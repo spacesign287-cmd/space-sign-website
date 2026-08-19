@@ -72,6 +72,8 @@ module.exports = {
       '/contract-template-library': 0.6,
       '/contract-starter-kit': 0.6,
       '/signature-readiness-checklist': 0.6,
+      '/tools': 0.7,
+      '/tools/esign-roi-calculator': 0.7,
     };
 
     // Read blog lastModified dates to set accurate lastmod for blog posts

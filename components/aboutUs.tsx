@@ -31,6 +31,34 @@ export default function AboutUs() {
           </div>
         </header>
 
+        {/* Founder & Team */}
+        <div className="grid gap-8 md:grid-cols-2">
+          <div className="group relative overflow-hidden rounded-3xl border border-[#4A4F80]/25 bg-white/70 backdrop-blur-xl p-8 shadow-sm transition hover:shadow-md">
+            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-[radial-gradient(circle_at_30%_30%,rgba(110,114,184,0.25),transparent_70%)] transition-opacity" />
+            <div className="relative flex flex-col items-center text-center space-y-4">
+              <div className="relative w-64 h-64 overflow-hidden rounded-2xl border-2 border-[#4A4F80]/30 shadow-lg">
+                <Image src="/images/founder.png" alt="Founder" fill className="object-cover" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-gray-900">Our Founders</h3>
+                <p className="mt-2 text-sm text-gray-600">Visionary leader driving innovation in digital signing solutions. With a passion for simplifying complex workflows, our founder leads the mission to make secure document signing accessible to organizations of all sizes.</p>
+              </div>
+            </div>
+          </div>
+          <div className="group relative overflow-hidden rounded-3xl border border-[#4A4F80]/25 bg-white/70 backdrop-blur-xl p-8 shadow-sm transition hover:shadow-md">
+            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-[radial-gradient(circle_at_30%_30%,rgba(110,114,184,0.25),transparent_70%)] transition-opacity" />
+            <div className="relative flex flex-col items-center text-center space-y-4">
+              <div className="relative w-64 h-64 overflow-hidden rounded-2xl border-2 border-[#4A4F80]/30 shadow-lg">
+                <Image src="/images/Employee.png" alt="Our Team" fill className="object-cover" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-gray-900">Our Team</h3>
+                <p className="mt-2 text-sm text-gray-600">A dedicated team of engineers, designers, and product specialists committed to building the future of digital workflows. Together, we work to deliver reliable, secure, and innovative signing solutions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Mission & Vision */}
         <div className="grid gap-8 md:grid-cols-2">
           <GlassCard title="Our mission">

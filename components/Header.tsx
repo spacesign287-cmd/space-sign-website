@@ -68,7 +68,7 @@ export default function Header() {
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const [activeProductCategory, setActiveProductCategory] = useState<string>('Platform');
-  const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
+  const SIGN_IN_PATH = '/login';
   const PRICING_PATH = '/pricing';
   const BOOK_DEMO_PATH = '/request-a-demo';
 
@@ -144,7 +144,7 @@ export default function Header() {
   };
 
   const renderButton = (href: string, text: string, isPrimary = true, isExternal = false) => {
-    // Create meaningful aria-label based on button text
+      // Create meaningful aria-label based on button text
     const ariaLabels: { [key: string]: string } = {
       'Pricing': 'View SpaceSign pricing plans',
       'Sign In': 'Sign in to SpaceSign platform',
@@ -433,12 +433,23 @@ export default function Header() {
                   </Link>
                 </div>
 
+                {/* Tool Link */}
+                <div>
+                  <Link
+                    href="/tools"
+                    className="group flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
+                  >
+                    Tool
+                    <span className="absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 w-0 group-hover:w-full" />
+                  </Link>
+                </div>
+
                 {/* Phone Selector */}
                 <PhoneSelector locale="en" />
 
                 <div className="ml-2 flex items-center gap-3">
                   {renderButton(PRICING_PATH, 'Pricing', true, false)}
-                  {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
+                  {renderButton(SIGN_IN_PATH, 'Sign In', true, false)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
                 </div>
               </div>
@@ -550,6 +561,17 @@ export default function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Blog
+                </Link>
+              </div>
+
+              {/* Tools Link */}
+              <div className="border-b border-white/10 pb-4">
+                <Link
+                  href="/tools"
+                  className="flex items-center gap-2 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Tool
                 </Link>
               </div>
 

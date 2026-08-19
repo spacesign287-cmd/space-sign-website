@@ -1,0 +1,28 @@
+import type { Metadata } from 'next';
+import EnglishWrapper from '@/components/EnglishWrapper';
+import ESignatureROICalculator from '@/components/ESignatureROICalculator';
+
+export const metadata: Metadata = {
+  title: 'E-Signature ROI Calculator | SpaceSign',
+  description:
+    'Calculate your annual cost savings, time recovered, and ROI from switching to digital signatures. Download a PDF report for stakeholder buy-in.',
+  keywords: [
+    'e-signature ROI calculator',
+    'digital signature cost savings',
+    'document signing ROI',
+    'electronic signature savings calculator',
+  ],
+  alternates: {
+    canonical: 'https://space-sign.ai/tools/esign-roi-calculator',
+  },
+};
+
+export default function ESignatureROICalculatorPage() {
+  return (
+    <EnglishWrapper>
+      <main className="min-h-screen grid-pattern-bg">
+        <ESignatureROICalculator />
+      </main>
+    </EnglishWrapper>
+  );
+}

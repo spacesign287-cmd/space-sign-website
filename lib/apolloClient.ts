@@ -1,14 +1,32 @@
-// lib/apolloClient.ts
-import { ApolloClient, InMemoryCache, HttpLink } from "@apollo/client";
+import { ApolloClient, InMemoryCache, HttpLink, ApolloLink } from "@apollo/client";
 
-
-const link = new HttpLink({
+const httpLink = new HttpLink({
   uri: process.env.NEXT_PUBLIC_GRAPHQL_ENDPOINT || "http://localhost:4200/graphql",
 });
 
-// Create the Apollo Client instance
+const authLink = new ApolloLink((operation, forward) => {
+  let token: string | null = null;
+  try {
+    const stored = localStorage.getItem("spacesign_auth");
+    if (stored) {
+      const data = JSON.parse(stored);
+      token = data.token;
+    }
+  } catch {
+    // ignore
+  }
+
+  operation.setContext({
+    headers: {
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+  });
+
+  return forward(operation);
+});
+
 const client = new ApolloClient({
-  link: link,
+  link: authLink.concat(httpLink),
   cache: new InMemoryCache(),
 });
 
