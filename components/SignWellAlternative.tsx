@@ -115,11 +115,11 @@ export default function SignWellAlternative() {
           <TrendingDown className="h-4 w-4 text-purple-600 dark:text-purple-400" />
           <span className="text-sm font-semibold text-purple-800 dark:text-purple-300">SignWell Alternative</span>
         </div>
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-6">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-black tracking-tight mb-6">
           Looking for a{' '}
           <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">SignWell Alternative</span>?
         </h1>
-        <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8 max-w-3xl mx-auto">
+        <p className="text-xl text-gray-700 dark:text-gray-200 leading-relaxed mb-8 max-w-3xl mx-auto">
           Get AI-powered contract intelligence that SignWell doesn&apos;t offer. Better compliance, lower pricing, and no per-envelope fees.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -152,7 +152,7 @@ export default function SignWellAlternative() {
       {/* WHY SWITCH */}
       <div id="why-switch" className="mb-24">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             Why Teams Switch from SignWell to SpaceSign
           </h2>
         </div>
@@ -164,7 +164,7 @@ export default function SignWellAlternative() {
                 <r.icon className="h-5 w-5 text-white" />
               </div>
               <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">{r.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{r.description}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{r.description}</p>
             </motion.div>
           ))}
         </div>
@@ -173,7 +173,7 @@ export default function SignWellAlternative() {
       {/* FEATURE COMPARISON */}
       <div className="mb-24">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             Feature Comparison: SpaceSign vs SignWell
           </h2>
         </div>
@@ -223,8 +223,8 @@ export default function SignWellAlternative() {
       {/* PRICING COMPARISON */}
       <div className="mb-24 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md rounded-2xl border border-gray-200/60 dark:border-gray-800/80 shadow-md overflow-hidden">
         <div className="p-6 sm:p-8 border-b border-gray-100 dark:border-gray-800">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">Pricing Comparison</h2>
-          <p className="text-gray-600 dark:text-gray-400 mt-2">SpaceSign beats SignWell on every tier — with AI included.</p>
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-black">Pricing Comparison</h2>
+          <p className="text-gray-700 dark:text-gray-300 mt-2">SpaceSign beats SignWell on every tier — with AI included.</p>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[600px] border-collapse">
@@ -259,10 +259,10 @@ export default function SignWellAlternative() {
       {/* MIGRATION GUIDE */}
       <div className="mb-24" id="migration">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             How to Migrate from SignWell
           </h2>
-          <p className="text-lg text-gray-600 dark:text-gray-400 mt-2 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-700 dark:text-gray-300 mt-2 max-w-2xl mx-auto">
             Most teams complete migration in under an hour. No complex project required.
           </p>
         </div>
@@ -275,7 +275,7 @@ export default function SignWellAlternative() {
               </div>
               <span className="text-xs font-bold text-purple-600 dark:text-purple-400 bg-purple-100 dark:bg-purple-900/30 px-2.5 py-1 rounded-full">Step {s.step}</span>
               <h3 className="text-lg font-bold text-gray-900 dark:text-white mt-3 mb-2">{s.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{s.description}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{s.description}</p>
             </motion.div>
           ))}
         </div>
@@ -284,7 +284,7 @@ export default function SignWellAlternative() {
       {/* FAQ */}
       <div className="max-w-3xl mx-auto mb-20">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl font-bold text-gray-900 dark:text-black">
             Frequently Asked Questions
           </h2>
         </div>
@@ -292,7 +292,7 @@ export default function SignWellAlternative() {
           {faqs.map((faq, idx) => (
             <div key={idx} className="bg-white/80 dark:bg-gray-900/80 backdrop-blur-md rounded-2xl border border-gray-200/50 dark:border-gray-800/80 p-6">
               <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">{faq.question}</h3>
-              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">{faq.answer}</p>
+              <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">{faq.answer}</p>
             </div>
           ))}
         </div>

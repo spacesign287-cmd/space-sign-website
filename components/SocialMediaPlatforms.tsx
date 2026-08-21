@@ -81,13 +81,6 @@ const communityPlatforms = [
     icon: Briefcase
   },
   {
-    name: 'Dev.to',
-    description: 'Technical articles, developer guides, and open source integration logs.',
-    url: 'https://dev.to/spacesign',
-    cta: 'Read Articles',
-    icon: Code2
-  },
-  {
     name: 'Medium',
     description: 'Publishing profile for e-signature policy research and AI contract analysis updates.',
     url: 'https://medium.com/@space-sign',
@@ -114,6 +107,27 @@ const communityPlatforms = [
     url: 'https://gust.com/companies/space-sign',
     cta: 'View Profile',
     icon: TrendingUp
+  },
+  {
+    name: 'Hashnode',
+    description: 'Developer blog, technical articles, and community discussions on e-signature technology.',
+    url: 'https://hashnode.com/@spacesign',
+    cta: 'Follow Us',
+    icon: Globe
+  },
+  {
+    name: 'ProvenExpert',
+    description: 'Verified business profile with customer reviews, ratings, and service quality insights.',
+    url: 'https://app.provenexpert.com/space-sign/',
+    cta: 'View Profile',
+    icon: Star
+  },
+  {
+    name: 'SlideShare',
+    description: 'Presentation slides, product demos, and educational content on e-signature technology.',
+    url: 'https://www.slideshare.net/spacesign1?tab=about',
+    cta: 'View Slides',
+    icon: Compass
   }
 ];
 
@@ -152,7 +166,7 @@ export default function SocialMediaPlatforms(): React.JSX.Element {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
                 </span>
-                13 Official Links Verified
+                14 Official Links Verified
               </div>
               <div className="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-4 py-1.5 text-sm font-semibold text-gray-300">
                 More coming soon

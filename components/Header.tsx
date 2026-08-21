@@ -68,7 +68,7 @@ export default function Header() {
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const [activeProductCategory, setActiveProductCategory] = useState<string>('Platform');
-  const SIGN_IN_PATH = '/login';
+  const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
   const PRICING_PATH = '/pricing';
   const BOOK_DEMO_PATH = '/request-a-demo';
 
@@ -449,7 +449,7 @@ export default function Header() {
 
                 <div className="ml-2 flex items-center gap-3">
                   {renderButton(PRICING_PATH, 'Pricing', true, false)}
-                  {renderButton(SIGN_IN_PATH, 'Sign In', true, false)}
+                  {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
                 </div>
               </div>
@@ -586,7 +586,7 @@ export default function Header() {
               <div className="mt-6 border-t border-white/10 pt-6">
                 <div className="flex flex-col gap-4">
                   {renderButton(PRICING_PATH, 'Pricing')}
-                  {renderButton(SIGN_IN_PATH, 'Sign In')}
+                  {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
                 </div>
               </div>

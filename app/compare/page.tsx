@@ -102,19 +102,19 @@ const competitors = [
     ],
   },
   {
-    name: 'Adobe Acrobat Sign',
-    slug: 'adobe-sign',
-    bestFor: 'Teams already deeply integrated into the Adobe PDF ecosystem.',
-    pricingOverview: 'Standard plans require a 2-license minimum starting at $14.99-$16.99/user/mo, with Pro plans at $19.99-$23.99/user/mo.',
+    name: 'BoldSign',
+    slug: 'boldsign',
+    bestFor: 'Teams looking for affordable e-signatures with unlimited sends.',
+    pricingOverview: 'Free plan with unlimited sends. Paid plans start at $10/mo (annual) with additional features.',
     pros: [
-      'Seamless native integration with Adobe Acrobat PDF tools.',
-      'Robust global security and compliance certifications.',
-      'Intuitive PDF form preparation toolsets.',
+      'Unlimited document sends on free and paid plans.',
+      'Simple, intuitive interface for quick document signing.',
+      'Transparent pricing with no hidden fees.',
     ],
     cons: [
-      'Strict 2-license minimum requirements on standard team plans.',
-      'AI assistant features require a paid $4.99/mo per user add-on.',
-      '150 transaction/year cap limit per seat.',
+      'No AI contract analysis or risk detection features.',
+      'Limited self-hosting options.',
+      'Fewer advanced integrations compared to competitors.',
     ],
   },
   {
@@ -145,7 +145,7 @@ const faqs = [
     answer: 'We have not yet published quantitative accuracy benchmarks for our AI features. Evaluation is ongoing, and users should review AI-generated summaries and risk warnings before relying on them for legal or business decisions.',
   },
   {
-    question: 'Can I migrate my templates and documents from DocuSign, Adobe Sign, or PandaDoc?',
+    question: 'Can I migrate my templates and documents from DocuSign, BoldSign, or PandaDoc?',
     answer: 'You can upload your existing PDF templates and contracts directly to Space Sign. Dedicated migration tools for specific competitor platforms are not currently documented — please contact our support team for guidance on large volume migration projects.',
   },
   {
@@ -175,7 +175,7 @@ export default function CompareHubPage() {
             </h1>
 
             <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
-              Compare Space Sign with DocuSign, Adobe Acrobat Sign, and PandaDoc — pricing, AI features, and what each platform actually includes.
+              Compare Space Sign with DocuSign, BoldSign, and PandaDoc — pricing, AI features, and what each platform actually includes.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -193,6 +193,12 @@ export default function CompareHubPage() {
                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 dark:border-gray-700 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm px-8 py-4 text-lg font-semibold text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition"
               >
                 Book a Live Demo
+              </Link>
+              <Link
+                href="/alternatives"
+                className="inline-flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 dark:bg-indigo-900/30 px-8 py-4 text-lg font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition"
+              >
+                View Alternatives
               </Link>
             </div>
           </div>
@@ -523,6 +529,12 @@ export default function CompareHubPage() {
                   className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 backdrop-blur-sm px-8 py-4 text-lg font-semibold text-white hover:bg-white/20 transition"
                 >
                   Book a Demo
+                </Link>
+                <Link
+                  href="/alternatives"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 backdrop-blur-sm px-8 py-4 text-lg font-semibold text-white hover:bg-white/20 transition"
+                >
+                  View Alternatives
                 </Link>
               </div>
             </div>

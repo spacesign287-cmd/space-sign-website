@@ -192,6 +192,10 @@ export default function Comparison(): JSX.Element {
                 <Link href="/pricing" className="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-4 py-3 text-sm font-semibold text-gray-800 hover:bg-gray-50 transition">
                   View Pricing
                 </Link>
+
+                <Link href="/alternatives" className="inline-flex items-center gap-2 rounded-lg border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 transition">
+                  View Alternatives
+                </Link>
               </div>
             </motion.div>
 
@@ -559,39 +563,6 @@ export default function Comparison(): JSX.Element {
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Can I migrate my contracts from DocuSign or Adobe Sign to SpaceSign?</h3>
               <p className="text-gray-600">Yes. You can upload existing PDF documents to SpaceSign for signing and AI-assisted analysis. SpaceSign supports easy data export and import, and the migration team can assist with large-volume transfers from DocuSign, Adobe Sign, or PandaDoc.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* FINAL CTA */}
-      <section className="py-6">
-        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-sky-600 text-white p-8 shadow-2xl">
-            <div className="grid gap-6 md:grid-cols-2 items-center">
-              <div>
-                <h3 className="text-2xl font-bold">Ready to make the switch?</h3>
-                <p className="mt-2 text-white/90">Start a trial, book a demo, or speak with our team to see SpaceSign in action.</p>
-              </div>
-
-              <div className="flex items-center justify-end gap-3">
-                <Link
-                  href="https://sign.spaceaiapp.com/signin"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg bg-white/10 border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition"
-                >
-                  Start Trial
-                </Link>
-
-                <Link
-                  href="/request-a-demo"
-                  className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-indigo-600 hover:scale-[1.02] transition-transform"
-                >
-                  Book a Demo
-                </Link>
-              </div>
             </div>
           </div>
         </div>

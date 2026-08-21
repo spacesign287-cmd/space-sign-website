@@ -176,6 +176,10 @@ export default function Comparison(): JSX.Element {
                 <Link href="/de/pricing" className="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-4 py-3 text-sm font-semibold text-gray-800 hover:bg-gray-50 transition">
                   Preise anzeigen
                 </Link>
+
+                <Link href="/de/alternatives" className="inline-flex items-center gap-2 rounded-lg border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 transition">
+                  Alternativen ansehen
+                </Link>
               </div>
             </motion.div>
 

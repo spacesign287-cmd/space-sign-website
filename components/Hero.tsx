@@ -5,11 +5,21 @@ import { Search, User, ArrowRight, Shield, FileCheck, Zap } from "lucide-react";
 import Image from "next/image";
 import AskAIBlock from "./AskAIBlock";
 import VideoModal from "./VideoModal";
+import CompetitorModal, { competitors, CompetitorData } from "./CompetitorModal";
 
 export default function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [selectedCompetitor, setSelectedCompetitor] = useState<CompetitorData | null>(null);
+  const [isCompetitorModalOpen, setIsCompetitorModalOpen] = useState(false);
   const userName = "Space AI";
   const userEmail = "user@spaceai.com";
+
+  const handleCompetitorClick = (key: string) => {
+    setSelectedCompetitor(competitors[key]);
+    setIsCompetitorModalOpen(true);
+  };
+
+  const competitorKeys = ["docusign", "boldsign", "pandadoc", "dropbox", "signwell", "ironclad"];
 
   return (
     <section className="relative min-h-screen overflow-hidden">
@@ -234,6 +244,34 @@ export default function Hero() {
 
         {/* Ask AI Block */}
         <AskAIBlock />
+
+        {/* Competitor Replacement Section */}
+        <div className="mt-16 mb-8">
+          <div className="text-center mb-8">
+            <h3 className="text-xl sm:text-2xl font-bold text-gray-900">
+              The Best Replacement For{" "}
+            </h3>
+            <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
+              See why teams are switching to Space-Sign from these platforms
+            </p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            {competitorKeys.map((key) => (
+              <button
+                key={key}
+                onClick={() => handleCompetitorClick(key)}
+                className="group flex flex-col items-center justify-center p-4 sm:p-5 rounded-xl bg-white/60 backdrop-blur-sm border border-gray-200/50 hover:border-purple-400 hover:bg-white/80 hover:shadow-lg hover:shadow-purple-500/10 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-500"
+              >
+                <span className="text-sm sm:text-base font-bold text-gray-700 group-hover:text-purple-600 transition-colors text-center">
+                  {competitors[key].logo}
+                </span>
+                <span className="mt-1 text-xs text-gray-500 group-hover:text-purple-500 transition-colors">
+                  See why →
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
 
       <VideoModal
@@ -242,6 +280,12 @@ export default function Hero() {
         videoUrl="https://www.youtube.com/embed/S1GH4mJNewk"
         thumbnailUrl="https://img.youtube.com/vi/S1GH4mJNewk/hqdefault.jpg"
         title="Space Sign Product Demo"
+      />
+
+      <CompetitorModal
+        isOpen={isCompetitorModalOpen}
+        onClose={() => setIsCompetitorModalOpen(false)}
+        competitor={selectedCompetitor}
       />
     </section>
   );

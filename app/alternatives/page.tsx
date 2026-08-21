@@ -44,14 +44,6 @@ const competitors: CompetitorEntry[] = [
     threatLevel: 'CRITICAL',
   },
   {
-    name: 'Adobe Acrobat Sign',
-    slug: 'adobe-sign',
-    route: 'vs',
-    tagline: 'Adobe ecosystem integration',
-    keyDifferentiator: 'AI features included free — no $4.99/mo per-user add-on required.',
-    threatLevel: 'CRITICAL',
-  },
-  {
     name: 'BoldSign',
     slug: 'boldsign',
     route: 'alternatives',
@@ -99,14 +91,6 @@ const competitors: CompetitorEntry[] = [
     keyDifferentiator: 'AI contract intelligence with simpler setup and lower total cost.',
     threatLevel: 'MEDIUM',
   },
-  {
-    name: 'SpotDraft',
-    slug: 'spotdraft',
-    route: 'alternatives',
-    tagline: 'Contract management for legal',
-    keyDifferentiator: 'AI-powered clause extraction and risk detection at a more accessible price point.',
-    threatLevel: 'LOW',
-  },
 ];
 
 const reasonsToSwitch = [
@@ -142,12 +126,7 @@ const reasonsToSwitch = [
   },
 ];
 
-const threatColors: Record<string, string> = {
-  CRITICAL: 'bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-400',
-  HIGH: 'bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400',
-  MEDIUM: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-400',
-  LOW: 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400',
-};
+
 
 export default function AlternativesIndexPage() {
   return (
@@ -165,20 +144,17 @@ export default function AlternativesIndexPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 rounded-full bg-purple-100/80 dark:bg-purple-900/30 border border-purple-200/50 px-4 py-2 mb-6">
               <Award className="h-4 w-4 text-purple-600 dark:text-purple-400" />
-              <span className="text-sm font-semibold text-purple-800 dark:text-purple-300">2026 Alternatives Hub</span>
+              <span className="text-sm font-semibold text-black-800 dark:text-black-300">2026 Alternatives Hub</span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-black tracking-tight mb-6">
               SpaceSign as an{" "}
               <span className="bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
                 Alternative
               </span>
             </h1>
 
-            <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8 max-w-3xl mx-auto">
-              Teams switch to SpaceSign for AI-powered contract intelligence, transparent pricing, and no hidden fees.
-              Compare us side-by-side with every major e-signature and contract platform.
-            </p>
+           
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link
@@ -205,7 +181,7 @@ export default function AlternativesIndexPage() {
               <div className="text-4xl font-extrabold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-1">
                 10
               </div>
-              <div className="text-sm font-semibold text-gray-500 dark:text-gray-400">
+              <div className="text-sm font-semibold text-gray-600 dark:text-gray-300">
                 Competitors Tracked
               </div>
             </div>
@@ -213,7 +189,7 @@ export default function AlternativesIndexPage() {
               <div className="text-4xl font-extrabold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-1">
                 6
               </div>
-              <div className="text-sm font-semibold text-gray-500 dark:text-gray-400">
+              <div className="text-sm font-semibold text-gray-600 dark:text-gray-300">
                 Reasons to Switch
               </div>
             </div>
@@ -221,7 +197,7 @@ export default function AlternativesIndexPage() {
               <div className="text-4xl font-extrabold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-1">
                 $0
               </div>
-              <div className="text-sm font-semibold text-gray-500 dark:text-gray-400">
+              <div className="text-sm font-semibold text-gray-600 dark:text-gray-300">
                 Hidden Fees
               </div>
             </div>
@@ -230,10 +206,10 @@ export default function AlternativesIndexPage() {
           {/* COMPETITOR CARDS */}
           <div className="mb-24">
             <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
                 Compare SpaceSign vs Every Major Platform
               </h2>
-              <p className="text-lg text-gray-600 dark:text-gray-400 mt-2 max-w-2xl mx-auto">
+              <p className="text-lg text-gray-600 mt-2 max-w-2xl mx-auto">
                 Choose a competitor to see a detailed side-by-side comparison of pricing, features, and AI capabilities.
               </p>
             </div>
@@ -254,11 +230,9 @@ export default function AlternativesIndexPage() {
                       <h3 className="text-xl font-extrabold text-gray-900 dark:text-white">
                         {comp.name}
                       </h3>
-                      <span className={`text-xs font-bold px-2.5 py-1 rounded-full ${threatColors[comp.threatLevel]}`}>
-                        {comp.threatLevel}
-                      </span>
+                     
                     </div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">
+                    <p className="text-sm text-gray-600 dark:text-gray-300 mb-3 font-medium">
                       {comp.tagline}
                     </p>
                     <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed flex-1 mb-4">
@@ -277,10 +251,10 @@ export default function AlternativesIndexPage() {
           {/* COMMON REASONS TO SWITCH */}
           <div className="mb-24">
             <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
                 Why Teams Switch to SpaceSign
               </h2>
-              <p className="text-lg text-gray-600 dark:text-gray-400 mt-2 max-w-2xl mx-auto">
+              <p className="text-lg text-gray-700 dark:text-gray-300 mt-2 max-w-2xl mx-auto">
                 Aggregated from real user feedback and competitive analysis across all platforms.
               </p>
             </div>
@@ -300,7 +274,7 @@ export default function AlternativesIndexPage() {
                   <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">
                     {reason.title}
                   </h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
                     {reason.description}
                   </p>
                 </motion.div>
@@ -314,7 +288,7 @@ export default function AlternativesIndexPage() {
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">
                 Pricing at a Glance
               </h2>
-              <p className="text-gray-600 dark:text-gray-400 mt-2">
+              <p className="text-gray-700 dark:text-gray-300 mt-2">
                 See how SpaceSign pricing compares across tiers.
               </p>
             </div>
@@ -338,30 +312,30 @@ export default function AlternativesIndexPage() {
                   <tr className="bg-white dark:bg-gray-900">
                     <td className="px-6 py-4 font-semibold text-gray-900 dark:text-white">Free</td>
                     <td className="px-6 py-4 text-center bg-purple-50/30 dark:bg-purple-950/10 font-semibold text-emerald-700 dark:text-emerald-400">$0 (5 docs/mo)</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">Limited trial</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">7-day trial</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">7-day trial</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">Limited trial</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">7-day trial</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">7-day trial</td>
                   </tr>
                   <tr className="bg-gray-50/50 dark:bg-gray-950/20">
                     <td className="px-6 py-4 font-semibold text-gray-900 dark:text-white">Starter</td>
                     <td className="px-6 py-4 text-center bg-purple-50/30 dark:bg-purple-950/10 font-semibold text-emerald-700 dark:text-emerald-400">$7/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$10-$15/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$19/user/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$14.99/user/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$10-$15/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$19/user/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$14.99/user/mo</td>
                   </tr>
                   <tr className="bg-white dark:bg-gray-900">
                     <td className="px-6 py-4 font-semibold text-gray-900 dark:text-white">Business</td>
                     <td className="px-6 py-4 text-center bg-purple-50/30 dark:bg-purple-950/10 font-semibold text-emerald-700 dark:text-emerald-400">$15/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$25-$65/user/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$49/user/mo</td>
-                    <td className="px-6 py-4 text-center text-gray-600 dark:text-gray-400">$19.99/user/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$25-$65/user/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$49/user/mo</td>
+                    <td className="px-6 py-4 text-center text-gray-700 dark:text-gray-300">$19.99/user/mo</td>
                   </tr>
                   <tr className="bg-gray-50/50 dark:bg-gray-950/20">
                     <td className="px-6 py-4 font-semibold text-gray-900 dark:text-white">Hidden Fees</td>
                     <td className="px-6 py-4 text-center bg-purple-50/30 dark:bg-purple-950/10 font-semibold text-emerald-700 dark:text-emerald-400">None</td>
-                    <td className="px-6 py-4 text-center text-sm text-gray-600 dark:text-gray-400">Overage $3-$8/env</td>
-                    <td className="px-6 py-4 text-center text-sm text-gray-600 dark:text-gray-400">+46% monthly billing</td>
-                    <td className="px-6 py-4 text-center text-sm text-gray-600 dark:text-gray-400">AI add-on $4.99/mo</td>
+                    <td className="px-6 py-4 text-center text-sm text-gray-700 dark:text-gray-300">Overage $3-$8/env</td>
+                    <td className="px-6 py-4 text-center text-sm text-gray-700 dark:text-gray-300">+46% monthly billing</td>
+                    <td className="px-6 py-4 text-center text-sm text-gray-700 dark:text-gray-300">AI add-on $4.99/mo</td>
                   </tr>
                 </tbody>
               </table>

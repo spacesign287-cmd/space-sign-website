@@ -175,6 +175,10 @@ export default function Comparison(): JSX.Element {
                 <Link href="/chinese/pricing" className="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-4 py-3 text-sm font-semibold text-gray-800 hover:bg-gray-50 transition">
                   查看定价
                 </Link>
+
+                <Link href="/chinese/alternatives" className="inline-flex items-center gap-2 rounded-lg border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 transition">
+                  查看替代方案
+                </Link>
               </div>
             </motion.div>
 
