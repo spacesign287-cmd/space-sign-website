@@ -6,6 +6,7 @@ import Image from "next/image";
 import AskAIBlock from "./AskAIBlock";
 import VideoModal from "./VideoModal";
 import CompetitorModal, { competitors, CompetitorData } from "./CompetitorModal";
+import RotatingCompetitorName from "./RotatingCompetitorName";
 
 export default function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -248,9 +249,10 @@ export default function Hero() {
         {/* Competitor Replacement Section */}
         <div className="mt-16 mb-8">
           <div className="text-center mb-8">
-            <h3 className="text-xl sm:text-2xl font-bold text-gray-900">
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900">
               The Best Replacement For{" "}
-            </h3>
+            </h2>
+            <RotatingCompetitorName/>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
               See why teams are switching to Space-Sign from these platforms
             </p>

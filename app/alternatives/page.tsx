@@ -285,7 +285,7 @@ export default function AlternativesIndexPage() {
           {/* PRICING SNAPSHOT */}
           <div className="mb-24 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md rounded-2xl border border-gray-200/60 dark:border-gray-800/80 shadow-md overflow-hidden">
             <div className="p-6 sm:p-8 border-b border-gray-100 dark:border-gray-800">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-black">
                 Pricing at a Glance
               </h2>
               <p className="text-gray-700 dark:text-gray-300 mt-2">

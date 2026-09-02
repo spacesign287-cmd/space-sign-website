@@ -51,6 +51,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: '/pdf.worker.min.mjs',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
         source: '/:path(robots\\.txt|favicon\\.ico|sitemap\\.xml)',
         headers: [
           {

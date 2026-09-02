@@ -159,7 +159,7 @@ export default function AddoSignAlternative() {
       {/* WHY SWITCH */}
       <div id="why-switch" className="mb-24">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             Why Teams Switch from AddoSign to SpaceSign
           </h2>
           <p className="text-lg text-gray-700 dark:text-gray-300 mt-2 max-w-2xl mx-auto">
@@ -183,7 +183,7 @@ export default function AddoSignAlternative() {
       {/* FEATURE COMPARISON */}
       <div className="mb-24">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             Feature Comparison: SpaceSign vs AddoSign
           </h2>
         </div>
@@ -265,7 +265,7 @@ export default function AddoSignAlternative() {
       {/* TESTIMONIALS */}
       <div className="mb-24">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             What Teams Say After Switching
           </h2>
         </div>
@@ -295,7 +295,7 @@ export default function AddoSignAlternative() {
       {/* MIGRATION GUIDE */}
       <div className="mb-24" id="migration">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-black">
             How to Migrate from AddoSign
           </h2>
           <p className="text-lg text-gray-700 dark:text-gray-300 mt-2 max-w-2xl mx-auto">
@@ -320,7 +320,7 @@ export default function AddoSignAlternative() {
       {/* FAQ */}
       <div className="max-w-3xl mx-auto mb-20">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 dark:text-white">
+          <h2 className="text-3xl font-bold text-gray-900 dark:text-black">
             Frequently Asked Questions
           </h2>
         </div>

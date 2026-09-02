@@ -15,7 +15,6 @@ import {
   Layers,
   Briefcase,
   Star,
-  Code2,
   PenTool,
   Sparkles,
   Cpu,
@@ -35,7 +34,7 @@ const socialPlatforms = [
     name: 'X (formerly Twitter)',
     handle: '@SpaceSign77',
     description: 'Get real-time updates, security announcements, and industry news.',
-    url: 'https://x.com/SpaceSign77',
+    url: 'https://x.com/spacesignai',
     cta: 'Follow',
     icon: Twitter
   },
@@ -43,7 +42,7 @@ const socialPlatforms = [
     name: 'YouTube',
     handle: '@spacesign-u4h',
     description: 'Watch product demos, tutorials, and deep-dives into our AI features.',
-    url: 'https://www.youtube.com/@spacesign-u4h',
+    url: 'https://www.youtube.com/@spacesign0/videos',
     cta: 'Watch',
     icon: Youtube
   },
@@ -51,7 +50,7 @@ const socialPlatforms = [
     name: 'Instagram',
     handle: '@spacesign77',
     description: 'Check out behind-the-scenes content, company culture, and visually engaging tips.',
-    url: 'https://www.instagram.com/spacesign77/',
+    url: 'https://www.instagram.com/spacesign.ai/reels/',
     cta: 'Follow',
     icon: Instagram
   },

@@ -15,11 +15,11 @@ import GlobalPresence from '@/components/GlobalPresence'
 
 export const metadata: Metadata = {
   title: 'AI Contract Analysis & Electronic Signature Platform',
-  description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace. Free trial available for SMBs & enterprises.',
+  description: 'AI-powered contract analysis and electronic signature platform. Detect risk, analyze clauses, sign securely, and manage digital contracts in one workspace. Free trial for SMBs and enterprises.',
 
   openGraph: {
     title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
-    description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Detect risk, analyze clauses, and sign securely in one workspace.',
+    description: 'AI-powered contract analysis and electronic signature platform. Detect risk, analyze clauses, and sign securely in one workspace.',
     type: 'website',
     siteName: 'SpaceSign',
     images: [
@@ -27,14 +27,14 @@ export const metadata: Metadata = {
         url: '/images/spacesign-og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'SpaceSign AI Contract Analysis Platform',
+        alt: 'SpaceSign AI Contract Analysis and Electronic Signature Platform',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
-    description: 'Revolutionary AI-powered contract intelligence and digital signature platform. Free trial available.',
+    description: 'AI-powered contract analysis and electronic signature platform. Free trial available.',
     images: ['/images/spacesign-twitter-card.jpg'],
     creator: '@spacesign',
     site: '@spacesign',
