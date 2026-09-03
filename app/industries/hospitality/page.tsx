@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Hospitality eSignature & AI Document Signing',
   description:
-    "Automate guest onboarding, contracts, and compliance with SpaceSign's AI-powered eSignature solution — built for hotels, resorts, and hospitality businesses.",
+    "SpaceSign eSignature software for hotels and hospitality. Sign vendor contracts, guest agreements, and compliance documents digitally.",
   alternates: {
         canonical: '/industries/hospitality',
         languages: {

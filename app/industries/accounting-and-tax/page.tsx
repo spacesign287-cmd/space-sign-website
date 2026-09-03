@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Accounting & Tax eSignature & Document Signing',
   description:
-    'Streamline accounting and tax workflows with SpaceSign. Send, sign, and manage documents securely with AI-powered automation, analytics, and full compliance.',
+    'SpaceSign eSignature software for accounting and tax firms. Sign client engagement letters, tax returns, and compliance documents digitally.',
   alternates: {
         canonical: '/industries/accounting-and-tax',
         languages: {

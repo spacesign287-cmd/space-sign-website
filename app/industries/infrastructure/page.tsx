@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Infrastructure eSignature & Document Signing',
   description:
-    "Digitize infrastructure project workflows with SpaceSign's AI-powered eSign platform. Automate contracts, approvals, and compliance across engineering and construction projects.",
+    "SpaceSign eSignature platform for infrastructure projects. Sign engineering contracts, project approvals, and compliance docs with AI review.",
   alternates: {
         canonical: '/industries/infrastructure',
         languages: {

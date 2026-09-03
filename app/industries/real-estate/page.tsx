@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Real Estate eSignature & AI Document Signing',
   description:
-    "Automate property deals, contracts, and compliance with SpaceSign's AI-powered document signing and workflow automation platform for real estate professionals.",
+    "SpaceSign eSignature platform for real estate agents and brokerages. Sign purchase agreements, leases, and disclosures online with AI contract review.",
   alternates: {
         canonical: '/industries/real-estate',
         languages: {

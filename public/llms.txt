@@ -1,0 +1,21 @@
+# SpaceSign - AI Contract Analysis & E-Signature Platform
+
+> SpaceSign is an AI-powered platform for contract analysis, risk detection, clause extraction, and secure electronic signatures. Built for SMBs and enterprises.
+
+## Core Features
+- AI Contract Analysis: Upload documents, get instant risk assessments and clause breakdowns
+- Electronic Signatures: Legally binding digital signatures compliant with ESIGN, UETA, eIDAS
+- Document Chat AI: Ask questions about your documents in natural language
+- Clause Extraction: Automatically identify key terms, obligations, and deadlines
+- Risk Detection: AI flags non-standard clauses, missing protections, and compliance issues
+- Audit Trail: Complete tamper-proof record of all document actions
+
+## Pricing
+- Free trial available
+- Plans start at competitive rates for SMBs
+- Enterprise plans with custom integrations
+
+## Contact
+- Website: https://space-sign.ai
+- Email: info@spaceaiapp.com
+- Sales: sales@spaceaiapp.com

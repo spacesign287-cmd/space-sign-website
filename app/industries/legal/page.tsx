@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Legal eSignature & AI Contract Management',
   description:
-    'Elevate legal practice with AI-powered agreement management. Automate document drafting, review, and client collaboration for efficient legal operations.',
+    'SpaceSign eSignature platform for law firms. Sign client engagement letters, court filings, and contracts with AI-powered document review.',
   alternates: {
         canonical: '/industries/legal',
         languages: {

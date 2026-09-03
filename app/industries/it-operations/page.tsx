@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'IT Operations eSignature & AI Contract Management',
   description:
-    'Revolutionize IT operations with AI-driven contracts. Automate vendor agreements, compliance, and service workflows for seamless IT operations. Try free.',
+    'SpaceSign eSignature software for IT operations. Sign vendor agreements, SLAs, and service contracts with AI-powered document review.',
   alternates: {
         canonical: '/industries/it-operations',
         languages: {

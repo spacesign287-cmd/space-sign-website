@@ -439,7 +439,7 @@ export default function Header() {
                     href="/tools"
                     className="group flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2"
                   >
-                    Tool
+                    Tools
                     <span className="absolute bottom-0 left-0 h-0.5 bg-white/70 transition-all duration-300 w-0 group-hover:w-full" />
                   </Link>
                 </div>
@@ -571,7 +571,7 @@ export default function Header() {
                   className="flex items-center gap-2 py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer"
                   onClick={() => setIsMenuOpen(false)}
                 >
-                  Tool
+                  Tools
                 </Link>
               </div>
 

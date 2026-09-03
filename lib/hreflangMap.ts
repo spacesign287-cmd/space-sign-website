@@ -60,6 +60,7 @@ const enOnlyPaths = new Set([
   '/videos',
   '/vs/adobe-sign',
   '/vs/pandadoc',
+  '/case-studies',
 ]);
 
 registerGroup(notaryGroup);

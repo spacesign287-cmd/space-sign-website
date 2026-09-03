@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Life Sciences eSignature & AI Contract Management',
   description:
-    'Fast-track life sciences innovation with AI-driven contracts. Automate research agreements, trials, and compliance for breakthrough discoveries. Try free.',
+    'SpaceSign eSignature platform for life sciences. Sign clinical trial agreements, research contracts, and regulatory docs with AI review.',
   alternates: {
         canonical: '/industries/life-sciences',
         languages: {

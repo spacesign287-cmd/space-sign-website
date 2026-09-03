@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Procurement eSignature & AI Contract Management',
   description:
-    'Transform procurement with AI-powered contract management. Automate sourcing, vendor negotiations, and compliance for cost-effective operations. Try it free.',
+    'SpaceSign eSignature software for procurement teams. Sign vendor contracts, purchase orders, and supplier agreements with AI-powered document review.',
   alternates: {
         canonical: '/industries/procurement',
         languages: {

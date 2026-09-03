@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Nonprofit eSignature & Document Signing',
   description:
-    'Amplify nonprofit impact with AI-powered contract management. Streamline grants, partnerships, and volunteer agreements for greater social good. Try it free.',
+    'SpaceSign eSignature platform for nonprofits. Sign grant applications, partnership agreements, and volunteer contracts with AI-powered review.',
   alternates: {
         canonical: '/industries/nonprofit',
         languages: {

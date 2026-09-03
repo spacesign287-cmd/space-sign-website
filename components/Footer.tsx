@@ -125,6 +125,9 @@ export default function Footer() {
                   <Link href="/signature-readiness-checklist" className="text-sm text-white/50 transition-colors hover:text-white">
                     Signature Readiness Checklist
                   </Link>
+                  <Link href="/case-studies" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Case Studies
+                  </Link>
                   <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
                     Blog
                   </Link>

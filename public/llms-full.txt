@@ -1,0 +1,92 @@
+# SpaceSign - AI Contract Analysis & E-Signature Platform
+
+> SpaceSign is an AI-powered platform for contract analysis, risk detection, clause extraction, and secure electronic signatures. Built for SMBs and enterprises.
+
+## Platform Overview
+
+SpaceSign combines artificial intelligence with legal technology to streamline contract workflows. The platform analyzes documents for risks, extracts key clauses, and provides legally binding electronic signatures — all in one place.
+
+### Who It's For
+- Small and medium businesses (SMBs) managing vendor agreements, NDAs, and client contracts
+- Legal teams seeking faster contract review and compliance checks
+- Enterprises needing scalable e-signature solutions with audit trails
+- Startups without dedicated legal staff who need AI-assisted contract understanding
+
+## Core Features
+
+### AI Contract Analysis
+Upload any PDF or Word document and receive instant analysis. The AI identifies:
+- Unusual or non-standard clauses
+- Missing protections or ambiguous language
+- Compliance risks relative to your jurisdiction
+- Obligations, deadlines, and key terms
+
+### Electronic Signatures
+Legally binding digital signatures compliant with:
+- ESIGN Act (United States)
+- UETA (Uniform Electronic Transactions Act)
+- eIDAS (European Union)
+
+Sign documents from anywhere with identity verification and tamper-proof seals.
+
+### Document Chat AI
+Ask natural-language questions about your uploaded documents:
+- "What is the termination clause?"
+- "Are there any liability caps?"
+- "What penalties apply for late payment?"
+
+The AI responds with answers drawn directly from the document content.
+
+### Clause Extraction
+Automatically identify and categorize:
+- Payment terms and conditions
+- Confidentiality and non-disclosure obligations
+- Indemnification provisions
+- Limitation of liability clauses
+- Termination and renewal terms
+- Intellectual property assignments
+
+### Risk Detection
+The AI flags potential issues including:
+- One-sided favoritism toward the counterparty
+- Missing indemnification or liability caps
+- Non-compliant data protection language
+- Vague deliverable or timeline descriptions
+- Jurisdictional conflicts in governing law clauses
+
+### Audit Trail
+Every action on a document is recorded:
+- Upload, view, edit, sign, and download events
+- Timestamps and user identity for each action
+- Tamper-evident chain of custody
+- Exportable for legal or regulatory purposes
+
+## How It Works
+
+1. **Upload** — Drag and drop a PDF, DOCX, or image file
+2. **Analyze** — AI scans the document and generates a risk report
+3. **Review** — Ask questions, extract clauses, and explore findings
+4. **Sign** — Add legally binding electronic signatures
+5. **Track** — Monitor status with a complete audit trail
+
+## Pricing
+
+- **Free trial** — Test core features with no commitment
+- **SMB plans** — Affordable monthly and annual tiers for small teams
+- **Enterprise plans** — Custom integrations, dedicated support, and volume pricing
+
+Visit https://space-sign.ai for current pricing details.
+
+## Security & Compliance
+
+- End-to-end encryption for document storage and transmission
+- SOC 2 compliant infrastructure
+- GDPR-ready data handling practices
+- Role-based access controls for team environments
+- Automatic document retention policies
+
+## Contact
+
+- Website: https://space-sign.ai
+- Email: info@spaceaiapp.com
+- Sales: sales@spaceaiapp.com

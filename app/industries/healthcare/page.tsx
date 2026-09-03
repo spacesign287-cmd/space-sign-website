@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Healthcare eSignature & AI Document Signing',
   description:
-    "Transform patient care and healthcare operations with SpaceSign's AI-powered document automation. Digitize EHR processes, automate workflows, and ensure HIPAA compliance effortlessly.",
+    "SpaceSign HIPAA-compliant eSignature platform for healthcare. Sign patient consent forms, medical records, and insurance docs securely.",
   alternates: {
         canonical: '/industries/healthcare',
         languages: {

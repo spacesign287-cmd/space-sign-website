@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Government eSignature & Secure Document Signing',
   description:
-    "Empower governance with SpaceSign's AI-powered document signing. Automate approvals, ensure compliance, and enhance transparency across departments.",
+    "SpaceSign eSignature software for government agencies. Sign procurement contracts, inter-agency agreements, and compliance documents digitally.",
   alternates: {
         canonical: '/industries/government',
         languages: {

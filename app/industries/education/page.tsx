@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Education eSignature & AI Document Signing',
   description:
-    "Transform education with SpaceSign's AI-powered document signing. Automate data extraction, approvals, and compliance for students, staff, and administration.",
+    "SpaceSign eSignature platform for schools and universities. Sign enrollment forms, FERPA-compliant docs, and staff agreements digitally.",
   alternates: {
         canonical: '/industries/education',
         languages: {

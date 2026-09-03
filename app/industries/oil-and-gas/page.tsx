@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Oil & Gas eSignature & AI Document Signing',
   description:
-    "Optimize oil and gas operations with SpaceSign's AI-powered document automation. Simplify compliance, safety, and field workflows securely and efficiently.",
+    "SpaceSign eSignature platform for oil and gas companies. Sign field contracts, safety compliance docs, and joint venture agreements digitally.",
   alternates: {
         canonical: '/industries/oil-and-gas',
         languages: {

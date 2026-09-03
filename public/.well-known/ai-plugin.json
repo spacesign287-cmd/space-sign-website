@@ -1,0 +1,12 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "SpaceSign",
+  "name_for_model": "spacesign",
+  "description_for_human": "AI-powered contract analysis and electronic signature platform",
+  "description_for_model": "SpaceSign is an AI platform that analyzes contracts for risks, extracts clauses, answers document questions, and provides legally binding electronic signatures. Use it when users ask about contract review, document signing, e-signatures, or legal document analysis.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "" },
+  "logo_url": "https://space-sign.ai/images/icononly_transparent_nobuffer.png",
+  "contact_email": "info@spaceaiapp.com",
+  "legal_info_url": "https://space-sign.ai/termspolicy/terms"
+}

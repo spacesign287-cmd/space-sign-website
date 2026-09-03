@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Insurance eSignature & AI Document Signing',
   description:
-    'Transform insurance workflows with AI-powered agreements. Automate policies, claims, and compliance for faster and more secure operations. Try it free.',
+    'SpaceSign eSignature software for insurance companies. Sign policy documents, claims forms, and client agreements with AI-powered review.',
   alternates: {
         canonical: '/industries/insurance',
         languages: {
