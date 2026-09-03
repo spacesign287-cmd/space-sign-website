@@ -329,6 +329,54 @@ export default function ESignature() {
         </div>
       </section>
 
+      {/* DEFINITION — AI Citation Optimized */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">What Is Electronic Signature Software?</h2>
+          <div className="space-y-4 text-gray-700 leading-relaxed">
+            <p>
+              <strong>Electronic signature software is a digital tool that allows individuals and businesses to sign documents online without printing, scanning, or mailing paper.</strong> It captures a legally binding signature and attaches it to a PDF or digital document with a tamper-evident audit trail.
+            </p>
+            <p>
+              SpaceSign eSignature combines standard electronic signature functionality with <strong>AI-powered contract analysis</strong>. Signers get the same one-click experience they expect, while legal and procurement teams gain automatic clause extraction, risk detection, and document chat — features that traditional e-signature platforms either charge extra for or do not offer.
+            </p>
+            <p>
+              Electronic signatures created with SpaceSign are <strong>legally binding</strong> under the ESIGN Act (US), eIDAS (EU), UETA, and PIPEDA (Canada). Every signed document includes a tamper-evident seal, signer IP and device metadata, and a downloadable certificate of completion.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* COMPARISON TABLE — SpaceSign vs DocuSign for e-Signature */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">SpaceSign vs. DocuSign — E-Signature Comparison</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto text-center mb-8">
+            How SpaceSign's AI-powered e-signature platform compares to DocuSign on features, pricing, and AI capabilities.
+          </p>
+          <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-slate-900 text-white">
+                  <th className="px-6 py-4 text-left text-xs font-semibold uppercase tracking-wide">Feature</th>
+                  <th className="px-6 py-4 text-left text-xs font-semibold uppercase tracking-wide">SpaceSign</th>
+                  <th className="px-6 py-4 text-left text-xs font-semibold uppercase tracking-wide">DocuSign</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 bg-white">
+                <tr><td className="px-6 py-4 font-semibold text-slate-700">Starting price</td><td className="px-6 py-4 text-emerald-700 font-medium">$7/month (Individual)</td><td className="px-6 py-4 text-slate-600">$15/month (Personal)</td></tr>
+                <tr className="bg-slate-50"><td className="px-6 py-4 font-semibold text-slate-700">Unlimited sends</td><td className="px-6 py-4 text-emerald-700 font-medium">Yes, on all paid plans</td><td className="px-6 py-4 text-slate-600">Limited on lower tiers</td></tr>
+                <tr><td className="px-6 py-4 font-semibold text-slate-700">AI contract analysis</td><td className="px-6 py-4 text-emerald-700 font-medium">Included at no extra cost</td><td className="px-6 py-4 text-slate-600">Premium add-on (Insights)</td></tr>
+                <tr className="bg-slate-50"><td className="px-6 py-4 font-semibold text-slate-700">Document chat</td><td className="px-6 py-4 text-emerald-700 font-medium">Native with cited answers</td><td className="px-6 py-4 text-slate-600">Not available</td></tr>
+                <tr><td className="px-6 py-4 font-semibold text-slate-700">Clause extraction</td><td className="px-6 py-4 text-emerald-700 font-medium">95%+ accuracy, automatic</td><td className="px-6 py-4 text-slate-600">Enterprise tier only</td></tr>
+                <tr className="bg-slate-50"><td className="px-6 py-4 font-semibold text-slate-700">Self-hosting option</td><td className="px-6 py-4 text-emerald-700 font-medium">Available</td><td className="px-6 py-4 text-slate-600">Not available</td></tr>
+                <tr><td className="px-6 py-4 font-semibold text-slate-700">Compliance</td><td className="px-6 py-4 text-slate-600">SOC 2, eIDAS, ESIGN, HIPAA</td><td className="px-6 py-4 text-slate-600">SOC 2, eIDAS, ESIGN, HIPAA</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* ELECTRONIC SIGNATURE FAQ SECTION */}
       <Script id="esignature-faq-schema" type="application/ld+json" strategy="afterInteractive">
         {JSON.stringify({
