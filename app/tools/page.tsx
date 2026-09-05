@@ -5,7 +5,7 @@ import FreeToolsPage from '@/components/FreeTool';
 
 export const metadata: Metadata = {
     title: 'Free E-Signature Tools & Contract Calculators | SpaceSign',
-    description: 'Access our suite of free e-signature tools and contract calculators: contract ROI calculator, compliance checker, document security scanner, and more. Built for legal and business teams.',
+    description: 'SpaceSign free e-signature tools: contract ROI calculator, compliance checker, document security scanner, and workflow benchmark. Built for legal and business teams.',
     keywords: [
         'e-signature tools',
         'contract calculator',

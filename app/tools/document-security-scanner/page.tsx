@@ -5,7 +5,7 @@ import DocumentSecurityScanner from '@/components/DocumentSecurityScanner';
 export const metadata: Metadata = {
   title: 'Document Security Scanner | SpaceSign',
   description:
-    'Scan your documents for hidden metadata, sensitive information exposure, and security vulnerabilities. Get a detailed report with actionable recommendations.',
+    'Scan documents for hidden metadata, sensitive information exposure, and security vulnerabilities. Get a detailed report with recommendations.',
   keywords: [
     'document security scanner',
     'metadata scanner',

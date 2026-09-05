@@ -47,6 +47,19 @@ module.exports = {
       {
         userAgent: '*',
         allow: '/',
+        disallow: ['/admin/', '/api/', '/login/'],
+      },
+      {
+        userAgent: 'GPTBot',
+        allow: '/',
+      },
+      {
+        userAgent: 'ClaudeBot',
+        allow: '/',
+      },
+      {
+        userAgent: 'PerplexityBot',
+        allow: '/',
       },
     ],
   },

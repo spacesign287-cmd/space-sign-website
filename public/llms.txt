@@ -1,21 +1,69 @@
-# SpaceSign - AI Contract Analysis & E-Signature Platform
+# SpaceSign
 
-> SpaceSign is an AI-powered platform for contract analysis, risk detection, clause extraction, and secure electronic signatures. Built for SMBs and enterprises.
+SpaceSign is an AI-powered electronic signature and contract management platform. It combines secure e-signatures with AI contract analysis to help businesses sign faster, detect risk, and manage digital contracts in one workspace. Free trial available for SMBs and enterprises.
 
-## Core Features
-- AI Contract Analysis: Upload documents, get instant risk assessments and clause breakdowns
-- Electronic Signatures: Legally binding digital signatures compliant with ESIGN, UETA, eIDAS
-- Document Chat AI: Ask questions about your documents in natural language
-- Clause Extraction: Automatically identify key terms, obligations, and deadlines
-- Risk Detection: AI flags non-standard clauses, missing protections, and compliance issues
-- Audit Trail: Complete tamper-proof record of all document actions
+## Products
+
+- [E-Signature Software](https://space-sign.ai/electronic-signature-software) - Secure electronic signatures with legal compliance
+- [Online Notary Services](https://space-sign.ai/online-notary-services) - Remote online notarization
+- [AI Contract Analysis](https://space-sign.ai/ai-contract-analysis) - AI-powered clause detection and risk analysis
+- [AI Document Review](https://space-sign.ai/ai-document-review) - Automated document review and extraction
+- [AI Trust](https://space-sign.ai/ai-trust) - AI governance and transparency framework
+- [AI Systems Reference](https://space-sign.ai/ai-systems-reference) - Technical reference for AI capabilities
+
+## Features
+
+- [Audit Trail Explained](https://space-sign.ai/audit-trail-explained) - How audit trails ensure document integrity
+- [Create Digital Signature](https://space-sign.ai/create-digital-signature) - Guide to creating legally binding digital signatures
+- [Digital Signature Online](https://space-sign.ai/digital-signature-online) - Online digital signature workflow
+- [eSign PDF](https://space-sign.ai/esign-pdf) - Sign PDF documents electronically
+- [PDF Sign](https://space-sign.ai/pdf-sign) - Sign PDFs directly in-browser
+- [Contract Starter Kit](https://space-sign.ai/contract-starter-kit) - Free contract templates and checklist
+- [Contract Template Library](https://space-sign.ai/contract-template-library) - Pre-built contract templates
+- [Signature Readiness Checklist](https://space-sign.ai/signature-readiness-checklist) - Check if your business is ready for e-signatures
 
 ## Pricing
-- Free trial available
-- Plans start at competitive rates for SMBs
-- Enterprise plans with custom integrations
 
-## Contact
-- Website: https://space-sign.ai
-- Email: info@spaceaiapp.com
-- Sales: sales@spaceaiapp.com
+- [Pricing](https://space-sign.ai/pricing) - Plans for individuals, teams, and enterprises
+- [Enterprise](https://space-sign.ai/enterprise) - Custom solutions for large organizations
+- [Request a Demo](https://space-sign.ai/request-a-demo) - Schedule a live demo
+
+## Resources
+
+- [Blog](https://space-sign.ai/blog) - Articles on e-signatures, AI contracts, and compliance
+- [Case Studies](https://space-sign.ai/case-studies) - Customer success stories
+- [Videos](https://space-sign.ai/videos) - Product demos and tutorials
+- [Tools](https://space-sign.ai/tools) - Free tools including ROI calculator and compliance generator
+
+## Security & Compliance
+
+- [Security](https://space-sign.ai/security) - Security practices and infrastructure
+- [Compliance](https://space-sign.ai/compliance) - Regulatory compliance (eIDAS, ESIGN, UETA)
+
+## Company
+
+- [About Us](https://space-sign.ai/aboutus) - Team, mission, and company background
+- [Careers](https://space-sign.ai/careers) - Open positions at SpaceSign
+
+## Comparisons
+
+- [SpaceSign vs DocuSign](https://space-sign.ai/vs/docusign) - Feature-by-feature comparison
+- [SpaceSign vs PandaDoc](https://space-sign.ai/vs/pandadoc) - Feature-by-feature comparison
+- [SpaceSign vs Adobe Sign](https://space-sign.ai/vs/adobe-sign) - Feature-by-feature comparison
+
+## Industries
+
+- [Industries Overview](https://space-sign.ai/industries) - Solutions by industry
+- [Construction](https://space-sign.ai/industries/construction)
+- [Healthcare](https://space-sign.ai/industries/healthcare)
+- [Legal](https://space-sign.ai/industries/legal)
+- [Real Estate](https://space-sign.ai/industries/real-estate)
+- [Insurance](https://space-sign.ai/industries/insurance)
+- [Government](https://space-sign.ai/industries/government)
+- [Education](https://space-sign.ai/industries/education)
+- [Oil and Gas](https://space-sign.ai/industries/oil-and-gas)
+- [Life Sciences](https://space-sign.ai/industries/life-sciences)
+
+## Sitemap
+
+- [Sitemap](https://space-sign.ai/sitemap.xml)

@@ -60,7 +60,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/:path(robots\\.txt|favicon\\.ico|sitemap\\.xml)',
+        source: '/:path(robots\\.txt|favicon\\.ico|sitemap\\.xml|llms\\.txt)',
         headers: [
           {
             key: 'Cache-Control',

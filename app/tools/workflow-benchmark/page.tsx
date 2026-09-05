@@ -5,7 +5,7 @@ import DocumentWorkflowBenchmark from '@/components/DocumentWorkflowBenchmark';
 export const metadata: Metadata = {
   title: 'Document Workflow Benchmark Tool | SpaceSign',
   description:
-    'Assess your document workflow efficiency. Answer 10 questions about team size, volume, tools, and turnaround time to get a personalized score, industry benchmark comparison, maturity rating, and prioritized improvement recommendations.',
+    'Assess document workflow efficiency. Answer 10 questions to get a personalized score, industry benchmark comparison, and improvement recommendations.',
   keywords: [
     'document workflow benchmark',
     'workflow efficiency assessment',

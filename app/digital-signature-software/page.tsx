@@ -106,8 +106,11 @@ const digitalSignatureSchema = {
     '@type': 'Organization',
     name: 'SpaceSign Inc.',
     sameAs: [
-      'https://www.linkedin.com/company/spacesign',
-      'https://twitter.com/spacesign',
+      'https://x.com/SpaceSign77',
+      'https://www.linkedin.com/company/space-sign-ai/',
+      'https://www.instagram.com/spacesign77/',
+      'https://www.youtube.com/@spacesign-u4h',
+      'https://github.com/pmspaceai7-wq/space-sign',
     ],
   },
   featureList: [

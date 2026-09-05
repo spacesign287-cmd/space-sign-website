@@ -34,6 +34,7 @@ const caseStudies = [
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80",
     icon: Building2,
+    tags: ["Construction", "Document Automation", "Enterprise", "ROI", "Workflow Efficiency"],
     keyResults: [
       { value: "74%", label: "Faster Approvals" },
       { value: "$2.4M", label: "Annual Savings" },
@@ -54,6 +55,7 @@ const caseStudies = [
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
     icon: Heart,
+    tags: ["Healthcare", "HIPAA Compliance", "Patient Consent", "Digital Transformation", "AI Analysis"],
     keyResults: [
       { value: "100%", label: "HIPAA Compliance" },
       { value: "68%", label: "Faster Consent" },
@@ -74,10 +76,53 @@ const caseStudies = [
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
     icon: Scale,
+    tags: ["Legal", "AI Contract Analysis", "Law Firm", "Document Intelligence", "Productivity"],
     keyResults: [
       { value: "82%", label: "Faster Reviews" },
       { value: "3,200", label: "Hours Saved/Year" },
       { value: "97.3%", label: "AI Accuracy" },
+    ],
+  },
+  {
+    id: 4,
+    slug: "regional-bank-esignature-compliance",
+    title: "How a Regional Bank Cut Loan Closing Time by 63% with AI-Validated Closings",
+    excerpt:
+      "A $12B regional bank deployed SpaceSign across its lending divisions, reducing loan closing cycles from 11 days to 4 days and achieving zero compliance findings in their next regulatory audit.",
+    category: "Financial Services",
+    categoryColor: "bg-emerald-100 text-emerald-700",
+    client: "Pinnacle Community Bank",
+    industry: "Financial Services",
+    date: "May 20, 2026",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+    icon: BarChart3,
+    tags: ["Financial Services", "Banking", "Compliance", "Loan Automation", "E-Signature"],
+    keyResults: [
+      { value: "63%", label: "Faster Closings" },
+      { value: "Zero", label: "Audit Findings" },
+      { value: "$1.6M", label: "Annual Savings" },
+    ],
+  },
+  {
+    id: 5,
+    slug: "commercial-real-estate-firm-esignature",
+    title: "How a National Real Estate Firm Closed 40% More Deals Per Quarter",
+    excerpt:
+      "A commercial real estate firm with 35 offices deployed SpaceSign to digitize lease execution, reducing lease cycle time from 21 days to 12 days and enabling agents to manage 40% more deals.",
+    category: "Real Estate",
+    categoryColor: "bg-orange-100 text-orange-700",
+    client: "Meridian Commercial Realty",
+    industry: "Real Estate",
+    date: "April 10, 2026",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+    icon: Building2,
+    tags: ["Real Estate", "Commercial Leasing", "Document Automation", "Agent Productivity", "E-Signature"],
+    keyResults: [
+      { value: "40%", label: "More Deals" },
+      { value: "43%", label: "Faster Leases" },
+      { value: "$3.8M", label: "Revenue Impact" },
     ],
   },
 ];
@@ -90,6 +135,11 @@ const industries = [
     count: caseStudies.filter((c) => c.industry === "Construction").length,
   },
   {
+    name: "Financial Services",
+    icon: BarChart3,
+    count: caseStudies.filter((c) => c.industry === "Financial Services").length,
+  },
+  {
     name: "Healthcare",
     icon: Heart,
     count: caseStudies.filter((c) => c.industry === "Healthcare").length,
@@ -98,6 +148,11 @@ const industries = [
     name: "Legal",
     icon: Scale,
     count: caseStudies.filter((c) => c.industry === "Legal").length,
+  },
+  {
+    name: "Real Estate",
+    icon: Building2,
+    count: caseStudies.filter((c) => c.industry === "Real Estate").length,
   },
 ];
 

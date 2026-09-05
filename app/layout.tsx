@@ -171,19 +171,17 @@ export default function RootLayout({
               'https://www.youtube.com/@spacesign-u4h',
               'https://www.linkedin.com/company/space-sign-ai/',
               'https://github.com/pmspaceai7-wq/space-sign',
-              'https://space-sign.ai/aboutus',
-              'https://sign.spaceaiapp.com',
             ],
             applicationCategory: ['BusinessApplication', 'ProductivityApplication'],
             operatingSystem: 'Web-based',
             releaseDate: '2024-01-01',
             author: {
               '@type': 'Organization',
-              name: 'Space AI Inc.',
+              name: 'Space Sign Inc.',
             },
             publisher: {
               '@type': 'Organization',
-              name: 'Space AI Inc.',
+              name: 'Space Sign Inc.',
             },
             featureList: [
               'AI Contract Analysis',
@@ -308,127 +306,116 @@ export default function RootLayout({
           })}
         </Script>
         <Script id="global-service-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            serviceType: 'Electronic Signature Platform',
-            name: 'SpaceSign Electronic Signature Software',
-            description:
-              'AI-powered electronic signature platform enabling secure, legally binding document signing with automated field detection, role-based workflows, and audit trails.',
-            provider: {
-              '@type': 'Organization',
-              name: 'SpaceSign',
-              url: 'https://space-sign.ai',
+          {JSON.stringify([
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'Electronic Signature',
+              name: 'SpaceSign E-Signature',
+              description:
+                'AI-powered electronic signature platform enabling secure, legally binding document signing with automated field detection, role-based workflows, and tamper-evident audit trails.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/electronic-signature-software',
             },
-            areaServed: {
-              '@type': 'AdministrativeArea',
-              name: 'Worldwide',
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'Contract Lifecycle Management',
+              name: 'SpaceSign Contract Lifecycle Management',
+              description:
+                'End-to-end contract lifecycle management with AI clause extraction, automated renewal tracking, obligation monitoring, and team collaboration workflows.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/products/iam',
             },
-            hasOfferCatalog: {
-              '@type': 'OfferCatalog',
-              name: 'SpaceSign Services',
-              itemListElement: [
-                {
-                  '@type': 'OfferCatalog',
-                  name: 'Electronic Signature',
-                  itemListElement: [
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Electronic Signature Software',
-                        description:
-                          'Send documents for signature with AI auto-detection of signature fields, sequential or parallel signing workflows, and tamper-evident seals.',
-                        url: 'https://space-sign.ai/electronic-signature-software',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Digital Signature Software',
-                        description:
-                          'Cryptographically secure digital signatures using PKI encryption, compliant with eIDAS, ESIGN, and UETA for legally binding document execution.',
-                        url: 'https://space-sign.ai/digital-signature-software',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'PDF Signing',
-                        description:
-                          'Upload and sign PDF documents online with draw, type, or upload signature options. Support for multiple signers with sequential or parallel workflows.',
-                        url: 'https://space-sign.ai/pdf-sign',
-                      },
-                    },
-                  ],
-                },
-                {
-                  '@type': 'OfferCatalog',
-                  name: 'AI Document Intelligence',
-                  itemListElement: [
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'AI Contract Analysis',
-                        description:
-                          'AI-powered contract review that automatically extracts clauses, detects risks, identifies key obligations, and provides conversational document chat with cited answers.',
-                        url: 'https://space-sign.ai/ai-contract-analysis',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'AI Document Review',
-                        description:
-                          'Automated document analysis using NLP to read, understand, and extract insights from contracts, NDAs, leases, and other business documents.',
-                        url: 'https://space-sign.ai/ai-document-review',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Document Chat AI',
-                        description:
-                          'Conversational AI assistant that answers questions about uploaded documents, providing instant cited responses like a live co-reviewer.',
-                        url: 'https://space-sign.ai/products/ai-document-intelligence',
-                      },
-                    },
-                  ],
-                },
-                {
-                  '@type': 'OfferCatalog',
-                  name: 'Agreement Management',
-                  itemListElement: [
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Intelligent Agreement Management',
-                        description:
-                          'End-to-end contract lifecycle management with AI clause extraction, automated renewal tracking, obligation monitoring, and team collaboration workflows.',
-                        url: 'https://space-sign.ai/products/iam',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Online Notary Services',
-                        description:
-                          'Remote Online Notarization (RON) via secure video call with AI-powered pre-notarization document analysis, identity verification, and tamper-evident digital seals.',
-                        url: 'https://space-sign.ai/online-notary-services',
-                      },
-                    },
-                  ],
-                },
-              ],
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'AI Contract Analysis',
+              name: 'SpaceSign AI Contract Analysis',
+              description:
+                'AI-powered contract review that automatically extracts clauses, detects risks, identifies key obligations, and provides conversational document chat with cited answers.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/ai-contract-analysis',
             },
-          })}
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'Document Intelligence',
+              name: 'SpaceSign Document Intelligence',
+              description:
+                'Automated document analysis using AI to read, understand, and extract insights from contracts, NDAs, leases, and other business documents with batch processing support.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/products/ai-document-intelligence',
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'Online Notarization',
+              name: 'SpaceSign Online Notary Services',
+              description:
+                'Remote Online Notarization (RON) via secure video call with AI-powered pre-notarization document analysis, identity verification, and tamper-evident digital seals.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/online-notary-services',
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              serviceType: 'Contract Workflow Automation',
+              name: 'SpaceSign Contract Workflow',
+              description:
+                'Automated contract workflows with sequential and parallel signing routes, conditional approvals, smart reminders, and real-time status tracking across teams.',
+              provider: {
+                '@type': 'Organization',
+                name: 'SpaceSign',
+                url: 'https://space-sign.ai',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/electronic-signature-software',
+            },
+          ])}
         </Script>
         <Script id="global-website-schema" type="application/ld+json" strategy="afterInteractive">
           {JSON.stringify({
@@ -437,13 +424,15 @@ export default function RootLayout({
             name: 'SpaceSign',
             alternateName: 'Space Sign AI',
             url: 'https://space-sign.ai',
-            potentialAction: {
-              '@type': 'SearchAction',
-              target: {
-                '@type': 'EntryPoint',
-                urlTemplate: 'https://space-sign.ai/blog?q={search_term_string}',
+            description:
+              'AI-powered contract analysis and electronic signature platform. Analyze documents with AI, detect risks, extract clauses, and sign securely.',
+            publisher: {
+              '@type': 'Organization',
+              name: 'SpaceSign',
+              logo: {
+                '@type': 'ImageObject',
+                url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
               },
-              'query-input': 'required name=search_term_string',
             },
           })}
         </Script>

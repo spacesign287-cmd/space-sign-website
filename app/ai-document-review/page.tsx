@@ -1,4 +1,5 @@
 import EnglishWrapper from '@/components/EnglishWrapper';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -157,6 +158,10 @@ export default function AIDocumentReviewPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
+        <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://space-sign.ai' },
+          { name: 'AI Document Review', url: 'https://space-sign.ai/ai-document-review' },
+        ]} />
 
         <nav aria-label="Breadcrumb" className="container mx-auto max-w-7xl px-6 pt-8">
           <ol className="flex items-center space-x-2 text-sm text-gray-600">

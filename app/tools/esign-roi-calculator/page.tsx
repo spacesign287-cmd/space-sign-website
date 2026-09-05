@@ -5,7 +5,7 @@ import ESignatureROICalculator from '@/components/ESignatureROICalculator';
 export const metadata: Metadata = {
   title: 'E-Signature ROI Calculator | SpaceSign',
   description:
-    'Calculate your annual cost savings, time recovered, and ROI from switching to digital signatures. Download a PDF report for stakeholder buy-in.',
+    'Calculate  annual cost savings, time recovered, and ROI from switching to digital signatures. Download a PDF report for stakeholder buy-in.',
   keywords: [
     'e-signature ROI calculator',
     'digital signature cost savings',

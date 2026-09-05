@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Video Library",
-  description: "Watch Space Sign product demonstrations, tutorials, and feature highlights. Learn how our AI-powered contract analysis and e-signature platform simplifies document workflows.",
+  description: "SpaceSign product demos, tutorials, and feature highlights. Learn how AI-powered contract analysis and e-signatures simplify document workflows.",
   alternates: {
         canonical: '/videos',
         languages: {

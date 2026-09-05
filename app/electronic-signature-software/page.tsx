@@ -1,5 +1,6 @@
 import ESignature from "@/components/eSignature";
 import EnglishWrapper from '@/components/EnglishWrapper';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -196,6 +197,10 @@ export default function ElectronicSignatureSoftwarePage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
+        <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://space-sign.ai' },
+          { name: 'Electronic Signature Software', url: 'https://space-sign.ai/electronic-signature-software' },
+        ]} />
         
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="container mx-auto max-w-7xl px-6 pt-8">

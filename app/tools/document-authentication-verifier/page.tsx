@@ -5,7 +5,7 @@ import DocumentAuthenticationVerifier from '@/components/DocumentAuthenticationV
 export const metadata: Metadata = {
   title: 'Document Authentication Verifier | SpaceSign',
   description:
-    'Verify document signatures, check certificate status, and detect tampering with instant trust verification. Free authentication report for PDF, DOCX, and TXT files.',
+    'Verify document signatures, check certificate status, and detect tampering. Free authentication report for PDF, DOCX, and TXT files.',
   keywords: [
     'document verification',
     'signature verification',

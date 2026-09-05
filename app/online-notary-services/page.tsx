@@ -1,5 +1,6 @@
 import ENotarization from "@/components/eNotarization";
 import EnglishWrapper from '@/components/EnglishWrapper';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -224,6 +225,10 @@ export default function OnlineNotaryServicesPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
+        <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://space-sign.ai' },
+          { name: 'Online Notary Services', url: 'https://space-sign.ai/online-notary-services' },
+        ]} />
         
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="container mx-auto max-w-7xl px-6 pt-8">
