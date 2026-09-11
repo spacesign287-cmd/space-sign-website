@@ -3,7 +3,7 @@ import CreateDigitalSignature from '@/components/CreateDigitalSignature';
 import EnglishWrapper from '@/components/EnglishWrapper';
 
 export const metadata: Metadata = {
-  title: 'How to Create a Digital Signature | Free Online Tool | SpaceSign',
+  title: 'How to Create a Digital Signature | Free Guide | SpaceSign',
   description: 'Learn how to create a legally binding digital signature online for free. Step-by-step guide with AI-powered signing, ESIGN & eIDAS compliant.',
   keywords: [
     'create digital signature',

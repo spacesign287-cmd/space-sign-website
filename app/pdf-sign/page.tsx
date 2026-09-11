@@ -3,7 +3,7 @@ import PdfSign from '@/components/PdfSign';
 import EnglishWrapper from '@/components/EnglishWrapper';
 
 export const metadata: Metadata = {
-  title: 'How to Sign a PDF | Free Online PDF Signing Tool | SpaceSign',
+  title: 'How to Sign a PDF Online Free | Step-by-Step Guide | SpaceSign',
   description: 'Learn how to sign a PDF online for free. AI-powered PDF signing tool with legally binding electronic signatures. ESIGN, UETA, and eIDAS compliant.',
   keywords: [
     'sign pdf',

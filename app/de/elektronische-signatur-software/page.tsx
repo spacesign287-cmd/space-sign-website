@@ -94,9 +94,7 @@ const structuredData = {
   image: 'https://space-sign.ai/images/spacesign-esignature-hero.jpg',
   screenshot: 'https://space-sign.ai/images/spacesign-esignature-interface.jpg',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
+    '@id': 'https://space-sign.ai/#organization',
   },
   offers: {
     '@type': 'Offer',
@@ -107,8 +105,7 @@ const structuredData = {
     url: 'https://space-sign.ai/de/pricing',
     description: 'Kostenlose Testversion verfügbar',
     seller: {
-      '@type': 'Organization',
-      name: 'SpaceSign Inc.',
+      '@id': 'https://space-sign.ai/#organization',
     },
   },
   aggregateRating: {

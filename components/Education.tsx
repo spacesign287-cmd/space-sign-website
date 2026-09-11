@@ -15,6 +15,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import IndustryFAQ from './IndustryFAQ';
 
 export default function Education() {
   const aiFeatures = [
@@ -230,6 +231,7 @@ export default function Education() {
           </div>
         </div>
       </section>
+      <IndustryFAQ industry="Education" />
       <RelatedIndustries relatedSlugs={["nonprofit","government","hospitality"]} />
       <Integrations />
 

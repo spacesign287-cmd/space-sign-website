@@ -19,10 +19,7 @@ export default function AboutUs() {
             SPACE‑SIGN
           </h1>
           <p className="mx-auto max-w-3xl text-lg sm:text-xl text-gray-700 leading-relaxed">
-            Bringing intelligent, secure, and simple digital signing to education and field operations.
-          </p>
-          <p className="mx-auto max-w-3xl text-sm sm:text-base text-gray-600">
-            Space‑SIGN (by <span className="font-semibold text-[#373B6B]">SpaceAi</span>) transforms how organizations capture signatures, validate documents, and automate approvals — in classrooms, construction sites, remote inspections.
+            SpaceSign is an AI-powered electronic signature and contract management platform built for education, field services, and construction. It replaces paper-based signing workflows with mobile-first digital signatures, automated document routing, and AI-assisted verification — reducing approval cycles from days to minutes.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <PrimaryButton href="/request-a-demo" icon={<Zap className="h-4 w-4" />}>Request a demo</PrimaryButton>
@@ -178,6 +175,23 @@ export default function AboutUs() {
               </li>
             ))}
           </ul>
+        </Section>
+
+        {/* FAQ */}
+        <Section heading="Frequently Asked Questions about SpaceSign">
+          <div className="mt-8 space-y-4">
+            {[
+              { q: 'What is SpaceSign?', a: 'SpaceSign is an AI-powered electronic signature and contract management platform that combines legally binding digital signatures with automated document analysis for education, construction, and field services.' },
+              { q: 'How does SpaceSign differ from DocuSign?', a: 'SpaceSign offers built-in AI contract analysis, risk detection, and document chat at 40-60% lower cost than DocuSign, with a free tier and setup in under 5 minutes.' },
+              { q: 'Is SpaceSign compliant with e-signature laws?', a: 'Yes. SpaceSign complies with ESIGN Act, UETA, and eIDAS regulations, ensuring electronic signatures carry full legal weight in the US, EU, and 60+ countries.' },
+              { q: 'What industries does SpaceSign serve?', a: 'SpaceSign serves education, construction, field services, healthcare, real estate, and government organizations needing mobile-first digital signing workflows.' },
+            ].map((faq) => (
+              <details key={faq.q} className="bg-white/80 rounded-xl p-6 border border-[#4A4F80]/20 shadow-sm">
+                <summary className="font-semibold text-gray-900 cursor-pointer">{faq.q}</summary>
+                <p className="text-gray-600 mt-4 leading-relaxed">{faq.a}</p>
+              </details>
+            ))}
+          </div>
         </Section>
 
         {/* CTA */}

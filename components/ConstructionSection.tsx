@@ -15,6 +15,7 @@ import {
   ClipboardList,
 } from 'lucide-react';
 import Integrations from './Integrations';
+import IndustryFAQ from './IndustryFAQ';
 
 export default function Construction() {
   const aiFeatures = [
@@ -296,6 +297,7 @@ export default function Construction() {
         </div>
       </section>
 
+      <IndustryFAQ industry="Construction" />
       <RelatedIndustries relatedSlugs={["real-estate","infrastructure","procurement"]} />
       <Integrations />
     </div>

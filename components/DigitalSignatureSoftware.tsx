@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion } from 'framer-motion';
 import {
   Shield,
@@ -848,6 +849,62 @@ export default function DigitalSignatureSoftware() {
       </section>
 
       {/* FAQ SECTION - Task 11 */}
+      <Script id="digital-signature-software-faq-schema" type="application/ld+json" strategy="afterInteractive">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is digital signature software?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Digital signature software is a technology solution that enables users to electronically sign documents with legal validity. It uses cryptographic methods to ensure document integrity and signer authentication.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How does digital signature software work?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Digital signature software works by creating a unique cryptographic hash of the document and signer identity. When signing, the software encrypts this hash with the signer private key, creating a digital signature that can be verified using their public key.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is digital signature software secure?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, enterprise-grade digital signature software like SpaceSign uses advanced encryption, secure authentication, and tamper-evident seals. All signatures include comprehensive audit trails.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How much does digital signature software cost?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Digital signature software pricing varies by provider. SpaceSign offers competitive pricing starting at $7/month with a free trial, making it accessible for businesses of all sizes.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is digital signature software legally binding?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, digital signatures created with compliant software are legally binding in most countries. SpaceSign complies with eIDAS (EU), ESIGN Act (US), and other international regulations.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What is the difference between digital and electronic signatures?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Digital signatures use cryptographic technology for highest security and legal validity, while electronic signatures are a broader category that includes various electronic signing methods.',
+              },
+            },
+          ],
+        })}
+      </Script>
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">

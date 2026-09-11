@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'E-Sign PDF Documents Online | SpaceSign',
+  title: 'E-Sign PDF Online: Free & Legally Binding | SpaceSign',
   description: 'Sign PDF documents legally and securely in seconds. Upload any PDF, add your signature with a click, and download the signed file. Free to start.',
   keywords: 'esign pdf, sign pdf online, electronic signature pdf, pdf signing tool, digital signature pdf',
   alternates: {

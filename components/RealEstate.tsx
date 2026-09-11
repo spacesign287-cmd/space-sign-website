@@ -16,6 +16,7 @@ import {
   KeyRound,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import IndustryFAQ from './IndustryFAQ';
 
 export default function RealEstate() {
   const aiFeatures = [
@@ -233,6 +234,7 @@ export default function RealEstate() {
         </div>
       </section>
 
+      <IndustryFAQ industry="Real Estate" />
       <RelatedIndustries relatedSlugs={["construction","infrastructure","hospitality"]} />
       <Integrations />
     </div>

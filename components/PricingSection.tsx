@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Briefcase, CheckCircle, Star, TrendingUp, Zap, Sparkles, Gift } from 'lucide-react';
+import FAQSection from '@/components/FAQSection';
 
 // Defines the structure for a single pricing tier
 interface Tier {
@@ -260,6 +261,7 @@ export default function Pricing() {
   };
 
   return (
+    <>
     <section id="pricing" className="pt-24 pb-12 md:pt-32 md:pb-20">
       <div className="container mx-auto max-w-[1400px] px-4 sm:px-6">
         {/* Header */}
@@ -553,5 +555,44 @@ export default function Pricing() {
         </motion.p>
       </div>
     </section>
+
+      <FAQSection
+      id="pricing"
+      title="SpaceSign Pricing FAQ"
+      subtitle="Common questions about SpaceSign plans, billing, and features."
+      faqs={[
+        {
+          question: 'How much does SpaceSign cost?',
+          answer:
+            'SpaceSign offers three pricing tiers: Individual at $7/month for solo users, Lite at $10/month for small teams, and Pro at $15/month for growing businesses. All plans include a free trial with no hidden fees.',
+        },
+        {
+          question: 'Is there a free trial for SpaceSign?',
+          answer:
+            'Yes, SpaceSign offers a free trial for all plans. You can test the platform features including AI contract analysis, electronic signatures, and document management before committing to a subscription.',
+        },
+        {
+          question: 'What is included in the SpaceSign Pro plan?',
+          answer:
+            'The Pro plan at $15/month includes all Individual and Lite features plus advanced integrations, API access, webhook support, priority customer support, and dedicated account management for growing businesses.',
+        },
+        {
+          question: 'Can I upgrade or downgrade my SpaceSign plan?',
+          answer:
+            'Yes, you can change your plan at any time. Upgrades take effect immediately with prorated billing, while downgrades apply at the start of your next billing cycle.',
+        },
+        {
+          question: 'Does SpaceSign charge per signature or per document?',
+          answer:
+            'No, SpaceSign does not charge per signature or per document. All plans include unlimited electronic signatures and document uploads, so you only pay a flat monthly fee based on your chosen plan.',
+        },
+        {
+          question: 'What payment methods does SpaceSign accept?',
+          answer:
+            'SpaceSign accepts all major credit cards including Visa, Mastercard, and American Express. Enterprise customers can also pay via invoice with NET-30 terms.',
+        },
+      ]}
+    />
+    </>
   );
 }

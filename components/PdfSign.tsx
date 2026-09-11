@@ -15,6 +15,7 @@ import {
   Download,
   Mail,
 } from 'lucide-react';
+import FAQSection from '@/components/FAQSection';
 
 export default function PdfSign() {
   const steps = [
@@ -178,6 +179,34 @@ export default function PdfSign() {
           </div>
         </div>
       </section>
+
+      <FAQSection
+        id="pdf-sign"
+        title="PDF Signing FAQ"
+        subtitle="Common questions about signing PDF documents online with SpaceSign."
+        faqs={[
+          {
+            question: 'How do I sign a PDF document online?',
+            answer:
+              'Upload your PDF to SpaceSign, click on the document where you want your signature, and SpaceSign will generate your digital signature. Download the signed PDF instantly.',
+          },
+          {
+            question: 'Are PDF signatures created with SpaceSign legally binding?',
+            answer:
+              'Yes, PDF signatures created with SpaceSign are legally binding under the ESIGN Act (US), eIDAS (EU), UETA, and PIPEDA (Canada). Every signed document includes a tamper-evident seal and audit trail.',
+          },
+          {
+            question: 'Can multiple people sign the same PDF?',
+            answer:
+              'Yes. SpaceSign supports multi-signer workflows where you can send a PDF to multiple recipients for sequential or parallel signing.',
+          },
+          {
+            question: 'Is it free to sign a PDF?',
+            answer:
+              'SpaceSign offers a free tier that allows you to sign PDF documents. Paid plans unlock additional features like AI contract analysis, bulk signing, and advanced integrations.',
+          },
+        ]}
+      />
 
       {/* CTA */}
       <section className="py-16 bg-gradient-to-br from-purple-600 to-indigo-700">

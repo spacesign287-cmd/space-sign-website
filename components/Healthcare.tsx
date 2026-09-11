@@ -16,6 +16,7 @@ import {
   Shield,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import IndustryFAQ from './IndustryFAQ';
 
 export default function Healthcare() {
   const coreBenefits = [
@@ -288,6 +289,7 @@ export default function Healthcare() {
         </div>
       </section>
 
+      <IndustryFAQ industry="Healthcare" />
       <RelatedIndustries relatedSlugs={["life-sciences","insurance","legal"]} />
       <Integrations />
     </div>

@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Enterprise Solutions',
+  title: 'Enterprise E-Signature & AI Contract Solutions | SpaceSign',
   description: 'Enterprise e-signature solution with AI contract analysis, custom integrations, dedicated support, and SOC 2 compliance. Built for organizations with complex document workflows.',
   alternates: {
         canonical: '/enterprise',

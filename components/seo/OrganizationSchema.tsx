@@ -59,6 +59,7 @@ export default function OrganizationSchema({
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': 'https://space-sign.ai/#organization',
     name,
     alternateName,
     url,

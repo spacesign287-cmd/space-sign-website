@@ -4,7 +4,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Space Sign vs Adobe Sign 2026: Better, Cheaper Alternative with AI | Full Comparison',
+  title: 'SpaceSign vs Adobe Sign 2026: Cheaper AI Alternative',
   description: 'Compare Space Sign vs Adobe Sign on pricing, AI, and security features. See why teams are choosing our smarter, more affordable alternative. Free trial available.',
   keywords: 'space sign vs adobe sign, adobe sign alternative, adobe acrobat sign competitor, better than adobe sign, cheaper than adobe sign, adobe sign pricing comparison, switch from adobe sign, adobe sign vs space sign, ai esignature alternative, adobe sign replacement',
   openGraph: {

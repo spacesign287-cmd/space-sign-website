@@ -74,15 +74,11 @@ export default async function CaseStudyPage({ params }: Props) {
     "author": {
       "@type": "Person",
       "name": study.author,
-      "jobTitle": study.authorRole
+      "jobTitle": study.authorRole,
+      "url": `https://space-sign.ai/author/${study.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim()}`
     },
     "publisher": {
-      "@type": "Organization",
-      "name": "SpaceSign",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://space-sign.ai/images/icononly_transparent_nobuffer.png"
-      }
+      "@id": "https://space-sign.ai/#organization"
     },
     "mainEntityOfPage": {
       "@type": "WebPage",

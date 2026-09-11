@@ -14,6 +14,7 @@ import {
   ChevronRight,
   BookOpen,
 } from 'lucide-react';
+import FAQSection from '@/components/FAQSection';
 
 export default function Security(): React.JSX.Element {
   return (
@@ -155,6 +156,46 @@ export default function Security(): React.JSX.Element {
           </div>
         </div>
       </section>
+
+      {/* FAQ SECTION */}
+      <FAQSection
+        id="security"
+        title="Security FAQ"
+        subtitle="Common questions about SpaceSign's security practices and infrastructure."
+        className="bg-white "
+        faqs={[
+          {
+            question: 'How does SpaceSign protect my documents?',
+            answer:
+              'SpaceSign uses end-to-end encryption for all documents in transit and at rest. Signed documents include tamper-evident seals, and all platform access is logged in immutable audit trails.',
+          },
+          {
+            question: 'What compliance standards does SpaceSign meet?',
+            answer:
+              'SpaceSign is designed to comply with SOC 2, HIPAA, eIDAS, ESIGN Act, and UETA requirements. Contact our team for detailed compliance documentation and SOC 2 reports under NDA.',
+          },
+          {
+            question: 'Does SpaceSign use multi-factor authentication (MFA)?',
+            answer:
+              'Yes, SpaceSign supports multi-factor authentication for account security. Contact our team for details on available authentication methods and enterprise SSO options.',
+          },
+          {
+            question: 'How are backups and disaster recovery handled?',
+            answer:
+              'SpaceSign maintains automated backup systems and disaster recovery procedures. For detailed information about backup frequency and recovery time objectives, contact our engineering team.',
+          },
+          {
+            question: 'Can I request a security audit or SOC 2 report?',
+            answer:
+              'Yes. Contact us to request detailed security documentation, SOC 2 reports, and architectural specifications. Enterprise customers can request these under NDA.',
+          },
+          {
+            question: 'Is my data used to train AI models?',
+            answer:
+              'No. SpaceSign does not use customer document data to train AI models. Your contracts and signed documents remain confidential and are not used for model training purposes.',
+          },
+        ]}
+      />
 
       {/* CTA SECTION */}
       <section className="py-20 bg-white dark:bg-gray-950">

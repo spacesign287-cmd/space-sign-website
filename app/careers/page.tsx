@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Careers',
+    title: 'SpaceSign Careers: Join Our AI E-Signature Team',
     description: 'Join Space Sign to build the future of AI-powered e-signature and contract management. Explore open roles in engineering, product, design, and marketing.',
     alternates: {
         canonical: '/careers',

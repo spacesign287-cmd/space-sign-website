@@ -15,6 +15,7 @@ import {
   Type,
   MousePointer,
 } from 'lucide-react';
+import FAQSection from '@/components/FAQSection';
 
 export default function CreateDigitalSignature() {
   const steps = [
@@ -178,6 +179,34 @@ export default function CreateDigitalSignature() {
           </div>
         </div>
       </section>
+
+      <FAQSection
+        id="create-digital-signature"
+        title="Digital Signature FAQ"
+        subtitle="Common questions about creating digital signatures online with SpaceSign."
+        faqs={[
+          {
+            question: 'What is a digital signature?',
+            answer:
+              'A digital signature is an electronic signature that uses cryptographic technology to verify the authenticity and integrity of a signed document. It provides stronger legal assurance than a simple electronic signature.',
+          },
+          {
+            question: 'How do I create a digital signature for free?',
+            answer:
+              'Sign up for a free SpaceSign account, draw or type your signature, and use it to sign any document. SpaceSign generates a legally binding digital signature with a tamper-evident seal.',
+          },
+          {
+            question: 'Are digital signatures legally binding?',
+            answer:
+              'Yes, digital signatures created with SpaceSign are legally binding under the ESIGN Act (US), eIDAS (EU), UETA, and PIPEDA (Canada). They include audit trails and certificates of completion for legal validity.',
+          },
+          {
+            question: 'Can I use my digital signature on any document?',
+            answer:
+              'You can use your SpaceSign digital signature on PDF documents and other supported file formats. Some jurisdictions may have restrictions on specific document types like wills or court orders.',
+          },
+        ]}
+      />
 
       {/* CTA */}
       <section className="py-16 bg-gradient-to-br from-purple-600 to-indigo-700">

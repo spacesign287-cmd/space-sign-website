@@ -94,24 +94,10 @@ const digitalSignatureSchema = {
   downloadUrl: 'https://space-sign.ai/digital-signature-software',
   installUrl: 'https://sign.spaceaiapp.com/signup',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   publisher: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    sameAs: [
-      'https://x.com/SpaceSign77',
-      'https://www.linkedin.com/company/space-sign-ai/',
-      'https://www.instagram.com/spacesign77/',
-      'https://www.youtube.com/@spacesign-u4h',
-      'https://github.com/pmspaceai7-wq/space-sign',
-    ],
+    '@id': 'https://space-sign.ai/#organization',
   },
   featureList: [
     'AI-Powered Contract Analysis',
@@ -136,8 +122,7 @@ const digitalSignatureSchema = {
     url: 'https://space-sign.ai/pricing',
     description: 'Free trial with premium plans starting at competitive rates',
     seller: {
-      '@type': 'Organization',
-      name: 'SpaceSign Inc.',
+      '@id': 'https://space-sign.ai/#organization',
     },
   },
   aggregateRating: {

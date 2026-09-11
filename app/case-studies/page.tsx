@@ -3,7 +3,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Case Studies | Space Sign - Real Customer Results with AI-Powered E-Signatures',
+    title: 'SpaceSign Case Studies: Real Customer Results',
     description: 'See how organizations in construction, healthcare, and legal industries achieve measurable outcomes with SpaceSign — 74% faster approvals, 100% HIPAA compliance, 82% faster contract review.',
     keywords: [
         'SpaceSign case studies',

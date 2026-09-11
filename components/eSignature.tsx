@@ -220,9 +220,9 @@ export default function ESignature() {
               <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
             </div>
             <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
-              "The best e-signature platforms are no longer just about capturing signatures — they're about
+              The best e-signature platforms are no longer just about capturing signatures — they are about
               understanding the content being signed. When you combine legally binding signatures with AI-powered
-              contract analysis, you transform a compliance checkbox into a strategic business advantage."
+              contract analysis, you transform a compliance checkbox into a strategic business advantage.
             </p>
             <div className="flex items-center gap-3 pl-2">
               <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
@@ -295,11 +295,30 @@ export default function ESignature() {
                   <div className="mb-3 inline-flex items-center justify-center rounded-lg bg-indigo-50 p-2.5">
                     <Icon className="h-5 w-5 text-indigo-600" />
                   </div>
-                  <h4 className="text-lg font-semibold text-gray-900">{s.title}</h4>
+                  <h3 className="text-lg font-semibold text-gray-900">{s.title}</h3>
                   <p className="text-gray-600 mt-2 text-sm">{s.desc}</p>
                 </motion.div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* VIDEO DEMO */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">See SpaceSign in Action</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto mb-8">
+            Watch how SpaceSign combines electronic signatures with AI-powered contract analysis in a single platform.
+          </p>
+          <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl">
+            <iframe
+              src="https://www.youtube.com/embed/7jHkJBk5hXw"
+              title="SpaceSign Electronic Signature Software Demo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="absolute inset-0 w-full h-full"
+            />
           </div>
         </div>
       </section>
@@ -321,7 +340,7 @@ export default function ESignature() {
           <div className="mb-8 text-center">
             <h2 className="text-3xl font-bold text-gray-900">Trusted Electronic Signature Platform with Seamless Integrations</h2>
             <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              Connect SpaceSign's electronic signature software to your existing business tools and workflow systems.
+              Connect SpaceSign electronic signature software to your existing business tools and workflow systems.
             </p>
           </div>
 
@@ -341,7 +360,7 @@ export default function ESignature() {
               SpaceSign eSignature combines standard electronic signature functionality with <strong>AI-powered contract analysis</strong>. Signers get the same one-click experience they expect, while legal and procurement teams gain automatic clause extraction, risk detection, and document chat — features that traditional e-signature platforms either charge extra for or do not offer.
             </p>
             <p>
-              Electronic signatures created with SpaceSign are <strong>legally binding</strong> under the ESIGN Act (US), eIDAS (EU), UETA, and PIPEDA (Canada). Every signed document includes a tamper-evident seal, signer IP and device metadata, and a downloadable certificate of completion.
+              Electronic signatures created with SpaceSign are <strong>legally binding</strong> under the <a href="https://www.fdic.gov/resources/bankers/electronic-banking/esign-act.html" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:underline">ESIGN Act</a> (US), <a href="https://commission.europa.eu/law/law-topic/eidigital-identity/electronic-identification-and-trust-services-eidas-regulation_en" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:underline">eIDAS</a> (EU), UETA, and PIPEDA (Canada). Every signed document includes a tamper-evident seal, signer IP and device metadata, and a downloadable certificate of completion.
             </p>
           </div>
         </div>
@@ -352,7 +371,7 @@ export default function ESignature() {
         <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gray-900 mb-4 text-center">SpaceSign vs. DocuSign — E-Signature Comparison</h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-center mb-8">
-            How SpaceSign's AI-powered e-signature platform compares to DocuSign on features, pricing, and AI capabilities.
+            How SpaceSign AI-powered e-signature platform compares to DocuSign on features, pricing, and AI capabilities.
           </p>
           <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-lg">
             <table className="min-w-full text-sm">
@@ -459,7 +478,7 @@ export default function ESignature() {
                 Can I integrate SpaceSign with my existing business software?
               </h3>
               <p className="text-gray-600">
-                Absolutely. SpaceSign offers API integration and connects with popular CRM systems, document management platforms, and business workflow tools. Our flexible integration options ensure seamless adoption into your existing processes.
+                Absolutely. SpaceSign offers API integration and connects with popular CRM systems, document management platforms, and business workflow tools via pre-built connectors and our flexible API.
               </p>
             </div>
 
@@ -492,7 +511,7 @@ export default function ESignature() {
               <div>
                 <h3 className="text-2xl font-bold">Ready to experience AI-powered electronic signatures?</h3>
                 <p className="mt-2 text-white/90">
-                  Join thousands of businesses using SpaceSign's electronic signature software. Start your free trial today and discover the power of AI contract analysis combined with secure digital signing.
+                  Join thousands of businesses using SpaceSign electronic signature software. Start your free trial today and discover the power of AI contract analysis combined with secure digital signing.
                 </p>
               </div>
 

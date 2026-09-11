@@ -363,8 +363,8 @@ export default function DocuSignComparison(): JSX.Element {
                 <h3 className="text-2xl font-bold text-gray-900">AI Document Chat</h3>
               </div>
               <p className="text-gray-700 mb-4">
-                Ask questions about your contracts in plain English. "What's the termination clause?" 
-                "When does this renew?" Get instant, accurate answers.
+                Ask questions about your contracts in plain English. What the termination clause? 
+                When does this renew? Get instant, accurate answers.
               </p>
               <div className="flex items-center gap-2 text-sm">
                 <Check className="h-5 w-5 text-emerald-600" />
@@ -426,8 +426,8 @@ export default function DocuSignComparison(): JSX.Element {
                 <h3 className="text-2xl font-bold text-gray-900">Smart Search & Retrieval</h3>
               </div>
               <p className="text-gray-700 mb-4">
-                Find any contract or clause instantly with natural language search. "Show me all NDAs expiring 
-                in Q2" - done.
+                Find any contract or clause instantly with natural language search. Show me all NDAs expiring 
+                in Q2 - done.
               </p>
               <div className="flex items-center gap-2 text-sm">
                 <Check className="h-5 w-5 text-emerald-600" />
@@ -476,6 +476,26 @@ export default function DocuSignComparison(): JSX.Element {
             Get Migration Help
             <ArrowRight className="h-5 w-5" />
           </Link>
+        </div>
+      </section>
+
+      {/* FAQ SECTION */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto max-w-4xl px-4">
+          <h2 className="text-3xl font-extrabold mb-8 text-center text-gray-900">SpaceSign vs DocuSign: FAQs</h2>
+          <div className="space-y-4">
+            {[
+              { q: 'How much cheaper is SpaceSign than DocuSign?', a: 'SpaceSign plans start at $15/user/month compared to DocuSign\'s $25-$40/user/month, representing 40-60% savings. A free tier is available for up to 5 documents.' },
+              { q: 'Does SpaceSign have the same features as DocuSign?', a: 'SpaceSign includes all core e-signature features plus AI capabilities (document chat, risk detection, contract analysis) that DocuSign charges extra for or lacks entirely.' },
+              { q: 'How long does it take to switch from DocuSign?', a: 'Most teams complete migration in under 5 minutes. SpaceSign provides direct DocuSign import tools and guided onboarding support.' },
+              { q: 'Is SpaceSign legally compliant?', a: 'Yes. SpaceSign meets ESIGN, UETA, and eIDAS compliance standards with tamper-evident audit trails, ensuring legal validity in the US, EU, and 60+ countries.' },
+            ].map((faq) => (
+              <details key={faq.q} className="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
+                <summary className="font-semibold text-gray-900 cursor-pointer">{faq.q}</summary>
+                <p className="text-gray-600 mt-4 leading-relaxed">{faq.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 

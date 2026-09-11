@@ -4,7 +4,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Space Sign vs PandaDoc 2026: Better, Cheaper Alternative with AI | Full Comparison',
+  title: 'SpaceSign vs PandaDoc 2026: AI E-Signature Alternative',
   description: 'Compare Space Sign vs PandaDoc on pricing, AI capabilities, and ease of use. Discover a more affordable alternative with built-in AI. Free trial available.',
   keywords: 'space sign vs pandadoc, pandadoc alternative, pandadoc competitor, better than pandadoc, cheaper than pandadoc, pandadoc pricing comparison, switch from pandadoc, pandadoc vs space sign, ai esignature alternative, pandadoc replacement',
   openGraph: {

@@ -157,6 +157,26 @@ export default function Compliance(): React.JSX.Element {
         </div>
       </section>
 
+      {/* FAQ SECTION */}
+      <section className="py-16 bg-gray-50 dark:bg-gray-900/30">
+        <div className="container mx-auto max-w-4xl px-4">
+          <h2 className="text-3xl font-extrabold mb-8 text-center">Compliance FAQs</h2>
+          <div className="space-y-4">
+            {[
+              { q: 'Is SpaceSign compliant with ESIGN and UETA?', a: 'Yes. SpaceSign is designed to comply with the ESIGN Act and UETA, ensuring electronic signatures are legally valid and enforceable across all US states.' },
+              { q: 'Does SpaceSign comply with eIDAS?', a: 'Yes. SpaceSign meets eIDAS requirements for electronic signatures in the European Union, supporting both standard and advanced electronic signatures.' },
+              { q: 'What encryption does SpaceSign use?', a: 'SpaceSign uses AES-256 encryption for data at rest and TLS 1.3 for data in transit, with tamper-evident audit trails for all document operations.' },
+              { q: 'Is SpaceSign HIPAA compliant?', a: 'SpaceSign is designed to support HIPAA compliance for healthcare organizations. Contact our team for current certification status and BAA availability.' },
+            ].map((faq) => (
+              <details key={faq.q} className="bg-white dark:bg-gray-900 rounded-xl p-6 border border-gray-200 dark:border-gray-800 shadow-sm">
+                <summary className="font-semibold text-gray-900 dark:text-white cursor-pointer">{faq.q}</summary>
+                <p className="text-gray-600 dark:text-gray-400 mt-4 leading-relaxed">{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA SECTION */}
       <section className="py-20 bg-white dark:bg-gray-950">
         <div className="container mx-auto max-w-4xl px-4 text-center">

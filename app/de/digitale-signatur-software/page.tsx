@@ -90,13 +90,7 @@ const digitalSignatureSchema = {
   downloadUrl: 'https://space-sign.ai/de/digitale-signatur-software',
   installUrl: 'https://sign.spaceaiapp.com/signup',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   featureList: [
     'KI-gestützte Vertragsanalyse',
@@ -121,8 +115,7 @@ const digitalSignatureSchema = {
     url: 'https://space-sign.ai/de/pricing',
     description: 'Kostenlose Testversion mit Premium-Plänen zu wettbewerbsfähigen Preisen',
     seller: {
-      '@type': 'Organization',
-      name: 'SpaceSign Inc.',
+      '@id': 'https://space-sign.ai/#organization',
     },
   },
   aggregateRating: {

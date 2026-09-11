@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     'SpaceSign AI contract analysis',
   ],
   openGraph: {
-    title: 'AI Contract Analysis Software — Smart Contract Review & Risk Detection',
+  title: 'AI Contract Analysis Software | Risk Detection & Review',
     description: 'AI contract analysis software that reviews contracts in seconds. Detect risks, extract clauses, and get plain-language summaries.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -80,17 +80,10 @@ const structuredData = {
   url: 'https://space-sign.ai/ai-contract-analysis',
   image: 'https://space-sign.ai/images/spacesign-ai-contract-analysis-hero.jpg',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
+    '@id': 'https://space-sign.ai/#organization',
   },
   publisher: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   featureList: [
     'AI-Powered Contract Review',
@@ -132,18 +125,26 @@ const structuredData = {
       },
       {
         '@type': 'Question',
-        name: 'How does AI contract review work?',
+        name: 'How accurate is AI contract review?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'AI contract review uses natural language processing to read and understand contract terms, compare them against benchmarks, flag unusual clauses, and generate actionable insights for legal and business teams.',
+          text: 'SpaceSign\'s AI achieves 95%+ accuracy on clause identification and risk detection. It\'s designed to work alongside human reviewers, flagging issues for expert attention rather than replacing legal judgment.',
         },
       },
       {
         '@type': 'Question',
-        name: 'Can AI replace manual contract review?',
+        name: 'What types of contracts can AI analyze?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'AI accelerates contract review by handling routine analysis and flagging issues for human attention. It works alongside legal teams to improve speed and consistency while humans handle final judgment calls.',
+          text: 'AI can analyze NDAs, service agreements, employment contracts, vendor agreements, SaaS terms, licensing deals, and most standard business contracts across industries.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Is AI contract analysis secure?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. SpaceSign uses enterprise-grade encryption, SOC 2 compliance, and never trains AI models on your data. Your contracts remain confidential and secure.',
         },
       },
     ],

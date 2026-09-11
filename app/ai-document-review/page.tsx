@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     'SpaceSign AI document review',
   ],
   openGraph: {
-    title: 'AI Document Review Tool — Automate Document Analysis with AI',
+  title: 'AI Document Review Tool | Automate Analysis with AI',
     description: 'AI document review tool that automates document analysis. Extract data, detect anomalies, and summarize content with AI.',
     type: 'website',
     siteName: 'SpaceSign',
@@ -80,17 +80,10 @@ const structuredData = {
   url: 'https://space-sign.ai/ai-document-review',
   image: 'https://space-sign.ai/images/spacesign-ai-document-review-hero.jpg',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
+    '@id': 'https://space-sign.ai/#organization',
   },
   publisher: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   featureList: [
     'Automated Document Analysis',

@@ -91,13 +91,7 @@ const structuredData = {
   url: 'https://space-sign.ai/de/online-notar-dienste',
   image: 'https://space-sign.ai/images/spacesign-notary-hero.jpg',
   provider: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   areaServed: {
     '@type': 'Place',

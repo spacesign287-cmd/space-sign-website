@@ -382,7 +382,7 @@ export default function ENotarization() {
                 What is Remote Online Notarization (RON)?
               </h3>
               <p className="text-gray-600">
-                Remote Online Notarization (RON) allows you to get documents notarized online through a secure video call with a licensed notary. It's legally valid, fully compliant with state regulations, and eliminates the need for in-person meetings.
+                Remote Online Notarization (RON) allows you to get documents notarized online through a secure video call with a licensed notary. It is legally valid, fully compliant with state regulations, and eliminates the need for in-person meetings.
               </p>
             </div>
 

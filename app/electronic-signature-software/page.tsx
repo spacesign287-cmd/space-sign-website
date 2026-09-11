@@ -97,17 +97,10 @@ const structuredData = {
   image: 'https://space-sign.ai/images/spacesign-esignature-hero.jpg',
   screenshot: 'https://space-sign.ai/images/spacesign-esignature-interface.jpg',
   author: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    url: 'https://space-sign.ai',
+    '@id': 'https://space-sign.ai/#organization',
   },
   publisher: {
-    '@type': 'Organization',
-    name: 'SpaceSign Inc.',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   featureList: [
     'AI-Powered Contract Analysis',
@@ -130,8 +123,7 @@ const structuredData = {
     url: 'https://space-sign.ai/pricing',
     description: 'Free trial with premium plans available',
     seller: {
-      '@type': 'Organization',
-      name: 'SpaceSign Inc.',
+      '@id': 'https://space-sign.ai/#organization',
     },
   },
   aggregateRating: {

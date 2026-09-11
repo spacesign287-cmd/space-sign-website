@@ -15,8 +15,9 @@ interface WebSiteSchemaProps {
   url?: string;
   description?: string;
   publisher?: {
-    '@type': 'Organization';
-    name: string;
+    '@type'?: string;
+    '@id'?: string;
+    name?: string;
     logo?: {
       '@type': 'ImageObject';
       url: string;
@@ -31,12 +32,7 @@ export default function WebSiteSchema({
   url = 'https://space-sign.ai',
   description = 'AI-powered contract analysis and electronic signature platform. Analyze documents with AI, detect risks, extract clauses, and sign securely.',
   publisher = {
-    '@type': 'Organization',
-    name: 'SpaceSign',
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
-    },
+    '@id': 'https://space-sign.ai/#organization',
   },
   potentialAction,
 }: WebSiteSchemaProps) {

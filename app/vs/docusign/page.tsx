@@ -4,7 +4,7 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Space Sign vs DocuSign 2026: Better, Cheaper Alternative with AI | Full Comparison',
+  title: 'SpaceSign vs DocuSign 2026: AI-Powered Alternative',
   description: 'SpaceSign vs DocuSign comparison: pricing, AI features, security, and ease of use. Side-by-side analysis of plans, contract tools, and compliance.',
   keywords: 'space sign vs docusign, docusign alternative, docusign competitor, better than docusign, cheaper than docusign, docusign pricing comparison, switch from docusign, docusign vs space sign, ai esignature alternative, docusign replacement',
   openGraph: {

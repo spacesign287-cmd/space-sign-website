@@ -158,6 +158,7 @@ export default function RootLayout({
           {JSON.stringify({
             '@context': 'https://schema.org',
             '@type': ['Organization', 'SoftwareApplication'],
+            '@id': 'https://space-sign.ai/#organization',
             name: 'SpaceSign',
             alternateName: 'Space Sign AI',
             url: 'https://space-sign.ai',
@@ -176,12 +177,10 @@ export default function RootLayout({
             operatingSystem: 'Web-based',
             releaseDate: '2024-01-01',
             author: {
-              '@type': 'Organization',
-              name: 'Space Sign Inc.',
+              '@id': 'https://space-sign.ai/#organization',
             },
             publisher: {
-              '@type': 'Organization',
-              name: 'Space Sign Inc.',
+              '@id': 'https://space-sign.ai/#organization',
             },
             featureList: [
               'AI Contract Analysis',
@@ -310,14 +309,13 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/electronic-signature-software#service',
               serviceType: 'Electronic Signature',
               name: 'SpaceSign E-Signature',
               description:
                 'AI-powered electronic signature platform enabling secure, legally binding document signing with automated field detection, role-based workflows, and tamper-evident audit trails.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
@@ -328,14 +326,13 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/products/iam#service',
               serviceType: 'Contract Lifecycle Management',
               name: 'SpaceSign Contract Lifecycle Management',
               description:
                 'End-to-end contract lifecycle management with AI clause extraction, automated renewal tracking, obligation monitoring, and team collaboration workflows.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
@@ -346,14 +343,13 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/ai-contract-analysis#service',
               serviceType: 'AI Contract Analysis',
               name: 'SpaceSign AI Contract Analysis',
               description:
                 'AI-powered contract review that automatically extracts clauses, detects risks, identifies key obligations, and provides conversational document chat with cited answers.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
@@ -364,14 +360,13 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/products/ai-document-intelligence#service',
               serviceType: 'Document Intelligence',
               name: 'SpaceSign Document Intelligence',
               description:
                 'Automated document analysis using AI to read, understand, and extract insights from contracts, NDAs, leases, and other business documents with batch processing support.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
@@ -382,14 +377,13 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/online-notary-services#service',
               serviceType: 'Online Notarization',
               name: 'SpaceSign Online Notary Services',
               description:
                 'Remote Online Notarization (RON) via secure video call with AI-powered pre-notarization document analysis, identity verification, and tamper-evident digital seals.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
@@ -400,20 +394,36 @@ export default function RootLayout({
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
+              '@id': 'https://space-sign.ai/products/iam#service-workflow',
               serviceType: 'Contract Workflow Automation',
               name: 'SpaceSign Contract Workflow',
               description:
                 'Automated contract workflows with sequential and parallel signing routes, conditional approvals, smart reminders, and real-time status tracking across teams.',
               provider: {
-                '@type': 'Organization',
-                name: 'SpaceSign',
-                url: 'https://space-sign.ai',
+                '@id': 'https://space-sign.ai/#organization',
               },
               areaServed: {
                 '@type': 'AdministrativeArea',
                 name: 'Worldwide',
               },
-              url: 'https://space-sign.ai/electronic-signature-software',
+              url: 'https://space-sign.ai/products/iam',
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              '@id': 'https://space-sign.ai/self-hosted#service',
+              serviceType: 'Self-hosted E-signature',
+              name: 'SpaceSign Self-hosted E-signature',
+              description:
+                'Deploy SpaceSign electronic signature and contract intelligence platform on your own infrastructure for maximum data control, compliance, and customization.',
+              provider: {
+                '@id': 'https://space-sign.ai/#organization',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              url: 'https://space-sign.ai/self-hosted',
             },
           ])}
         </Script>
@@ -427,8 +437,7 @@ export default function RootLayout({
             description:
               'AI-powered contract analysis and electronic signature platform. Analyze documents with AI, detect risks, extract clauses, and sign securely.',
             publisher: {
-              '@type': 'Organization',
-              name: 'SpaceSign',
+              '@id': 'https://space-sign.ai/#organization',
               logo: {
                 '@type': 'ImageObject',
                 url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
