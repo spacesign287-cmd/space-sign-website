@@ -238,6 +238,48 @@ export default function RootLayout({
               softwareRequirements: 'Web Browser',
               permissions: 'Document Management, Electronic Signatures',
             },
+            isBasedOn: {
+              '@type': 'SoftwareApplication',
+              name: 'VeritasGraph',
+              applicationCategory: 'KnowledgeGraph',
+              description: 'Knowledge-graph-powered source-attribution framework for attributed AI insights.',
+              url: 'https://space-sign.ai/trust',
+            },
+          })}
+        </Script>
+        <Script id="veritasgraph-schema" type="application/ld+json" strategy="afterInteractive">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'SoftwareApplication',
+            '@id': 'https://space-sign.ai/trust#veritasgraph',
+            name: 'VeritasGraph',
+            alternateName: 'VeritasGraph Source Attribution Framework',
+            applicationCategory: ['BusinessApplication', 'KnowledgeManagement'],
+            description: 'Knowledge-graph-powered source-attribution framework that makes every AI signage analytics recommendation traceable. Every recommendation shows its source — from raw data ingest through knowledge-graph assembly to attributed output.',
+            url: 'https://space-sign.ai/trust',
+            softwareHelp: {
+              '@type': 'CreativeWork',
+              name: 'VeritasGraph Documentation',
+              url: 'https://space-sign.ai/trust',
+            },
+            isPartOf: {
+              '@type': 'SoftwareApplication',
+              name: 'SpaceSign AI Platform',
+              url: 'https://space-sign.ai',
+            },
+            featureList: [
+              'Knowledge-Graph Source Attribution',
+              'Attributed AI Insights',
+              'Full Data Lineage',
+              'Auditable Reasoning Paths',
+              'Entity-Relationship Mapping',
+            ],
+            operatingSystem: 'Web-based',
+            subjectOf: {
+              '@type': 'WebPage',
+              name: 'Trust & Source Attribution — AI Signage Analytics',
+              url: 'https://space-sign.ai/trust',
+            },
           })}
         </Script>
         <Script id="global-faq-schema" type="application/ld+json" strategy="afterInteractive">

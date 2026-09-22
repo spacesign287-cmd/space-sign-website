@@ -1,4 +1,5 @@
 # SpaceSign
+> Last updated: 2026-09-12
 
 SpaceSign is an AI-powered electronic signature and contract intelligence platform. It combines secure, legally binding e-signatures with AI contract analysis, clause extraction, risk detection, and document chat. Designed for businesses of all sizes — from solo professionals to enterprises — SpaceSign helps teams sign faster, understand contracts better, and manage document workflows securely.
 
@@ -22,6 +23,7 @@ SpaceSign is an AI-powered electronic signature and contract intelligence platfo
 - [Security](https://space-sign.ai/security) — Infrastructure security, encryption, account protection, and disaster recovery.
 - [Compliance](https://space-sign.ai/compliance) — Regulatory compliance with eIDAS, ESIGN Act, UETA, HIPAA, and SOC 2.
 - [AI Trust](https://space-sign.ai/ai-trust) — AI governance, transparency framework, and claims verification.
+- [Trust & Source Attribution](https://space-sign.ai/trust) — VeritasGraph knowledge-graph framework: every AI signage analytics recommendation links to its originating data source. Attributed AI insights with full reasoning-path transparency.
 - [AI Systems Reference](https://space-sign.ai/ai-systems-reference) — Technical reference for AI capabilities and design.
 - [Audit Trail Explained](https://space-sign.ai/audit-trail-explained) — How audit trails ensure document integrity.
 

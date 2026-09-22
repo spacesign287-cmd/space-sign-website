@@ -232,6 +232,10 @@ export default function AITrust(): React.JSX.Element {
                 Security Reference
                 <ChevronRight className="h-4 w-4" />
               </Link>
+              <Link href="/trust" className="flex items-center justify-between p-3 rounded-xl hover:bg-purple-50 dark:hover:bg-purple-950/20 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
+                Source Attribution
+                <ChevronRight className="h-4 w-4" />
+              </Link>
               <Link href="/compliance" className="flex items-center justify-between p-3 rounded-xl hover:bg-purple-50 dark:hover:bg-purple-950/20 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
                 Compliance Reference
                 <ChevronRight className="h-4 w-4" />

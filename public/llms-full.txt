@@ -85,6 +85,29 @@ Visit https://space-sign.ai for current pricing details.
 - Role-based access controls for team environments
 - Automatic document retention policies
 
+## VeritasGraph — Source Attribution Framework
+
+SpaceSign is powered by VeritasGraph, a knowledge-graph-based source-attribution framework that makes every AI insight traceable and verifiable.
+
+### How VeritasGraph Works
+
+1. **Data Ingest** — Location signals, foot traffic counts, demographic overlays, and real-time environmental data enter the pipeline.
+2. **Knowledge Graph Assembly** — Entities and relationships are mapped. Signage locations, audience segments, and performance signals become connected nodes.
+3. **Model Processing** — The AI signage analytics engine processes the knowledge graph — pattern detection, anomaly flagging, and optimization scoring against historical benchmarks.
+4. **Attributed Output** — Every recommendation ships with its source chain: which nodes contributed, which edges mattered, and the confidence score.
+5. **User Verification** — Click through any insight to trace the full reasoning path — from raw data point to the final recommendation on your screen.
+
+### Key Principles
+
+- **Transparency** — No black-box AI. Every output traces to its input.
+- **Attribution** — Source data linked at the insight level.
+- **Verifiability** — Users can follow the reasoning path end-to-end.
+- **Knowledge Graph** — Structured relationships, not isolated predictions.
+
+### Trust & Source Attribution
+
+Every recommendation shows its source. The VeritasGraph reasoning path is documented at https://space-sign.ai/trust.
+
 ## Contact
 
 - Website: https://space-sign.ai
