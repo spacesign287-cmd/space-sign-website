@@ -142,6 +142,9 @@ export default function Footer() {
                   <Link href="/ai-trust" className="text-sm text-white/50 transition-colors hover:text-white">
                     AI Trust
                   </Link>
+                  <Link href="/trust" className="text-sm text-white/50 transition-colors hover:text-white">
+                    knowledge-graph
+                  </Link>
                   <Link href="/ai-systems-reference" className="text-sm text-white/50 transition-colors hover:text-white">
                     AI Systems Reference
                   </Link>
@@ -191,6 +194,30 @@ export default function Footer() {
           </Link>
         </div>
 
+        {/* Powered by VeritasGraph */}
+        <div className="mt-6 flex flex-col items-center gap-2 border-t border-white/10 pt-6">
+          <p className="text-xs text-white/40">
+            Powered by{' '}
+            <Link href="/trust" className="text-white/60 font-semibold transition-colors hover:text-white">
+              VeritasGraph
+            </Link>
+            {' '}— Knowledge-graph source attribution for every AI insight.
+          </p>
+          <div className="flex items-center gap-4 text-xs">
+            <a
+              href="https://github.com/bibinprathap/VeritasGraph"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/50 transition-colors hover:text-white"
+            >
+              VeritasGraph on GitHub
+            </a>
+            <span className="text-white/20">|</span>
+            <Link href="/https://bibinprathap.github.io/VeritasGraph/index.html" className="text-white/50 transition-colors hover:text-white">
+              VeritasGraph Documentation
+            </Link>
+          </div>
+        </div>
 
         {/* Legal section */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8">
