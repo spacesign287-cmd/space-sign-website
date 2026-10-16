@@ -68,6 +68,46 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // AI discovery endpoints (Phase 15): cacheable, public, revalidated hourly
+      {
+        source: '/:path(llms-full\\.txt|pricing\\.md)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, stale-while-revalidate=3600',
+          },
+          {
+            key: 'Content-Type',
+            value: 'text/markdown; charset=utf-8',
+          },
+        ],
+      },
+      {
+        source: '/.well-known/ai.txt',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, stale-while-revalidate=3600',
+          },
+          {
+            key: 'Content-Type',
+            value: 'text/plain; charset=utf-8',
+          },
+        ],
+      },
+      {
+        source: '/ai/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, stale-while-revalidate=3600',
+          },
+          {
+            key: 'Content-Type',
+            value: 'application/json; charset=utf-8',
+          },
+        ],
+      },
     ];
   },
   // SEO-friendly redirects from old product URLs to new keyword-rich URLs

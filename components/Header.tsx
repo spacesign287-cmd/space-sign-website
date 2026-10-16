@@ -68,7 +68,7 @@ export default function Header() {
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const [activeProductCategory, setActiveProductCategory] = useState<string>('Platform');
-  const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
+  const SIGN_IN_PATH = 'https://sign.pmspace.ai/signin';
   const PRICING_PATH = '/pricing';
   const BOOK_DEMO_PATH = '/request-a-demo';
 

@@ -683,7 +683,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             title: post.title,
             description: post.description,
             type: 'article',
-            images: [post.image],
+            siteName: 'SpaceSign',
+            locale: 'zh_CN',
+            url: `https://space-sign.ai/chinese/blog/${slug}`,
+            images: [
+              {
+                url: post.image || '/images/spacesign-og-image.jpg',
+                width: 1200,
+                height: 630,
+                alt: post.title,
+              },
+            ],
+        },
+        twitter: {
+            card: 'summary_large_image',
+            title: post.title,
+            description: post.description,
+            images: [post.image || '/images/spacesign-twitter-card.jpg'],
+            creator: '@spacesign',
+        },
+        robots: {
+            index: true,
+            follow: true,
+            googleBot: {
+              index: true,
+              follow: true,
+              'max-video-preview': -1,
+              'max-image-preview': 'large',
+              'max-snippet': -1,
+            },
         },
     };
 }

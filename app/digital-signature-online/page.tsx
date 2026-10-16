@@ -37,8 +37,15 @@ export const metadata: Metadata = {
     description: 'Create digital signatures online for free. AI-powered signing, legally binding in 50+ countries.',
   },
   alternates: {
-    canonical: '/digital-signature-online',
-  },
+        canonical: '/digital-signature-online',
+        languages: {
+            'en': 'https://space-sign.ai/digital-signature-online',
+            'de': 'https://space-sign.aiundefined',
+            'ja': 'https://space-sign.aiundefined',
+            'zh': 'https://space-sign.aiundefined',
+            'x-default': 'https://space-sign.ai/digital-signature-online',
+        },
+    },
   robots: {
     index: true,
     follow: true,

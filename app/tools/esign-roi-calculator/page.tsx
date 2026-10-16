@@ -13,8 +13,15 @@ export const metadata: Metadata = {
     'electronic signature savings calculator',
   ],
   alternates: {
-    canonical: 'https://space-sign.ai/tools/esign-roi-calculator',
-  },
+        canonical: 'https://space-sign.ai/tools/esign-roi-calculator',
+        languages: {
+            'en': 'https://space-sign.ai/https://space-sign.ai/tools/esign-roi-calculator',
+            'de': 'https://space-sign.ai/de/https://space-sign.ai/tools/esign-roi-calculator',
+            'ja': 'https://space-sign.ai/ja-jp/https://space-sign.ai/tools/esign-roi-calculator',
+            'zh': 'https://space-sign.ai/chinese/https://space-sign.ai/tools/esign-roi-calculator',
+            'x-default': 'https://space-sign.ai/https://space-sign.ai/tools/esign-roi-calculator',
+        },
+    },
 };
 
 export default function ESignatureROICalculatorPage() {

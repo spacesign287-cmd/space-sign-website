@@ -111,6 +111,9 @@ export default function Footer() {
                   <Link href="/compare" className="text-sm text-white/50 transition-colors hover:text-white">
                     Compare
                   </Link>
+                  <Link href="/alternatives" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Alternatives
+                  </Link>
                 </div>
               </div>
               <div>
@@ -130,6 +133,9 @@ export default function Footer() {
                   </Link>
                   <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
                     Blog
+                  </Link>                  
+                  <Link href="/tools" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Tools
                   </Link>
                   <Link href="/videos" className="text-sm text-white/50 transition-colors hover:text-white">
                     Video

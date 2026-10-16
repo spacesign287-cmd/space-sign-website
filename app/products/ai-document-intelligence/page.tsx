@@ -6,7 +6,47 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
   description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — 95%+ accuracy. See differences and risks instantly. Try free.',
-  keywords: 'ai document analysis, document chat, metadata extraction, ai document comparison, contract intelligence, document ai, pace ai, clause extraction, document insights',
+  keywords: [
+    'AI document analysis',
+    'document chat AI',
+    'metadata extraction',
+    'contract intelligence',
+    'clause extraction',
+    'SpaceSign PACE AI',
+  ],
+  openGraph: {
+    title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
+    description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — 95%+ accuracy. Try free.',
+    type: 'website',
+    siteName: 'SpaceSign',
+    url: 'https://space-sign.ai/products/ai-document-intelligence',
+    images: [
+      {
+        url: '/images/spacesign-ai-contract-analysis-og.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'SpaceSign AI Document Intelligence',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
+    description: 'PACE AI extracts metadata, analyzes clauses, and lets you chat with contracts — 95%+ accuracy.',
+    images: ['/images/spacesign-twitter-card.jpg'],
+    creator: '@spacesign',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   alternates: {
         canonical: '/products/ai-document-intelligence',
         languages: {

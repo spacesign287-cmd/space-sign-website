@@ -12,13 +12,19 @@ interface CaseStudyPostProps {
     author: string;
     authorRole: string;
     date: string;
+    datePublishedISO?: string;
     lastModified?: string;
+    lastModifiedISO?: string;
     readTime: string;
     category: string;
     tags: string[];
     image?: string;
     client: string;
     industry: string;
+    projectType?: string;
+    location?: string;
+    workPerformed?: string;
+    deliverables?: string[];
     challenge: string;
     solution: string;
     results: { metric: string; value: string; description: string }[];
@@ -28,6 +34,17 @@ interface CaseStudyPostProps {
 
 export default function CaseStudyPost({ post, slug }: CaseStudyPostProps) {
   const [copied, setCopied] = useState(false);
+
+  // ISO dates matching the Article schema in app/case-studies/[slug]/page.tsx.
+  const toISODate = (input: string | undefined, fallback: string): string => {
+    if (!input) return fallback;
+    if (/^\d{4}-\d{2}-\d{2}/.test(input)) return input.slice(0, 10);
+    const d = new Date(input);
+    if (!Number.isNaN(d.getTime())) return d.toISOString().slice(0, 10);
+    return fallback;
+  };
+  const datePublishedISO = post.datePublishedISO || toISODate(post.date, '2026-01-01');
+  const dateModifiedISO = post.lastModifiedISO || (post.lastModified ? toISODate(post.lastModified, datePublishedISO) : datePublishedISO);
 
   const handleCopyLink = () => {
     navigator.clipboard.writeText(window.location.href);
@@ -246,7 +263,12 @@ export default function CaseStudyPost({ post, slug }: CaseStudyPostProps) {
             </div>
             <span className="flex items-center gap-1">
               <Calendar className="h-4 w-4" />
-              {post.date}
+              <time dateTime={datePublishedISO}>{post.date}</time>
+              {post.lastModified && (
+                <span className="ml-2 text-purple-200/80">
+                  (updated <time dateTime={dateModifiedISO}>{post.lastModified}</time>)
+                </span>
+              )}
             </span>
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
@@ -256,7 +278,8 @@ export default function CaseStudyPost({ post, slug }: CaseStudyPostProps) {
         </div>
       </section>
 
-      {/* Key Results Bar */}
+      {/* Key Results Bar — values below are rendered verbatim from post.results,
+          so no metric exists in JSON-LD that isn't visible on the page. */}
       <section className="bg-white border-b border-gray-200 py-8">
         <div className="container mx-auto max-w-4xl px-6">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
@@ -266,6 +289,74 @@ export default function CaseStudyPost({ post, slug }: CaseStudyPostProps) {
                 <p className="text-sm text-gray-500 mt-1">{result.metric}</p>
               </div>
             ))}
+          </div>
+          <p className="text-xs text-gray-500 mt-6 text-center max-w-2xl mx-auto">
+            Client-reported outcomes from the engagement described below. Figures reflect the client&apos;s internal measurement at time of publication and have not been independently audited.
+          </p>
+        </div>
+      </section>
+
+      {/* Project evidence facts — structured Challenge / Solution / Work / Deliverables */}
+      <section className="bg-gray-50 border-b border-gray-200 py-8">
+        <div className="container mx-auto max-w-4xl px-6">
+          <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+            <div>
+              <dt className="font-semibold text-gray-900">Client</dt>
+              <dd className="text-gray-700 mt-1">{post.client}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-gray-900">Project type</dt>
+              <dd className="text-gray-700 mt-1">{post.projectType || post.industry}</dd>
+            </div>
+            {post.location && (
+              <div>
+                <dt className="font-semibold text-gray-900">Location</dt>
+                <dd className="text-gray-700 mt-1">{post.location}</dd>
+              </div>
+            )}
+            <div>
+              <dt className="font-semibold text-gray-900">Published</dt>
+              <dd className="text-gray-700 mt-1">
+                <time dateTime={datePublishedISO}>{post.date}</time>
+                {post.lastModified ? (
+                  <>
+                    {' '}(updated <time dateTime={dateModifiedISO}>{post.lastModified}</time>)
+                  </>
+                ) : null}
+              </dd>
+            </div>
+          </dl>
+          {(post.workPerformed || (post.deliverables && post.deliverables.length > 0)) && (
+            <div className="mt-6 grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+              {post.workPerformed && (
+                <div>
+                  <dt className="font-semibold text-gray-900">Work performed</dt>
+                  <dd className="text-gray-700 mt-1 leading-relaxed">{post.workPerformed}</dd>
+                </div>
+              )}
+              {post.deliverables && post.deliverables.length > 0 && (
+                <div>
+                  <dt className="font-semibold text-gray-900">Deliverables</dt>
+                  <dd className="mt-1">
+                    <ul className="list-disc ml-4 space-y-1 text-gray-700">
+                      {post.deliverables.map((d) => (
+                        <li key={d}>{d}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              )}
+            </div>
+          )}
+          <div className="mt-6 grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+            <div>
+              <dt className="font-semibold text-gray-900">Challenge</dt>
+              <dd className="text-gray-700 mt-1 leading-relaxed line-clamp-none">{post.challenge.slice(0, 320)}{post.challenge.length > 320 ? '…' : ''}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-gray-900">Solution</dt>
+              <dd className="text-gray-700 mt-1 leading-relaxed">{post.solution.slice(0, 320)}{post.solution.length > 320 ? '…' : ''}</dd>
+            </div>
           </div>
         </div>
       </section>

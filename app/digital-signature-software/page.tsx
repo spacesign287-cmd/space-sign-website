@@ -54,6 +54,13 @@ export const metadata: Metadata = {
   },
   alternates: {
         canonical: '/digital-signature-software',
+        languages: {
+            'en': 'https://space-sign.ai/digital-signature-software',
+            'de': 'https://space-sign.aiundefined',
+            'ja': 'https://space-sign.aiundefined',
+            'zh': 'https://space-sign.aiundefined',
+            'x-default': 'https://space-sign.ai/digital-signature-software',
+        },
     },
   robots: {
     index: true,

@@ -175,6 +175,13 @@ export default function AboutUs() {
               </li>
             ))}
           </ul>
+          <p className="mt-6 text-sm leading-relaxed text-gray-600">
+            SpaceSign is designed to comply with the ESIGN Act, UETA, and eIDAS. Certification details (such as SOC 2 or HIPAA) are being finalized — see the{' '}
+            <Link href="/compliance" className="font-medium text-[#373B6B] underline underline-offset-2">Compliance Center</Link>,{' '}
+            <Link href="/security" className="font-medium text-[#373B6B] underline underline-offset-2">Security Reference</Link>, and{' '}
+            <Link href="/audit-trail-explained" className="font-medium text-[#373B6B] underline underline-offset-2">how audit trails work</Link>{' '}
+            for current status, or contact <a href="mailto:info@spaceaiapp.com" className="font-medium text-[#373B6B] underline underline-offset-2">info@spaceaiapp.com</a>.
+          </p>
         </Section>
 
         {/* FAQ */}
@@ -183,7 +190,7 @@ export default function AboutUs() {
             {[
               { q: 'What is SpaceSign?', a: 'SpaceSign is an AI-powered electronic signature and contract management platform that combines legally binding digital signatures with automated document analysis for education, construction, and field services.' },
               { q: 'How does SpaceSign differ from DocuSign?', a: 'SpaceSign offers built-in AI contract analysis, risk detection, and document chat at 40-60% lower cost than DocuSign, with a free tier and setup in under 5 minutes.' },
-              { q: 'Is SpaceSign compliant with e-signature laws?', a: 'Yes. SpaceSign complies with ESIGN Act, UETA, and eIDAS regulations, ensuring electronic signatures carry full legal weight in the US, EU, and 60+ countries.' },
+              { q: 'Is SpaceSign compliant with e-signature laws?', a: 'SpaceSign is designed to comply with the ESIGN Act, UETA, and eIDAS — the e-signature legal frameworks of the US and EU. See the Compliance Center for current status.' },
               { q: 'What industries does SpaceSign serve?', a: 'SpaceSign serves education, construction, field services, healthcare, real estate, and government organizations needing mobile-first digital signing workflows.' },
             ].map((faq) => (
               <details key={faq.q} className="bg-white/80 rounded-xl p-6 border border-[#4A4F80]/20 shadow-sm">
