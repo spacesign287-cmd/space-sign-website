@@ -1,17 +1,19 @@
-# All crawlers
+# *
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
 Disallow: /login/
 
-# AI crawlers
+# GPTBot
 User-agent: GPTBot
 Allow: /
 
+# ClaudeBot
 User-agent: ClaudeBot
 Allow: /
 
+# PerplexityBot
 User-agent: PerplexityBot
 Allow: /
 
