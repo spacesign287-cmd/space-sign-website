@@ -73,7 +73,16 @@ export default function JapaneseFooter() {
                                         電子公証
                                     </Link>
                                     <Link href="/ja-jp/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
-                                        インテリジェント契約管理
+                                        a,a�3a�+a��a,,a,a�3a�^��`�',�r��?+
+                                    </Link>
+                                    <Link href="/ja-jp/products/ai-document-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
+                                        AI Document Intelligence
+                                    </Link>
+                                    <Link href="/ja-jp/products/comparison" className="text-sm text-white/50 transition-colors hover:text-white">
+                                        Product Comparison
+                                    </Link>
+                                    <Link href="/ja-jp/vs" className="text-sm text-white/50 transition-colors hover:text-white">
+                                        Compare
                                     </Link>
                                 </div>
                             </div>

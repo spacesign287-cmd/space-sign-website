@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/boldsign',
     languages: {
       'en': 'https://space-sign.ai/alternatives/boldsign',
-      'de': 'https://space-sign.ai/de/alternatives/boldsign',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/boldsign',
-      'zh': 'https://space-sign.ai/chinese/alternatives/boldsign',
       'x-default': 'https://space-sign.ai/alternatives/boldsign',
     },
   },

@@ -40,11 +40,8 @@ export const metadata: Metadata = {
         canonical: '/digital-signature-online',
         languages: {
             'en': 'https://space-sign.ai/digital-signature-online',
-            'de': 'https://space-sign.aiundefined',
-            'ja': 'https://space-sign.aiundefined',
-            'zh': 'https://space-sign.aiundefined',
             'x-default': 'https://space-sign.ai/digital-signature-online',
-        },
+          },
     },
   robots: {
     index: true,

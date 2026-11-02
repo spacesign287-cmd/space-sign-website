@@ -48,9 +48,6 @@ export const metadata: Metadata = {
     canonical: '/ai-contract-analysis',
     languages: {
       'en': 'https://space-sign.ai/ai-contract-analysis',
-      'de': 'https://space-sign.ai/de/ki-vertragsanalyse',
-      'ja': 'https://space-sign.ai/ja-jp/ai-contract-analysis',
-      'zh': 'https://space-sign.ai/chinese/ai-contract-analysis',
       'x-default': 'https://space-sign.ai/ai-contract-analysis',
     },
   },

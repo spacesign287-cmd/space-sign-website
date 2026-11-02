@@ -5,11 +5,11 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/ja-jp/vs',
         languages: {
-            'en': 'https://space-sign.ai/vs',
+            'en': 'https://space-sign.ai/compare',
             'de': 'https://space-sign.ai/de/vs',
             'ja': 'https://space-sign.ai/ja-jp/vs',
             'zh': 'https://space-sign.ai/chinese/vs',
-            'x-default': 'https://space-sign.ai/vs',
+            'x-default': 'https://space-sign.ai/compare',
         },
     },
     title: 'Space Sign vs 他のプラットフォーム | 機能比較',

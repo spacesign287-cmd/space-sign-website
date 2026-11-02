@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/ironclad',
     languages: {
       'en': 'https://space-sign.ai/alternatives/ironclad',
-      'de': 'https://space-sign.ai/de/alternatives/ironclad',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/ironclad',
-      'zh': 'https://space-sign.ai/chinese/alternatives/ironclad',
       'x-default': 'https://space-sign.ai/alternatives/ironclad',
     },
   },

@@ -3,7 +3,6 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
-Disallow: /login/
 
 # GPTBot
 User-agent: GPTBot

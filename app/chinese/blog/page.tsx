@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import BlogListing from '@/components/chinese/BlogListing';
 
 export const metadata: Metadata = {
@@ -21,6 +22,17 @@ export default function ChineseBlogPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       <BlogListing />
+      <section className="container mx-auto max-w-4xl px-6 pb-16">
+        <h2 className="mb-4 text-2xl font-bold text-gray-900">More guides</h2>
+        <div className="grid gap-3 sm:grid-cols-2">
+          <Link href="/chinese/blog/self-hosting-guide-docker" className="rounded-xl border border-gray-200 bg-white p-5 font-semibold text-purple-700 hover:border-purple-300 hover:bg-purple-50">
+            Self-hosting guide with Docker
+          </Link>
+          <Link href="/chinese/blog/why-open-source-e-signatures-matter" className="rounded-xl border border-gray-200 bg-white p-5 font-semibold text-purple-700 hover:border-purple-300 hover:bg-purple-50">
+            Why open-source e-signatures matter
+          </Link>
+        </div>
+      </section>
     </main>
   );
 }

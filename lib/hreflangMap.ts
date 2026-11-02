@@ -36,16 +36,10 @@ function registerGroup(group: HreflangSet) {
   lookupMap[group.zh] = group;
 }
 
-// German duplicate of elektronische-signatur-software — maps to same hreflang group
-const deDigitalSignatureGroup: HreflangSet = {
-  en: '/electronic-signature-software',
-  de: '/de/digitale-signatur-software',
-  ja: '/ja-jp/products/e-signature',
-  zh: '/chinese/products/e-signature'
-};
-
 // EN-only pages (no DE/JA/ZH equivalent) — should only declare x-default
 const enOnlyPaths = new Set([
+  '/ai-contract-analysis',
+  '/ai-document-review',
   '/ai-systems-reference',
   '/ai-trust',
   '/audit-trail-explained',
@@ -54,6 +48,7 @@ const enOnlyPaths = new Set([
   '/contract-template-library',
   '/digital-signature-online',
   '/digital-signature-software',
+  '/esign-pdf',
   '/security',
   '/signature-readiness-checklist',
   '/social-media-platforms',
@@ -66,7 +61,6 @@ const enOnlyPaths = new Set([
 registerGroup(notaryGroup);
 registerGroup(signatureGroup);
 registerGroup(homepageGroup);
-registerGroup(deDigitalSignatureGroup);
 
 export function getHreflangSet(canonicalPath: string): HreflangSet {
   // Normalize path (ensure leading slash, no trailing slash unless it is just '/')
@@ -117,8 +111,8 @@ export function getHreflangSet(canonicalPath: string): HreflangSet {
     };
   }
 
-  // Handle /de/vs → /compare mapping
-  if (enPath === '/vs') {
+  // Handle /de/vs and /compare mapping
+  if (enPath === '/vs' || enPath === '/compare') {
     return {
       en: '/compare',
       de: '/de/vs',

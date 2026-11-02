@@ -28,9 +28,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/pandadoc',
     languages: {
       'en': 'https://space-sign.ai/alternatives/pandadoc',
-      'de': 'https://space-sign.ai/de/alternatives/pandadoc',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/pandadoc',
-      'zh': 'https://space-sign.ai/chinese/alternatives/pandadoc',
       'x-default': 'https://space-sign.ai/alternatives/pandadoc',
     },
   },

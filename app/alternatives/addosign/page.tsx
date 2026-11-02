@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/addosign',
     languages: {
       'en': 'https://space-sign.ai/alternatives/addosign',
-      'de': 'https://space-sign.ai/de/alternatives/addosign',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/addosign',
-      'zh': 'https://space-sign.ai/chinese/alternatives/addosign',
       'x-default': 'https://space-sign.ai/alternatives/addosign',
     },
   },

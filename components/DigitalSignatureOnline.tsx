@@ -562,8 +562,29 @@ export default function DigitalSignatureOnline() {
           </div>
 
           <div className="mt-8 text-center">
-            <Link href="/eidas-esign-compliance-2026" className="inline-flex items-center gap-2 text-purple-600 hover:text-purple-700 font-semibold">
+            <Link href="/blog/eidas-esign-compliance-2026" className="inline-flex items-center gap-2 text-purple-600 hover:text-purple-700 font-semibold">
               Read our full compliance guide <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* RELATED RESOURCES */}
+      <section className="py-12 bg-gray-50 border-t border-gray-100">
+        <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Related Resources</h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <Link href="/create-digital-signature" className="rounded-xl border border-gray-200 bg-white p-5 text-purple-700 font-semibold hover:border-purple-300 hover:bg-purple-50 transition-colors">
+              Create a digital signature
+            </Link>
+            <Link href="/pdf-sign" className="rounded-xl border border-gray-200 bg-white p-5 text-purple-700 font-semibold hover:border-purple-300 hover:bg-purple-50 transition-colors">
+              Sign a PDF online
+            </Link>
+            <Link href="/ai-document-review" className="rounded-xl border border-gray-200 bg-white p-5 text-purple-700 font-semibold hover:border-purple-300 hover:bg-purple-50 transition-colors">
+              AI document review
+            </Link>
+            <Link href="/tools" className="rounded-xl border border-gray-200 bg-white p-5 text-purple-700 font-semibold hover:border-purple-300 hover:bg-purple-50 transition-colors">
+              Free e-signature tools
             </Link>
           </div>
         </div>

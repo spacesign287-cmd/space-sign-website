@@ -37,8 +37,8 @@ const industriesItems: MenuItem[] = [
 
 const productsMenuItems: { [key: string]: MenuItem[] } = {
     'Plattform': [
-        { name: 'E-Signatur', href: '/de/products/e-signature', icon: Signature, description: 'Elektronische Dokumente einfach senden, signieren und verwalten.' },
-        { name: 'E-Notarisierung', href: '/de/products/e-notarization', icon: Computer, description: 'Dokumente bequem und sicher digital notariell beglaubigen.' },
+        { name: 'E-Signatur', href: '/de/elektronische-signatur-software', icon: Signature, description: 'Elektronische Dokumente einfach senden, signieren und verwalten.' },
+        { name: 'E-Notarisierung', href: '/de/online-notar-dienste', icon: Computer, description: 'Dokumente bequem und sicher digital notariell beglaubigen.' },
         { name: 'Intelligentes Vertragsmanagement', href: '/de/products/iam', icon: TrendingUp, description: 'Vertragsprozesse mit KI-gestützten Tools optimieren.' },
         { name: 'KI-Dokumentenintelligenz', href: '/de/products/ai-document-intelligence', icon: Sparkles, description: 'Metadaten extrahieren, mit Dokumenten chatten, Klauseln analysieren mit PACE AI.' },
     ],
@@ -186,7 +186,7 @@ export default function GermanHeader() {
                             <div className="hidden items-center gap-4 lg:flex" ref={dropdownRef}>
                                 {/* Products Dropdown */}
                                 <div className="relative group" onMouseEnter={handleProductsMouseEnter} onMouseLeave={handleProductsMouseLeave}>
-                                    <Link href="/de/products/e-signature" className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2" onClick={() => { setShowProducts(false); setHoveredProducts(false); }}>
+                                    <Link href="/de/elektronische-signatur-software" className="flex items-center gap-1 text-white/70 transition-colors hover:text-white cursor-pointer relative py-2" onClick={() => { setShowProducts(false); setHoveredProducts(false); }}>
                                         Produkte
                                         <div className={`transition-transform duration-200 ${showProducts ? 'rotate-180' : ''}`}>
                                             <ChevronDown className="w-4 h-4" />

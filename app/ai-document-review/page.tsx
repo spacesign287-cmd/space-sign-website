@@ -48,9 +48,6 @@ export const metadata: Metadata = {
     canonical: '/ai-document-review',
     languages: {
       'en': 'https://space-sign.ai/ai-document-review',
-      'de': 'https://space-sign.ai/de/ki-dokumentenpruefung',
-      'ja': 'https://space-sign.ai/ja-jp/ai-document-review',
-      'zh': 'https://space-sign.ai/chinese/ai-document-review',
       'x-default': 'https://space-sign.ai/ai-document-review',
     },
   },

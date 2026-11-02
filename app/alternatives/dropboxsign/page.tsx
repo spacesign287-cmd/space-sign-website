@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/dropboxsign',
     languages: {
       'en': 'https://space-sign.ai/alternatives/dropboxsign',
-      'de': 'https://space-sign.ai/de/alternatives/dropboxsign',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/dropboxsign',
-      'zh': 'https://space-sign.ai/chinese/alternatives/dropboxsign',
       'x-default': 'https://space-sign.ai/alternatives/dropboxsign',
     },
   },

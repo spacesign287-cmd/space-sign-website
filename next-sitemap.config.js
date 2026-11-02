@@ -1,53 +1,52 @@
 const fs = require('fs');
 const pathModule = require('path');
+const lastmodMap = require('./lib/sitemap-lastmod.json');
 
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
   siteUrl: 'https://space-sign.ai',
   generateRobotsTxt: true,
   sitemapSize: 5000,
+  autoLastmod: false,
   changefreq: 'weekly',
   priority: 0.7,
   exclude: [
-    // Non-canonical URLs — redirected via next.config.ts 301s
+    // Permanent redirect sources in next.config.ts (must not be indexed)
     '/digital-signature-software',
     '/digital-signature-software/*',
     '/products/e-signature',
     '/products/e-signature/*',
-    '/products/e-notarization',
-    '/products/e-notarization/*',
+    '/products/esignature',
+    '/products/esignature/*',
     '/products/digital-signature',
     '/products/digital-signature/*',
+    '/products/e-notarization',
+    '/products/e-notarization/*',
+    '/products/notarization',
+    '/products/notarization/*',
     '/products/digital-notary',
     '/products/digital-notary/*',
     '/products/ron',
     '/products/ron/*',
-    // Also exclude for all locales
-    '/de/digital-signature-software',
-    '/de/digital-signature-software/*',
+    '/de/digitale-signatur-software',
     '/de/products/e-signature',
-    '/de/products/e-signature/*',
     '/de/products/e-notarization',
-    '/de/products/e-notarization/*',
-    '/ja-jp/digital-signature-software',
-    '/ja-jp/digital-signature-software/*',
-    '/ja-jp/products/e-signature',
-    '/ja-jp/products/e-signature/*',
-    '/ja-jp/products/e-notarization',
-    '/ja-jp/products/e-notarization/*',
-    '/chinese/digital-signature-software',
-    '/chinese/digital-signature-software/*',
-    '/chinese/products/e-signature',
-    '/chinese/products/e-signature/*',
-    '/chinese/products/e-notarization',
-    '/chinese/products/e-notarization/*',
+    '/vs',
+    // Private and non-indexable routes.
+    // /login and /login/verify rely on page-level noindex (see app/login/layout.tsx)
+    // and are intentionally not disallowed in robots.txt so crawlers can read it.
+    '/login',
+    '/login/*',
+    '/contract-starter-kit/thank-you',
   ],
   robotsTxtOptions: {
     policies: [
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin/', '/api/', '/login/'],
+        // Do not disallow auth screens here: robots rules are not access control,
+        // and blocked URLs cannot surface their noindex directive.
+        disallow: ['/admin/', '/api/'],
       },
       {
         userAgent: 'GPTBot',
@@ -98,10 +97,13 @@ module.exports = {
         const slugMatch = path.match(/\/(?:de\/|ja-jp\/|chinese\/)?blog\/(.+)$/);
         if (slugMatch) {
           const slug = slugMatch[1];
-          const slugRegex = new RegExp(`"${slug}":[\\s\\S]*?lastModified:\\s*["']([^"']+)["']`);
+          const slugRegex = new RegExp(`"${slug}":[\\s\\S]*?\\n\\s{4}date:\\s*["']([^"']+)["']`);
           const dateMatch = content.match(slugRegex);
           if (dateMatch) {
-            lastmod = new Date(dateMatch[1]).toISOString();
+            const parsed = new Date(`${dateMatch[1]} UTC`);
+            if (!Number.isNaN(parsed.getTime())) {
+              lastmod = parsed.toISOString();
+            }
           }
         }
       } catch {}
@@ -112,7 +114,7 @@ module.exports = {
         loc: path,
         changefreq: config.changefreq,
         priority: priorityMap[path],
-        lastmod: lastmod || (config.autoLastmod ? new Date().toISOString() : undefined),
+        lastmod: lastmod || lastmodMap[path],
       };
     }
 
@@ -132,7 +134,7 @@ module.exports = {
       loc: path,
       changefreq: config.changefreq,
       priority: priority,
-      lastmod: lastmod || (config.autoLastmod ? new Date().toISOString() : undefined),
+      lastmod: lastmod || lastmodMap[path],
     };
   },
 };

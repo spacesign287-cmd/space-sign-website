@@ -219,9 +219,14 @@ export default function Footer() {
               VeritasGraph on GitHub
             </a>
             <span className="text-white/20">|</span>
-            <Link href="/https://bibinprathap.github.io/VeritasGraph/index.html" className="text-white/50 transition-colors hover:text-white">
+            <a
+              href="https://bibinprathap.github.io/VeritasGraph/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/50 transition-colors hover:text-white"
+            >
               VeritasGraph Documentation
-            </Link>
+            </a>
           </div>
         </div>
 

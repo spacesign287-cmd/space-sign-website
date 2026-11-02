@@ -10,9 +10,6 @@ export const metadata: Metadata = {
     canonical: '/esign-pdf',
     languages: {
       'en': 'https://space-sign.ai/esign-pdf',
-      'de': 'https://space-sign.ai/de/esign-pdf',
-      'ja': 'https://space-sign.ai/ja-jp/esign-pdf',
-      'zh': 'https://space-sign.ai/chinese/esign-pdf',
       'x-default': 'https://space-sign.ai/esign-pdf',
     },
   },

@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/onespan',
     languages: {
       'en': 'https://space-sign.ai/alternatives/onespan',
-      'de': 'https://space-sign.ai/de/alternatives/onespan',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/onespan',
-      'zh': 'https://space-sign.ai/chinese/alternatives/onespan',
       'x-default': 'https://space-sign.ai/alternatives/onespan',
     },
   },

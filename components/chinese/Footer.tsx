@@ -73,7 +73,16 @@ export default function ChineseFooter() {
                     电子公证
                   </Link>
                   <Link href="/chinese/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
-                    智能协议管理
+                    �T�����??�rr�r��?+
+                  </Link>
+                  <Link href="/chinese/products/ai-document-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
+                    AI Document Intelligence
+                  </Link>
+                  <Link href="/chinese/products/comparison" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Product Comparison
+                  </Link>
+                  <Link href="/chinese/vs" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Compare
                   </Link>
                 </div>
               </div>

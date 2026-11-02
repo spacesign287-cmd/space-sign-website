@@ -27,9 +27,6 @@ export const metadata: Metadata = {
     canonical: '/alternatives/signwell',
     languages: {
       'en': 'https://space-sign.ai/alternatives/signwell',
-      'de': 'https://space-sign.ai/de/alternatives/signwell',
-      'ja': 'https://space-sign.ai/ja-jp/alternatives/signwell',
-      'zh': 'https://space-sign.ai/chinese/alternatives/signwell',
       'x-default': 'https://space-sign.ai/alternatives/signwell',
     },
   },

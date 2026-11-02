@@ -119,12 +119,17 @@ const nextConfig: NextConfig = {
         destination: '/electronic-signature-software',
         permanent: true, // 301 redirect for SEO consolidation
       },
-      {
-        source: '/digital-signature-software/:path*',
-        destination: '/electronic-signature-software/:path*',
-        permanent: true,
-      },
-      // E-signature redirects
+        {
+          source: '/digital-signature-software/:path*',
+          destination: '/electronic-signature-software/:path*',
+          permanent: true,
+        },
+        {
+          source: '/de/digitale-signatur-software',
+          destination: '/de/elektronische-signatur-software',
+          permanent: true,
+        },
+        // E-signature redirects
       {
         source: '/products/e-signature',
         destination: '/electronic-signature-software',
@@ -140,22 +145,37 @@ const nextConfig: NextConfig = {
         destination: '/electronic-signature-software',
         permanent: true,
       },
-      {
-        source: '/products/digital-signature',
-        destination: '/electronic-signature-software',
-        permanent: true,
-      },
-      // E-notarization redirects
+        {
+          source: '/products/e-signature/:path*',
+          destination: '/electronic-signature-software/:path*',
+          permanent: true,
+        },
+        {
+          source: '/de/products/e-signature',
+          destination: '/de/elektronische-signatur-software',
+          permanent: true,
+        },
+        // E-notarization redirects
       {
         source: '/products/e-notarization',
         destination: '/online-notary-services',
         permanent: true,
       },
-      {
-        source: '/products/e-notarization/:path*',
-        destination: '/online-notary-services/:path*',
-        permanent: true,
-      },
+        {
+          source: '/products/e-notarization/:path*',
+          destination: '/online-notary-services/:path*',
+          permanent: true,
+        },
+        {
+          source: '/de/products/e-notarization',
+          destination: '/de/online-notar-dienste',
+          permanent: true,
+        },
+        {
+          source: '/vs',
+          destination: '/compare',
+          permanent: true,
+        },
       {
         source: '/products/notarization',
         destination: '/online-notary-services',

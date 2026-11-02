@@ -19,11 +19,8 @@ export const metadata: Metadata = {
   alternates: {
         canonical: 'https://space-sign.ai/tools/compliance-document-generator',
         languages: {
-            'en': 'https://space-sign.ai/https://space-sign.ai/tools/compliance-document-generator',
-            'de': 'https://space-sign.ai/de/https://space-sign.ai/tools/compliance-document-generator',
-            'ja': 'https://space-sign.ai/ja-jp/https://space-sign.ai/tools/compliance-document-generator',
-            'zh': 'https://space-sign.ai/chinese/https://space-sign.ai/tools/compliance-document-generator',
-            'x-default': 'https://space-sign.ai/https://space-sign.ai/tools/compliance-document-generator',
+            'en': 'https://space-sign.ai/tools/compliance-document-generator',
+            'x-default': 'https://space-sign.ai/tools/compliance-document-generator',
         },
     },
 };

@@ -6,10 +6,12 @@ import { Globe } from 'lucide-react';
 
 const footerLinks = {
     Produkte: [
-        { name: 'E-Signatur', href: '/de/products/e-signature' },
-        { name: 'E-Notarisierung', href: '/de/products/e-notarization' },
+        { name: 'E-Signatur', href: '/de/elektronische-signatur-software' },
+        { name: 'E-Notarisierung', href: '/de/online-notar-dienste' },
         { name: 'Intelligentes Vertragsmanagement', href: '/de/products/iam' },
         { name: 'KI-Dokumentenintelligenz', href: '/de/products/ai-document-intelligence' },
+        { name: 'Produktvergleich', href: '/de/products/comparison' },
+        { name: 'Anbietervergleich', href: '/de/vs' },
         { name: 'Preise', href: '/de/pricing' },
     ],
     Branchen: [
