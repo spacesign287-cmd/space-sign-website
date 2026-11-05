@@ -86,7 +86,7 @@ export default function JapaneseHero() {
                         {/* CTA Buttons */}
                         <div className="flex flex-wrap items-center gap-4 pt-6">
                             <a
-                                href="https://sign.spaceaiapp.com/signin"
+                                href="https://sign.pmspace.ai/signin"
                                 className="group flex items-center gap-2 px-8 py-3.5 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:shadow-purple-500/50 hover:scale-105 cursor-pointer"
                             >
                                 無料で署名を始める

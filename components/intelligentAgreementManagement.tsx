@@ -140,7 +140,7 @@ export default function IntelligentAgreementManagement() {
 
               <div className="flex flex-wrap gap-3">
                 <Link
-                  href="https://sign.spaceaiapp.com/signin"
+                  href="https://sign.pmspace.ai/signin"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg hover:scale-[1.01] transition-transform"
@@ -553,7 +553,7 @@ export default function IntelligentAgreementManagement() {
 
               <div className="flex items-center justify-end gap-3">
                 <Link
-                  href="https://sign.spaceaiapp.com/signin"
+                  href="https://sign.pmspace.ai/signin"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-white/10 border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition"

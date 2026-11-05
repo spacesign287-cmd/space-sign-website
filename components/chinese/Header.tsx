@@ -60,7 +60,7 @@ export default function ChineseHeader() {
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const [activeProductCategory, setActiveProductCategory] = useState<string>('平台');
-  const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
+  const SIGN_IN_PATH = 'https://sign.pmspace.ai/signin';
   const PRICING_PATH = '/chinese/pricing';
   const BOOK_DEMO_PATH = '/chinese/request-a-demo';
 

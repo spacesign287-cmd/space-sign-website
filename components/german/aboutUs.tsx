@@ -158,7 +158,7 @@ export default function GermanAboutUs() {
                     <h2 className="text-3xl font-bold text-gray-900 mb-6">Bereit loszulegen?</h2>
                     <div className="flex flex-wrap items-center justify-center gap-4">
                         <PrimaryButton href="/de/request-a-demo" icon={<Zap className="h-4 w-4" />}>Demo Anfragen</PrimaryButton>
-                        <OutlineButton href="https://sign.spaceaiapp.com/signin" icon={<Rocket className="h-4 w-4" />}>Kostenlos Testen</OutlineButton>
+                        <OutlineButton href="https://sign.pmspace.ai/signin" icon={<Rocket className="h-4 w-4" />}>Kostenlos Testen</OutlineButton>
                     </div>
                 </div>
             </div>

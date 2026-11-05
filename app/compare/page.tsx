@@ -180,7 +180,7 @@ export default function CompareHubPage() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link
-                href="https://sign.spaceaiapp.com/signin"
+                href="https://sign.pmspace.ai/signin"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-xl hover:scale-102 transition-transform"
@@ -516,7 +516,7 @@ export default function CompareHubPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link
-                  href="https://sign.spaceaiapp.com/signin"
+                  href="https://sign.pmspace.ai/signin"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 text-lg font-semibold text-purple-700 hover:scale-102 transition-transform shadow-xl"

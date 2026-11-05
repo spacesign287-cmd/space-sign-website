@@ -158,7 +158,7 @@ export default function ChineseAboutUs() {
           <h2 className="text-3xl font-bold text-gray-900 mb-6">准备开始了吗？</h2>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <PrimaryButton href="/chinese/request-a-demo" icon={<Zap className="h-4 w-4" />}>预约演示</PrimaryButton>
-            <OutlineButton href="https://sign.spaceaiapp.com/signin" icon={<Rocket className="h-4 w-4" />}>免费试用</OutlineButton>
+            <OutlineButton href="https://sign.pmspace.ai/signin" icon={<Rocket className="h-4 w-4" />}>免费试用</OutlineButton>
           </div>
         </div>
       </div>

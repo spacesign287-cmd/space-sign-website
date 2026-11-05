@@ -88,7 +88,7 @@ const digitalSignatureSchema = {
   image: 'https://space-sign.ai/images/digital-signature-software-hero.jpg',
   screenshot: 'https://space-sign.ai/images/digital-signature-interface.png',
   downloadUrl: 'https://space-sign.ai/de/digitale-signatur-software',
-  installUrl: 'https://sign.spaceaiapp.com/signup',
+  installUrl: 'https://sign.pmspace.ai/signup',
   author: {
     '@id': 'https://space-sign.ai/#organization',
   },

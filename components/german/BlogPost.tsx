@@ -284,7 +284,7 @@ export default function BlogPost({ post, slug }: BlogPostProps) {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="https://sign.spaceaiapp.com/signin"
+              href="https://sign.pmspace.ai/signin"
               className="px-8 py-3 bg-white text-purple-600 font-semibold rounded-full hover:bg-gray-100 transition-colors shadow-lg"
             >
               Kostenlose Testversion starten

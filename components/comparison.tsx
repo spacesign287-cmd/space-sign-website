@@ -181,7 +181,7 @@ export default function Comparison(): JSX.Element {
 
               <div className="flex flex-wrap gap-3 mb-6">
                 <Link
-                  href="https://sign.spaceaiapp.com/signin"
+                  href="https://sign.pmspace.ai/signin"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-sky-600 px-5 py-3 text-sm font-semibold text-white shadow hover:scale-[1.01] transition-transform"
@@ -380,7 +380,7 @@ export default function Comparison(): JSX.Element {
               Book a demo
             </Link>
             <Link
-              href="https://sign.spaceaiapp.com/signin"
+              href="https://sign.pmspace.ai/signin"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 px-6 py-3 text-base font-semibold text-gray-800 hover:bg-gray-50"
               target="_blank"
               rel="noreferrer"

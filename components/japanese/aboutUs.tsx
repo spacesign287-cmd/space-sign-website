@@ -158,7 +158,7 @@ export default function JapaneseAboutUs() {
                     <h2 className="text-3xl font-bold text-gray-900 mb-6">始める準備はできましたか？</h2>
                     <div className="flex flex-wrap items-center justify-center gap-4">
                         <PrimaryButton href="/ja-jp/request-a-demo" icon={<Zap className="h-4 w-4" />}>デモを予約</PrimaryButton>
-                        <OutlineButton href="https://sign.spaceaiapp.com/signin" icon={<Rocket className="h-4 w-4" />}>無料で試す</OutlineButton>
+                        <OutlineButton href="https://sign.pmspace.ai/signin" icon={<Rocket className="h-4 w-4" />}>無料で試す</OutlineButton>
                     </div>
                 </div>
             </div>

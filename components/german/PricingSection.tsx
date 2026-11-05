@@ -235,7 +235,7 @@ export default function GermanPricing() {
         const priceId = getPriceId();
 
         if (priceId === 'FREE_SIGNUP') {
-            router.push('https://sign.spaceaiapp.com/signin');
+            router.push('https://sign.pmspace.ai/signin');
             return;
         }
 
@@ -244,10 +244,10 @@ export default function GermanPricing() {
         }
 
         try {
-            router.push(`https://sign.spaceaiapp.com/checkout?priceId=${encodeURIComponent(priceId)}`);
+            router.push(`https://sign.pmspace.ai/checkout?priceId=${encodeURIComponent(priceId)}`);
         } catch (navErr) {
             console.error('[PricingSection] Navigation to checkout failed', navErr);
-            router.push('https://sign.spaceaiapp.com/pricing');
+            router.push('https://sign.pmspace.ai/pricing');
         }
     };
 

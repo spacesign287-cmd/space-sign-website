@@ -986,22 +986,22 @@ export default function ESignatureROICalculator() {
             </div>
 
             <div className="relative z-10">
-              <h3 className="text-lg font-bold mb-6 flex items-center gap-2">
-                <TrendingUp className="h-5 w-5 text-green-400" />
+              <h3 className="text-base sm:text-lg font-bold mb-4 sm:mb-6 flex items-center gap-2">
+                <TrendingUp className="h-5 w-5 shrink-0 text-green-400" />
                 5-Year Savings Projection
               </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-5 gap-4">
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
                 {[1, 2, 3, 4, 5].map((year) => (
                   <motion.div
                     key={year}
-                    className="text-center p-3 rounded-xl bg-white/5 border border-white/10"
+                    className="min-w-0 text-center p-2.5 sm:p-3 rounded-xl bg-white/5 border border-white/10 last:col-span-2 sm:last:col-span-1"
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.1 * year }}
                     whileHover={{ scale: 1.05, backgroundColor: 'rgba(255,255,255,0.1)' }}
                   >
                     <p className="text-xs text-gray-400 mb-1">Year {year}</p>
-                    <p className="text-xl sm:text-2xl font-extrabold text-green-400">
+                    <p className="text-base sm:text-lg lg:text-xl xl:text-2xl font-extrabold text-green-400 tabular-nums leading-tight break-words">
                       <AnimatedNumber value={results.annualSavings * year} prefix="$" />
                     </p>
                     <p className="text-[10px] text-gray-500 mt-1">cumulative</p>
@@ -1053,7 +1053,7 @@ export default function ESignatureROICalculator() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <motion.a
-              href="https://sign.spaceaiapp.com/signin"
+              href="https://sign.pmspace.ai/signin"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 text-lg font-semibold text-purple-700 shadow-xl"

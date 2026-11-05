@@ -94,7 +94,7 @@ export default function ChineseENotarization() {
 
               <div className="flex flex-wrap gap-3">
                 <Link
-                  href="https://sign.spaceaiapp.com/signin"
+                  href="https://sign.pmspace.ai/signin"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg hover:scale-[1.01] transition-transform"
@@ -228,7 +228,7 @@ export default function ChineseENotarization() {
             随时随地为您的文档进行安全、合规的公证。
           </p>
           <Link
-            href="https://sign.spaceaiapp.com/signin"
+            href="https://sign.pmspace.ai/signin"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 text-lg font-semibold text-indigo-600 shadow-lg hover:bg-gray-50 transition-colors"

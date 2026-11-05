@@ -74,7 +74,7 @@ export default function BrandFAQ() {
             Demo buchen
           </Link>
           <Link
-            href="https://sign.spaceaiapp.com/signin"
+            href="https://sign.pmspace.ai/signin"
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 px-6 py-3 text-gray-900 font-semibold hover:bg-gray-50"
             target="_blank"
             rel="noreferrer"

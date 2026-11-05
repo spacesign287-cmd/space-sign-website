@@ -132,7 +132,7 @@ export default function ChineseAILayerShowcase({
             预约演示
           </Link>
           <Link
-            href="https://sign.spaceaiapp.com/signin"
+            href="https://sign.pmspace.ai/signin"
             className={`inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3 text-base font-semibold transition ${
               isDark
                 ? "border-white/40 text-white hover:bg-white/10"

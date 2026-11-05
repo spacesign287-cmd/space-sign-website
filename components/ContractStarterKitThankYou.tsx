@@ -59,7 +59,7 @@ export default function ContractStarterKitThankYou(): React.JSX.Element {
 
           {/* Secondary: Try Space Sign Free */}
           <a
-            href="https://sign.spaceaiapp.com/signin"
+            href="https://sign.pmspace.ai/signin"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900 px-6 py-3 font-semibold text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 hover:scale-102 transition-all"

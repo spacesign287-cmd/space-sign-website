@@ -158,7 +158,7 @@ export default function AIContractAnalysisPage() {
         />
         <BreadcrumbSchema items={[
           { name: 'Home', url: 'https://space-sign.ai' },
-          { name: 'AI Contract Analysis', url: 'https://space-sign.ai/ai-contract-analysis' },
+          { name: 'AI Contract Analysis', url: 'https://space-sign.ai/' },
         ]} />
 
         {/* Breadcrumb Navigation */}
@@ -189,7 +189,7 @@ export default function AIContractAnalysisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://sign.spaceaiapp.com"
+                href="https://sign.pmspace.ai"
                 className="inline-flex items-center justify-center px-8 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition-colors"
               >
                 Start Free Trial
@@ -308,7 +308,7 @@ export default function AIContractAnalysisPage() {
               Join thousands of teams using SpaceSign to review contracts faster, catch risks earlier, and close deals with confidence.
             </p>
             <a
-              href="https://sign.spaceaiapp.com"
+              href="https://sign.pmspace.ai"
               className="inline-flex items-center justify-center px-8 py-3 bg-white text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
             >
               Start Free Trial

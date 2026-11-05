@@ -59,7 +59,7 @@ export default function JapaneseHeader() {
     const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
     const dropdownRef = useRef<HTMLDivElement>(null);
     const [activeProductCategory, setActiveProductCategory] = useState<string>('プラットフォーム');
-    const SIGN_IN_PATH = 'https://sign.spaceaiapp.com/signin';
+    const SIGN_IN_PATH = 'https://sign.pmspace.ai/signin';
     const PRICING_PATH = '/ja-jp/pricing';
     const BOOK_DEMO_PATH = '/ja-jp/request-a-demo';
     const pathname = usePathname();

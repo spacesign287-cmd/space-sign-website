@@ -175,7 +175,7 @@ export default function AIDocumentReviewPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://sign.spaceaiapp.com"
+                href="https://sign.pmspace.ai"
                 className="inline-flex items-center justify-center px-8 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition-colors"
               >
                 Start Free Trial
@@ -298,7 +298,7 @@ export default function AIDocumentReviewPage() {
               Stop spending hours on manual document review. Let AI handle the heavy lifting while your team focuses on decisions.
             </p>
             <a
-              href="https://sign.spaceaiapp.com"
+              href="https://sign.pmspace.ai"
               className="inline-flex items-center justify-center px-8 py-3 bg-white text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
             >
               Start Free Trial

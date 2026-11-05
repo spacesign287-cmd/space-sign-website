@@ -134,7 +134,7 @@ export default function LoginPage() {
             <p className="text-white/40 text-sm">
               Don&apos;t have an account?{' '}
               <a
-                href="https://sign.spaceaiapp.com/signin"
+                href="https://sign.pmspace.ai/signin"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-indigo-400 hover:text-indigo-300 font-medium"

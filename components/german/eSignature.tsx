@@ -94,7 +94,7 @@ export default function GermanESignature() {
 
                             <div className="flex flex-wrap gap-3">
                                 <Link
-                                    href="https://sign.spaceaiapp.com/signin"
+                                    href="https://sign.pmspace.ai/signin"
                                     target="_blank"
                                     rel="noreferrer"
                                     className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg hover:scale-[1.01] transition-transform"
@@ -312,7 +312,7 @@ export default function GermanESignature() {
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
                         <Link
-                            href="https://sign.spaceaiapp.com/signin"
+                            href="https://sign.pmspace.ai/signin"
                             target="_blank"
                             rel="noreferrer"
                             className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-purple-600 shadow-lg hover:scale-[1.02] transition-transform"

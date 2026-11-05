@@ -35,7 +35,7 @@ export default function LifeScience() {
                             </h1>
                             <p className="mb-5 text-lg text-gray-600 leading-relaxed max-w-xl">SPACESIGN automatisiert Life-Science-Verträge mit KI-gestützter Dokumentation und regulatorischer Compliance.</p>
                             <div className="flex flex-wrap gap-3">
-                                <Link href="https://sign.spaceaiapp.com/signin" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-6 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:from-emerald-700 hover:to-teal-700 hover:shadow-lg">Kostenlos starten<Sparkles className="h-4 w-4" /></Link>
+                                <Link href="https://sign.pmspace.ai/signin" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-6 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:from-emerald-700 hover:to-teal-700 hover:shadow-lg">Kostenlos starten<Sparkles className="h-4 w-4" /></Link>
                                 <Link href="/de/request-a-demo" className="inline-flex items-center gap-2 rounded-lg border border-gray-800 bg-white px-6 py-2.5 text-sm font-semibold text-gray-900 transition-all duration-300 hover:bg-gray-900 hover:text-white hover:shadow-lg">Demo anfordern</Link>
                             </div>
                         </motion.div>
