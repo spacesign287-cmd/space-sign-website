@@ -12,6 +12,8 @@ import {
   BarChart3,
   Fingerprint,
   Scale,
+  GitCompare,
+  ShieldAlert,
 } from 'lucide-react';
 
 
@@ -69,6 +71,28 @@ const tools = [
     gradient: 'from-indigo-50 to-violet-100/50',
     borderColor: 'border-indigo-200/60',
     iconColor: 'text-indigo-600',
+    badge: 'New',
+  },
+  {
+    icon: GitCompare,
+    title: 'Contract Comparison',
+    description:
+      'Compare two contract versions to highlight added, removed, and modified clauses plus changes in payment terms.',
+    href: '/tools/contract-comparison',
+    gradient: 'from-indigo-50 to-fuchsia-100/50',
+    borderColor: 'border-indigo-200/60',
+    iconColor: 'text-indigo-600',
+    badge: 'New',
+  },
+  {
+    icon: ShieldAlert,
+    title: 'Contract Risk Detector',
+    description:
+      'Flag common risky terms and missing clauses in contracts with a browser-based first-pass risk check.',
+    href: '/tools/contract-risk-detector',
+    gradient: 'from-red-50 to-orange-100/50',
+    borderColor: 'border-red-200/60',
+    iconColor: 'text-red-600',
     badge: 'New',
   },
 ];

@@ -3,9 +3,20 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Healthcare eSignature & AI Document Signing',
+  title: 'HIPAA Compliant E-Signatures for Healthcare | SpaceSign',
   description:
-    "SpaceSign HIPAA-compliant eSignature platform for healthcare. Sign patient consent forms, medical records, and insurance docs securely.",
+    'HIPAA compliant e-signatures for patient consent, medical records, and insurance forms. Secure, audit-ready signing with BAAs and tamper-evident trails.',
+  keywords: [
+    'HIPAA compliant e-signatures',
+    'HIPAA electronic signature',
+    'healthcare e-signature',
+    'HIPAA compliant eSignature software',
+    'patient consent e-signature',
+    'medical record e-signature',
+    'e-signature for healthcare',
+    'BAA e-signature',
+    'audit trail electronic signature',
+  ],
   alternates: {
         canonical: '/industries/healthcare',
         languages: {

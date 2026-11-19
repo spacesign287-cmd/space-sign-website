@@ -3,14 +3,23 @@ import EnglishWrapper from '@/components/EnglishWrapper';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Audit Trail Explained — Space Sign",
-  description: "Learn about the legally binding document audit trails generated with each agreement transaction on Space Sign.",
-  keywords: "audit trail, electronic signature tracking, signing events logs, tamper evidence metadata, e-signature validity",
+  title: 'Electronic Signature Audit Trail | SpaceSign',
+  description: 'See what an electronic signature audit trail captures: timestamps, signer identity, IP and device metadata, and tamper evidence. Explore SpaceSign.',
+  keywords: [
+    'electronic signature audit trail',
+    'audit trail for electronic signature',
+    'e-signature audit trail',
+    'signature audit log',
+    'tamper-evident audit trail',
+    'docusign audit trail example',
+    'esignature audit certificate',
+    'signer verification record',
+  ],
   openGraph: {
-    title: "Audit Trail Explained — Space Sign",
-    description: "Learn about the legally binding document audit trails generated with each agreement transaction.",
-    type: "article",
-    url: "/audit-trail-explained",
+    title: 'Electronic Signature Audit Trail | SpaceSign',
+    description: 'See what an electronic signature audit trail captures: timestamps, signer identity, IP and device metadata, and tamper evidence.',
+    type: 'article',
+    url: '/audit-trail-explained',
   },
   alternates: {
         canonical: '/audit-trail-explained',

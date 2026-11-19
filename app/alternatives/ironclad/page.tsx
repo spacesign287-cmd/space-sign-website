@@ -100,6 +100,18 @@ export default function IroncladAlternativePage() {
       <main className="min-h-screen grid-pattern-bg pt-24 pb-16">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <IroncladAlternative />
+          <div className="mt-12 rounded-2xl border border-purple-200/60 bg-white/80 p-6 text-center shadow-sm">
+            <p className="text-gray-700">
+              Want a feature-level breakdown? See the{' '}
+              <a
+                href="/vs/ironclad"
+                className="font-semibold text-purple-700 underline underline-offset-2 hover:text-purple-800"
+              >
+                SpaceSign vs Ironclad contract analysis comparison
+              </a>
+              .
+            </p>
+          </div>
         </div>
       </main>
     </EnglishWrapper>

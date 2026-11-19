@@ -1,5 +1,6 @@
 import EnglishWrapper from '@/components/EnglishWrapper';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -156,7 +157,7 @@ export default function AIDocumentReviewPage() {
         <nav aria-label="Breadcrumb" className="container mx-auto max-w-7xl px-6 pt-8">
           <ol className="flex items-center space-x-2 text-sm text-gray-600">
             <li>
-              <a href="/" className="hover:text-purple-600 transition-colors">Home</a>
+              <Link href="/" className="hover:text-purple-600 transition-colors">Home</Link>
             </li>
             <li><span className="mx-2">/</span></li>
             <li>
@@ -171,7 +172,9 @@ export default function AIDocumentReviewPage() {
               AI Document Review Tool
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-              Automate your document review process. SpaceSign&apos;s AI extracts key data, detects anomalies, and delivers clear summaries — turning hours of manual review into minutes.
+              SpaceSign&apos;s AI document review software automates document analysis. Extract key data, detect
+              anomalies, and get plain-language summaries — turning hours of manual review into minutes for legal,
+              operations, and compliance teams.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -180,12 +183,12 @@ export default function AIDocumentReviewPage() {
               >
                 Start Free Trial
               </a>
-              <a
+              <Link
                 href="/pricing"
                 className="inline-flex items-center justify-center px-8 py-3 border-2 border-purple-600 text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
               >
                 View Pricing
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -255,6 +258,35 @@ export default function AIDocumentReviewPage() {
               ))}
             </div>
           </div>
+
+          <section className="bg-white rounded-2xl p-8 md:p-12 shadow-sm border border-gray-100 mb-16">
+            <div className="max-w-3xl mx-auto text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+                An AI Document Review Tool Built for Contract Workflows
+              </h2>
+              <p className="text-gray-600 leading-relaxed">
+                Pair AI document review with contract analysis and e-signature. Review clauses, compare versions,
+                flag risks, and send the final document for signature without switching tools.
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center gap-3 text-sm">
+              <Link href="/ai-contract-analysis" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                AI contract analysis software
+              </Link>
+              <Link href="/products/ai-document-intelligence" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Document intelligence platform
+              </Link>
+              <Link href="/industries/legal" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Legal document review AI
+              </Link>
+              <Link href="/electronic-signature-software" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Electronic signature software
+              </Link>
+              <Link href="/audit-trail-explained" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Electronic signature audit trail
+              </Link>
+            </div>
+          </section>
 
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8 text-center">

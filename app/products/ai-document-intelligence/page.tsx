@@ -1,13 +1,16 @@
 import AIDocumentIntelligence from "@/components/AIDocumentIntelligence";
 import EnglishWrapper from '@/components/EnglishWrapper';
 import Script from 'next/script';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
-  description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — 95%+ accuracy. See differences and risks instantly. Try free.',
+  description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — a contract analysis platform with 95%+ accuracy. Try free.',
   keywords: [
     'AI document analysis',
+    'contract analysis platform',
+    'AI contract analysis software',
     'document chat AI',
     'metadata extraction',
     'contract intelligence',
@@ -161,6 +164,30 @@ export default function AIDocumentIntelligencePage() {
       </Script>
       <main className="min-h-screen grid-pattern-bg">
         <AIDocumentIntelligence />
+        <section className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-16">
+          <div className="rounded-2xl border border-purple-200/60 bg-white/80 p-6 shadow-sm">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-gray-500 mb-4">
+              Related contract analysis resources
+            </h2>
+            <div className="flex flex-wrap gap-3 text-sm">
+              <Link href="/ai-contract-analysis" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                AI contract analysis software
+              </Link>
+              <Link href="/ai-document-review" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                AI document review tool
+              </Link>
+              <Link href="/tools/contract-risk-detector" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Contract risk detector
+              </Link>
+              <Link href="/vs/ironclad" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                SpaceSign vs Ironclad
+              </Link>
+              <Link href="/electronic-signature-software" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                Electronic signature software
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </EnglishWrapper>
   );

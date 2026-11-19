@@ -1,5 +1,6 @@
 import EnglishWrapper from '@/components/EnglishWrapper';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -158,16 +159,16 @@ export default function AIContractAnalysisPage() {
         />
         <BreadcrumbSchema items={[
           { name: 'Home', url: 'https://space-sign.ai' },
-          { name: 'AI Contract Analysis', url: 'https://space-sign.ai/' },
+          { name: 'AI Contract Analysis', url: 'https://space-sign.ai/ai-contract-analysis' },
         ]} />
 
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="container mx-auto max-w-7xl px-6 pt-8">
           <ol className="flex items-center space-x-2 text-sm text-gray-600">
             <li>
-              <a href="/" className="hover:text-purple-600 transition-colors">
+              <Link href="/" className="hover:text-purple-600 transition-colors">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
               <span className="mx-2">/</span>
@@ -185,7 +186,9 @@ export default function AIContractAnalysisPage() {
               AI Contract Analysis Software
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-              Review contracts in seconds, not hours. SpaceSign&apos;s AI analyzes documents, detects risks, extracts key clauses, and delivers plain-language summaries — so your team can focus on what matters.
+              SpaceSign is AI contract analysis software and a contract analysis platform in one. Review contracts
+              in seconds, not hours: our AI analyzes documents, detects risks, extracts key clauses, and delivers
+              plain-language summaries so your team can focus on what matters.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -194,12 +197,12 @@ export default function AIContractAnalysisPage() {
               >
                 Start Free Trial
               </a>
-              <a
+              <Link
                 href="/pricing"
                 className="inline-flex items-center justify-center px-8 py-3 border-2 border-purple-600 text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
               >
                 View Pricing
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -263,6 +266,73 @@ export default function AIContractAnalysisPage() {
               ))}
             </div>
           </div>
+
+          {/* Contract Analysis Platform Section */}
+          <section className="bg-white rounded-2xl p-8 md:p-12 shadow-sm border border-gray-100 mb-16">
+            <div className="max-w-3xl mx-auto text-center mb-10">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+                A Contract Analysis Platform for Legal, Sales, and Procurement Teams
+              </h2>
+              <p className="text-gray-600 leading-relaxed">
+                Teams use a contract analysis platform to standardize how agreements are reviewed, compared, and
+                approved. SpaceSign combines AI contract review, clause extraction, risk scoring, and document
+                comparison with e-signature, so contracts move from first draft to signature in one workflow.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6 mb-10">
+              {[
+                {
+                  title: 'Legal and compliance teams',
+                  description:
+                    'Standardize clause review, flag non-standard language, and keep an auditable record of every analysis.',
+                  href: '/industries/legal',
+                  linkLabel: 'E-signatures for legal teams',
+                },
+                {
+                  title: 'Sales and revenue teams',
+                  description:
+                    'Review NDAs, order forms, and SaaS agreements quickly so deals close without waiting on manual redlines.',
+                  href: '/ai-document-review',
+                  linkLabel: 'AI document review tool',
+                },
+                {
+                  title: 'Procurement and vendor management',
+                  description:
+                    'Compare vendor terms, surface renewal and liability risks, and route agreements for signature.',
+                  href: '/industries/procurement',
+                  linkLabel: 'E-signatures for procurement',
+                },
+              ].map((item) => (
+                <div key={item.title} className="rounded-xl border border-gray-100 p-6 bg-gray-50/60">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed mb-4">{item.description}</p>
+                  <Link href={item.href} className="text-sm font-semibold text-purple-700 hover:text-purple-800 underline underline-offset-2">
+                    {item.linkLabel}
+                  </Link>
+                </div>
+              ))}
+            </div>
+            <div className="border-t border-gray-100 pt-6">
+              <h3 className="text-sm font-bold uppercase tracking-wider text-gray-500 mb-4">Related solutions</h3>
+              <div className="flex flex-wrap gap-3 text-sm">
+                <Link href="/products/ai-document-intelligence" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                  AI document intelligence
+                </Link>
+                <Link href="/tools/contract-risk-detector" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                  Contract risk analysis tool
+                </Link>
+                <Link href="/electronic-signature-software" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                  Electronic signature software
+                </Link>
+                <Link href="/vs/ironclad" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                  SpaceSign vs Ironclad
+                </Link>
+                <Link href="/industries/healthcare" className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-semibold text-purple-700 hover:bg-purple-100">
+                  HIPAA compliant e-signatures
+                </Link>
+              </div>
+            </div>
+          </section>
 
           {/* FAQ Section */}
           <div className="max-w-3xl mx-auto">
