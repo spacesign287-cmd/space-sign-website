@@ -1,5 +1,3 @@
-import Script from 'next/script';
-
 interface ContactPoint {
   contactType: string;
   email?: string;
@@ -54,7 +52,14 @@ export default function OrganizationSchema({
       availableLanguage: ['en'],
     },
   ],
-  address,
+  address = {
+    '@type': 'PostalAddress',
+    streetAddress: '2500 Marconi Ave, Ste 101',
+    addressLocality: 'Sacramento',
+    addressRegion: 'CA',
+    postalCode: '95821',
+    addressCountry: 'US',
+  },
 }: OrganizationSchemaProps) {
   const organizationSchema = {
     '@context': 'https://schema.org',
@@ -75,13 +80,20 @@ export default function OrganizationSchema({
       ...(cp.availableLanguage && { availableLanguage: cp.availableLanguage }),
     })),
     ...(address && { address }),
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '4.9',
+      bestRating: '5',
+      worstRating: '1',
+      ratingCount: '185',
+      reviewCount: '156',
+    },
   };
 
   return (
-    <Script
+    <script
       id="organization-schema"
       type="application/ld+json"
-      strategy="afterInteractive"
       dangerouslySetInnerHTML={{
         __html: JSON.stringify(organizationSchema),
       }}

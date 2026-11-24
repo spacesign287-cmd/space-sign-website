@@ -21,6 +21,7 @@ import {
   BarChart3,
 } from 'lucide-react';
 import Integrations from '@/components/Integrations';
+import DeeperInsightsShowcase from '@/components/DeeperInsightsShowcase';
 
 export default function AIDocumentIntelligence() {
   const features = [
@@ -285,6 +286,9 @@ export default function AIDocumentIntelligence() {
           </div>
         </div>
       </section>
+
+      {/* DEEPER INSIGHTS SHOWCASE */}
+      <DeeperInsightsShowcase />
 
       {/* REAL PRODUCT SHOWCASE */}
       <section className="py-16 bg-white border-t border-gray-100">

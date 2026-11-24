@@ -2,7 +2,7 @@
 import BlogPost from '@/components/BlogPost';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnglishWrapper from '@/components/EnglishWrapper';
-import Script from 'next/script';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { blogPostsData } from '../blogData';
 import { getBlogLanguages } from '@/lib/hreflangMap';
@@ -54,10 +54,10 @@ export default async function BlogPostPage({ params }: Props) {
         <main className="min-h-screen bg-gray-50 flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900 mb-4">Post Not Found</h1>
-            <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
-            <a href="/blog" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
+            <p className="text-gray-600 mb-8">The blog post you&apos;re looking for doesn&apos;t exist.</p>
+            <Link href="/blog" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
               Back to Blog
-            </a>
+            </Link>
           </div>
         </main>
       </EnglishWrapper>
@@ -67,20 +67,33 @@ export default async function BlogPostPage({ params }: Props) {
   // Calculate word count for Article schema
   const wordCount = post.content.split(/\s+/).filter(word => word.length > 0).length;
 
+  const toIsoDate = (value: string) => {
+    const parsed = new Date(value);
+    return Number.isNaN(parsed.getTime()) ? value : parsed.toISOString().split('T')[0];
+  };
+  const imageUrl = post.image
+    ? post.image.startsWith('http')
+      ? post.image
+      : `https://space-sign.ai${post.image.startsWith('/') ? '' : '/'}${post.image}`
+    : 'https://space-sign.ai/images/spacesign-og-image.jpg';
+  const authorSlug = post.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+
   // Article JSON-LD schema
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `https://space-sign.ai/blog/${slug}#article`,
     "headline": post.title,
     "description": post.description,
-    "image": post.image || "https://space-sign.ai/images/spacesign-og-image.jpg",
-    "datePublished": post.date,
-    "dateModified": post.lastModified || post.date,
+    "image": imageUrl,
+    "datePublished": toIsoDate(post.date),
+    "dateModified": toIsoDate(post.lastModified || post.date),
     "author": {
       "@type": "Person",
+      "@id": `https://space-sign.ai/author/${authorSlug}#person`,
       "name": post.author,
       "jobTitle": post.authorRole,
-      "url": `https://space-sign.ai/author/${post.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim()}`
+      "url": `https://space-sign.ai/author/${authorSlug}`
     },
     "publisher": {
       "@id": "https://space-sign.ai/#organization"
@@ -89,9 +102,13 @@ export default async function BlogPostPage({ params }: Props) {
       "@type": "WebPage",
       "@id": `https://space-sign.ai/blog/${slug}`
     },
+    "isPartOf": {
+      "@id": "https://space-sign.ai/#website"
+    },
     "wordCount": wordCount,
     "keywords": post.keywords.join(', '),
     "articleSection": post.category,
+    "inLanguage": "en",
     "articleBody": post.content.substring(0, 500) + "..."
   };
 
@@ -108,10 +125,9 @@ export default async function BlogPostPage({ params }: Props) {
         />
 
         {/* Article Schema */}
-        <Script
+        <script
           id="article-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(articleSchema)
           }}

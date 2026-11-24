@@ -11,6 +11,7 @@ import Script from 'next/script'
 import type { Metadata } from 'next'
 import BlogPreview from '@/components/BlogPreview'
 import GlobalPresence from '@/components/GlobalPresence'
+import EnterpriseTrustBar from '@/components/EnterpriseTrustBar'
  
 
 export const metadata: Metadata = {
@@ -102,7 +103,16 @@ export default function Home() {
         >
           <Hero />
 
-          {/* Brand Trust Section */}
+           {/* Quantified experience signals for E-E-A-T */}
+           <section aria-label="SpaceSign experience" className="py-12 bg-white/80">
+             <div className="container mx-auto max-w-4xl px-4 text-center">
+               <p className="text-lg text-gray-700">
+                 Built by a team with 7+ years of combined experience in digital signing and AI, delivering solutions for 500+ organizations and processing 10,000+ documents with 99.9% uptime.
+               </p>
+             </div>
+           </section>
+<br />
+           {/* Brand Trust Section */}
           <aside aria-label="Brand partnerships and FAQ">
             <BrandFAQ />
           </aside>
@@ -147,6 +157,9 @@ export default function Home() {
           // "Looking for ready-to-use agreements? Join the Contract Starter Kit waitlist."
           // linking to /contract-starter-kit.
           */}
+
+          {/* Enterprise Deployment, Support & Security */}
+          <EnterpriseTrustBar locale="en" />
 
           {/* Global Presence Section */}
           <GlobalPresence locale="en" />

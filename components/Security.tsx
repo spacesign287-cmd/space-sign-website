@@ -15,6 +15,7 @@ import {
   BookOpen,
 } from 'lucide-react';
 import FAQSection from '@/components/FAQSection';
+import WorldDataMap from '@/components/WorldDataMap';
 
 export default function Security(): React.JSX.Element {
   return (
@@ -44,6 +45,65 @@ export default function Security(): React.JSX.Element {
               We design security into every layer of our signature and document intelligence platform.
             </p>
           </motion.div>
+        </div>
+      </section>
+
+      {/* DATA RESIDENCY & CONFIDENTIALITY */}
+      <section className="py-16 sm:py-20">
+        <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-8 text-2xl font-bold leading-tight sm:text-3xl">
+            <span className="text-blue-600 dark:text-blue-400">Safeguarding Your Data,</span>
+            <br />
+            <span className="text-gray-900 dark:text-gray-100">Ensuring Confidentiality</span>
+          </h2>
+
+          <div className="grid gap-6 lg:grid-cols-2 lg:items-stretch">
+            {/* Local Data Servers */}
+            <div className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8 dark:border-gray-800 dark:bg-gray-900/60">
+              <h3 className="text-center text-xl font-semibold text-gray-900 dark:text-gray-100 sm:text-2xl">
+                Local Data Servers
+              </h3>
+              <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                Customer data is locally hosted in Saudi Arabia, UAE, United States of America,
+                Singapore &amp; India.
+              </p>
+              <div className="mt-6 flex flex-1 items-center">
+                <WorldDataMap />
+              </div>
+            </div>
+
+            {/* Supporting capabilities */}
+            <div className="flex flex-col gap-6">
+              <div className="flex flex-1 flex-col justify-center rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm sm:p-8 dark:border-gray-800 dark:bg-gray-900/60">
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 sm:text-2xl">
+                  On-premise Setup
+                </h3>
+                <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                  Take control of your data with enterprise on-premise setup ensuring your data
+                  stays only on your network.
+                </p>
+              </div>
+
+              <div className="flex flex-1 flex-col justify-center rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm sm:p-8 dark:border-gray-800 dark:bg-gray-900/60">
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 sm:text-2xl">
+                  PII Tokenization
+                </h3>
+                <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                  Send messages and conduct surveys without sharing personal data &amp; enable
+                  secure sharing across organization with token access.
+                </p>
+              </div>
+
+              <div className="flex flex-1 flex-col justify-center rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm sm:p-8 dark:border-gray-800 dark:bg-gray-900/60">
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 sm:text-2xl">
+                  24/7 Local Support
+                </h3>
+                <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                  Get 24/7 localised support for any platform related queries.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

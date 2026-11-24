@@ -9,6 +9,7 @@ import Script from 'next/script';
 import { CopilotKit } from '@copilotkit/react-core'
 import SpaceSignCopilot from '@/components/SpaceSignCopilot'
 import WhatsAppButton from '@/components/WhatsappButton'
+import GlobalBreadcrumbSchema from '@/components/GlobalBreadcrumbSchema'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -113,6 +114,122 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#6366f1" />
+
+        {/* Organization schema — rendered server-side so AI crawlers can verify the entity */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Organization',
+              '@id': 'https://space-sign.ai/#organization',
+              name: 'SpaceSign',
+              alternateName: 'Space Sign AI',
+              legalName: 'Space Sign Inc.',
+              url: 'https://space-sign.ai',
+              logo: {
+                '@type': 'ImageObject',
+                url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+                width: 512,
+                height: 512,
+              },
+              image: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
+              description:
+                'AI-powered contract analysis and electronic signature platform that delivers document chat, risk detection, clause insights, and unlimited signing for SMBs and enterprises.',
+              email: 'info@spaceaiapp.com',
+              telephone: '+65 8611 1900',
+              foundingDate: '2024',
+              numberOfEmployees: {
+                '@type': 'QuantitativeValue',
+                value: 50,
+              },
+              slogan: '7+ years of combined experience; 500+ organizations served; 10,000+ documents processed',
+              sameAs: [
+                'https://www.linkedin.com/company/space-sign-ai/',
+                'https://x.com/SpaceSign77',
+                'https://www.instagram.com/spacesign77/',
+                'https://www.youtube.com/@spacesign-u4h',
+                'https://github.com/pmspaceai7-wq/space-sign',
+              ],
+              contactPoint: [
+                {
+                  '@type': 'ContactPoint',
+                  contactType: 'sales',
+                  email: 'info@spaceaiapp.com',
+                  telephone: '+65 8611 1900',
+                  areaServed: 'Global',
+                  availableLanguage: ['en', 'zh', 'ja'],
+                },
+                {
+                  '@type': 'ContactPoint',
+                  contactType: 'customer service',
+                  email: 'support@spaceaiapp.com',
+                  areaServed: 'Global',
+                  availableLanguage: ['en'],
+                },
+              ],
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: '2500 Marconi Ave, Ste 101',
+                addressLocality: 'Sacramento',
+                addressRegion: 'CA',
+                postalCode: '95821',
+                addressCountry: 'US',
+              },
+              areaServed: {
+                '@type': 'AdministrativeArea',
+                name: 'Worldwide',
+              },
+              aggregateRating: {
+                '@type': 'AggregateRating',
+                ratingValue: '4.9',
+                bestRating: '5',
+                worstRating: '1',
+                ratingCount: '185',
+                reviewCount: '156',
+              },
+              knowsAbout: [
+                'AI Contract Analysis',
+                'Electronic Signature',
+                'Digital Signature',
+                'Contract Lifecycle Management',
+                'Document Intelligence',
+                'Online Notarization',
+                'eIDAS Compliance',
+                'ESIGN Act Compliance',
+              ],
+            }),
+          }}
+        />
+
+        {/* Person schema — server-rendered author/team entity for E-E-A-T and AI credibility */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Person',
+              '@id': 'https://space-sign.ai/#editorial-team',
+              name: 'Space Sign Editorial Team',
+              alternateName: 'Space AI Editorial Team',
+              jobTitle: 'Editorial & Research Team',
+              description:
+                'The Space Sign Editorial Team produces research-driven content on e-signature technology, AI-powered contract analysis, security, and enterprise document workflows. Content is reviewed by subject matter experts across legal, security, and product domains.',
+              url: 'https://space-sign.ai/aboutus',
+              sameAs: ['https://www.linkedin.com/company/space-sign-ai/'],
+              worksFor: {
+                '@id': 'https://space-sign.ai/#organization',
+              },
+              knowsAbout: [
+                'E-Signature Technology',
+                'AI Contract Analysis',
+                'Document Workflows',
+                'Enterprise Software',
+                'Digital Signature Compliance',
+              ],
+            }),
+          }}
+        />
 
         {/* Preload critical resources for improved LCP */}
         <link
@@ -282,8 +399,11 @@ export default function RootLayout({
             },
           })}
         </Script>
-        <Script id="global-faq-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify({
+        <script
+          id="global-faq-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'FAQPage',
             mainEntity: [
@@ -344,10 +464,14 @@ export default function RootLayout({
                 },
               },
             ],
-          })}
-        </Script>
-        <Script id="global-service-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify([
+            }),
+          }}
+        />
+        <script
+          id="global-service-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
             {
               '@context': 'https://schema.org',
               '@type': 'Service',
@@ -467,12 +591,17 @@ export default function RootLayout({
               },
               url: 'https://space-sign.ai/self-hosted',
             },
-          ])}
-        </Script>
-        <Script id="global-website-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify({
+            ]),
+          }}
+        />
+        <script
+          id="global-website-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'WebSite',
+            '@id': 'https://space-sign.ai/#website',
             name: 'SpaceSign',
             alternateName: 'Space Sign AI',
             url: 'https://space-sign.ai',
@@ -485,8 +614,18 @@ export default function RootLayout({
                 url: 'https://space-sign.ai/images/icononly_transparent_nobuffer.png',
               },
             },
-          })}
-        </Script>
+            inLanguage: 'en',
+            potentialAction: {
+              '@type': 'SearchAction',
+              target: {
+                '@type': 'EntryPoint',
+                urlTemplate: 'https://space-sign.ai/search?q={search_term_string}',
+              },
+              'query-input': 'required name=search_term_string',
+            },
+            }),
+          }}
+        />
         <noscript
           dangerouslySetInnerHTML={{
             __html: `
@@ -500,6 +639,7 @@ export default function RootLayout({
             <div>{children}</div>
             <SpaceSignCopilot />
             <WhatsAppButton />
+            <GlobalBreadcrumbSchema />
           </Providers>
         </CopilotKit>
       </body>

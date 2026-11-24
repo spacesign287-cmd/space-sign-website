@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import { ArrowLeft, Award, BookOpen, ExternalLink } from 'lucide-react';
 import { Author } from '@/data/authors';
 import { blogPostsData } from '@/app/blog/blogData';
@@ -22,29 +21,32 @@ export default function AuthorProfile({ author }: AuthorProfileProps) {
     }))
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
+  const isTeam = /team/i.test(author.name);
+
   const personSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Person',
+    '@type': isTeam ? 'Organization' : 'Person',
+    '@id': `https://space-sign.ai/author/${author.slug}#person`,
     name: author.name,
     jobTitle: author.role,
     url: `https://space-sign.ai/author/${author.slug}`,
+    mainEntityOfPage: `https://space-sign.ai/author/${author.slug}`,
     worksFor: {
       '@id': 'https://space-sign.ai/#organization',
     },
     description: author.bio,
     knowsAbout: author.expertise,
+    ...(author.avatar && { image: author.avatar }),
     ...(author.linkedin && { sameAs: [author.linkedin] }),
   };
 
   return (
     <>
-      <Script
+      <script
         id={`author-schema-${author.slug}`}
         type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {JSON.stringify(personSchema)}
-      </Script>
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
       <div className="min-h-screen bg-white">
         {/* Header */}
         <section className="pt-28 pb-12 md:pt-32 md:pb-16 bg-gradient-to-b from-gray-50 to-white">

@@ -19,7 +19,7 @@ export default function AboutUs() {
             SPACE‑SIGN
           </h1>
           <p className="mx-auto max-w-3xl text-lg sm:text-xl text-gray-700 leading-relaxed">
-            SpaceSign is an AI-powered electronic signature and contract management platform built for education, field services, and construction. It replaces paper-based signing workflows with mobile-first digital signatures, automated document routing, and AI-assisted verification — reducing approval cycles from days to minutes.
+             SpaceSign is an AI-powered electronic signature and contract management platform built for education, field services, and construction. It replaces paper-based signing workflows with mobile-first digital signatures, automated document routing, and AI-assisted verification — reducing approval cycles from days to minutes. Our team brings 7+ years of combined experience in digital signing, security, and AI, and has delivered solutions for 500+ organizations and 10,000+ documents processed.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <PrimaryButton href="/request-a-demo" icon={<Zap className="h-4 w-4" />}>Request a demo</PrimaryButton>

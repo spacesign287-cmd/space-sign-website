@@ -7,6 +7,7 @@ import GermanFAQ from '@/components/german/SpaceSignFAQ';
 import GermanAILayerShowcase from '@/components/german/AILayerShowcase';
 import GermanBrandFAQ from '@/components/german/BrandFAQ';
 import GlobalPresence from '@/components/GlobalPresence';
+import EnterpriseTrustBar from '@/components/EnterpriseTrustBar';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -134,6 +135,9 @@ export default function GermanHomePage() {
           <GermanIntegrations />
         </section>
         
+        {/* Enterprise Deployment, Support & Security */}
+        <EnterpriseTrustBar locale="de" />
+
         {/* Global Presence Section */}
         <GlobalPresence locale="de" />
         

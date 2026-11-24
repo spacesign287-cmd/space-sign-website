@@ -1,7 +1,7 @@
 import CaseStudyPost from '@/components/CaseStudyPost';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnglishWrapper from '@/components/EnglishWrapper';
-import Script from 'next/script';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { caseStudiesData } from '../caseStudiesData';
 
@@ -52,9 +52,9 @@ export default async function CaseStudyPage({ params }: Props) {
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900 mb-4">Case Study Not Found</h1>
             <p className="text-gray-600 mb-8">The case study you&apos;re looking for doesn&apos;t exist.</p>
-            <a href="/case-studies" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
+            <Link href="/case-studies" className="px-6 py-3 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700">
               Back to Case Studies
-            </a>
+            </Link>
           </div>
         </main>
       </EnglishWrapper>
@@ -63,19 +63,32 @@ export default async function CaseStudyPage({ params }: Props) {
 
   const wordCount = study.content.split(/\s+/).filter(word => word.length > 0).length;
 
+  const toIsoDate = (value: string) => {
+    const parsed = new Date(value);
+    return Number.isNaN(parsed.getTime()) ? value : parsed.toISOString().split('T')[0];
+  };
+  const imageUrl = study.image
+    ? study.image.startsWith('http')
+      ? study.image
+      : `https://space-sign.ai${study.image.startsWith('/') ? '' : '/'}${study.image}`
+    : 'https://space-sign.ai/images/spacesign-og-image.jpg';
+  const authorSlug = study.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `https://space-sign.ai/case-studies/${slug}#article`,
     "headline": study.title,
     "description": study.description,
-    "image": study.image || "https://space-sign.ai/images/spacesign-og-image.jpg",
-    "datePublished": study.date,
-    "dateModified": study.lastModified || study.date,
+    "image": imageUrl,
+    "datePublished": toIsoDate(study.date),
+    "dateModified": toIsoDate(study.lastModified || study.date),
     "author": {
       "@type": "Person",
+      "@id": `https://space-sign.ai/author/${authorSlug}#person`,
       "name": study.author,
       "jobTitle": study.authorRole,
-      "url": `https://space-sign.ai/author/${study.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim()}`
+      "url": `https://space-sign.ai/author/${authorSlug}`
     },
     "publisher": {
       "@id": "https://space-sign.ai/#organization"
@@ -84,9 +97,13 @@ export default async function CaseStudyPage({ params }: Props) {
       "@type": "WebPage",
       "@id": `https://space-sign.ai/case-studies/${slug}`
     },
+    "isPartOf": {
+      "@id": "https://space-sign.ai/#website"
+    },
     "wordCount": wordCount,
     "keywords": study.keywords.join(', '),
     "articleSection": study.category,
+    "inLanguage": "en",
     "articleBody": study.content.substring(0, 500) + "..."
   };
 
@@ -101,10 +118,9 @@ export default async function CaseStudyPage({ params }: Props) {
           ]}
         />
 
-        <Script
+        <script
           id="case-study-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(articleSchema)
           }}
