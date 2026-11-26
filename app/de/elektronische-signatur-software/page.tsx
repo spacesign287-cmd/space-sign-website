@@ -108,14 +108,6 @@ const structuredData = {
       '@id': 'https://space-sign.ai/#organization',
     },
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '1250',
-    reviewCount: '1127',
-  },
   featureList: [
     'KI-gestützte Vertragsanalyse',
     'Dokumenten-Chat-Funktion',

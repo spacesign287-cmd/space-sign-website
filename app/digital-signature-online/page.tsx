@@ -89,11 +89,6 @@ const softwareSchema = {
     priceCurrency: 'USD',
     description: 'Free plan available',
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    ratingCount: '1250',
-  },
 };
 
 export default function DigitalSignatureOnlinePage() {

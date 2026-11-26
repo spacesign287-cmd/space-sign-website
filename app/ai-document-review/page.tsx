@@ -102,14 +102,6 @@ const structuredData = {
     url: 'https://space-sign.ai/pricing',
     description: 'Free trial with premium plans available',
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '185',
-    reviewCount: '156',
-  },
   mainEntity: {
     '@type': 'FAQPage',
     mainEntity: [

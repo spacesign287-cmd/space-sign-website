@@ -6,6 +6,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { blogPostsData } from '../blogData';
 import { getBlogLanguages } from '@/lib/hreflangMap';
+import { authors } from '@/data/authors';
 
 // This would typically come from a CMS or database
 
@@ -75,8 +76,28 @@ export default async function BlogPostPage({ params }: Props) {
     ? post.image.startsWith('http')
       ? post.image
       : `https://space-sign.ai${post.image.startsWith('/') ? '' : '/'}${post.image}`
-    : 'https://space-sign.ai/images/spacesign-og-image.jpg';
-  const authorSlug = post.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+    : 'https://space-sign.ai/images/icononly_transparent_nobuffer.png';
+  const matchedAuthor = Object.values(authors).find((author) => author.name === post.author);
+  const authorSlug =
+    matchedAuthor?.slug ??
+    post.author
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, '')
+      .replace(/\s+/g, '-')
+      .replace(/-+/g, '-')
+      .trim();
+
+  // Only publish a Person author when the author has been owner-verified.
+  // Otherwise attribute the article to the editorial team entity.
+  const authorNode = matchedAuthor?.verified
+    ? {
+        '@type': 'Person',
+        '@id': `https://space-sign.ai/author/${authorSlug}#person`,
+        name: post.author,
+        jobTitle: post.authorRole,
+        url: `https://space-sign.ai/author/${authorSlug}`,
+      }
+    : { '@id': 'https://space-sign.ai/#editorial-team' };
 
   // Article JSON-LD schema
   const articleSchema = {
@@ -88,13 +109,7 @@ export default async function BlogPostPage({ params }: Props) {
     "image": imageUrl,
     "datePublished": toIsoDate(post.date),
     "dateModified": toIsoDate(post.lastModified || post.date),
-    "author": {
-      "@type": "Person",
-      "@id": `https://space-sign.ai/author/${authorSlug}#person`,
-      "name": post.author,
-      "jobTitle": post.authorRole,
-      "url": `https://space-sign.ai/author/${authorSlug}`
-    },
+    "author": authorNode,
     "publisher": {
       "@id": "https://space-sign.ai/#organization"
     },

@@ -1,37 +1,45 @@
 # SpaceSign
-> Last updated: 2026-09-12
+> Last updated: 2026-11-25
 
-SpaceSign is an AI-powered electronic signature and contract intelligence platform. It combines secure, legally binding e-signatures with AI contract analysis, clause extraction, risk detection, and document chat. Designed for businesses of all sizes — from solo professionals to enterprises — SpaceSign helps teams sign faster, understand contracts better, and manage document workflows securely.
+SpaceSign is an AI-powered electronic signature and contract intelligence platform. It combines secure electronic signatures with AI contract analysis, clause extraction, risk highlighting, and document chat. Designed for businesses of all sizes, SpaceSign helps teams sign faster, understand contracts better, and manage document workflows securely.
+
+- Official website: https://space-sign.ai
+- Contact: info@spaceaiapp.com | +65 8611 1900
+- Support: support@spaceaiapp.com
+- Sitemap: https://space-sign.ai/sitemap.xml
+- Status of AI usage: SpaceSign does not use this file to grant special crawler permissions. robots.txt and terms of service govern access.
 
 ## Core Products
 
-- [Electronic Signature Software](https://space-sign.ai/electronic-signature-software) — Secure, legally binding e-signatures with AI-powered contract analysis. Compliant with eIDAS, ESIGN Act, UETA, and PIPEDA.
-- [AI Contract Analysis](https://space-sign.ai/ai-contract-analysis) — AI reviews contracts in seconds: detects risks, extracts clauses, generates plain-language summaries.
-- [Online Notary Services](https://space-sign.ai/online-notary-services) — Remote Online Notarization (RON) via secure video call with licensed notaries, available 24/7.
+- [Electronic Signature Software](https://space-sign.ai/electronic-signature-software) — Secure electronic signatures with AI-assisted contract analysis. Designed for ESIGN, UETA, and eIDAS workflows.
+- [AI Contract Analysis](https://space-sign.ai/ai-contract-analysis) — AI-assisted contract review: clause extraction, risk highlighting, and plain-language summaries.
+- [Online Notary Services](https://space-sign.ai/online-notary-services) — Remote Online Notarization (RON) via secure video call with identity verification.
 - [AI Document Intelligence](https://space-sign.ai/products/ai-document-intelligence) — Automated document analysis, insight extraction, and batch processing for contracts, NDAs, and leases.
-- [Contract Lifecycle Management](https://space-sign.ai/products/iam) — End-to-end contract lifecycle management with AI clause extraction, renewal tracking, and obligation monitoring.
+- [Intelligent Agreement Management](https://space-sign.ai/products/iam) — End-to-end contract lifecycle management with AI clause extraction, renewal tracking, and obligation monitoring.
 - [Product Comparison](https://space-sign.ai/products/comparison) — Side-by-side comparison of SpaceSign product tiers and features.
+- [Self-hosted E-signature](https://space-sign.ai/solutions/self-hosted-esignature) — Deploy the platform on your own infrastructure for greater data control.
 
 ## Pricing
 
-- [Pricing](https://space-sign.ai/pricing) — Individual ($7/mo), Lite ($10/mo), and Pro ($15/mo) plans. Free tier available. No per-signature fees.
+- [Pricing](https://space-sign.ai/pricing) — Free tier (up to 5 documents/month), Individual ($7/mo), Lite ($10/mo), and Pro ($15/mo) plans. Confirm current prices on the pricing page.
 - [Enterprise](https://space-sign.ai/enterprise) — Custom solutions for large organizations with advanced compliance and integration needs.
 - [Request a Demo](https://space-sign.ai/request-a-demo) — Schedule a live product demonstration.
 
 ## Security & Compliance
 
 - [Security](https://space-sign.ai/security) — Infrastructure security, encryption, account protection, and disaster recovery.
-- [Compliance](https://space-sign.ai/compliance) — Regulatory compliance with eIDAS, ESIGN Act, UETA, HIPAA, and SOC 2.
+- [Compliance](https://space-sign.ai/compliance) — Regulatory guidance for eIDAS, ESIGN Act, UETA, HIPAA, and SOC 2. Confirm current certification status with the team.
 - [AI Trust](https://space-sign.ai/ai-trust) — AI governance, transparency framework, and claims verification.
-- [Trust & Source Attribution](https://space-sign.ai/trust) — VeritasGraph knowledge-graph framework: every AI signage analytics recommendation links to its originating data source. Attributed AI insights with full reasoning-path transparency.
+- [Trust & Source Attribution](https://space-sign.ai/trust) — VeritasGraph knowledge-graph framework for attributed AI insights with reasoning-path transparency.
 - [AI Systems Reference](https://space-sign.ai/ai-systems-reference) — Technical reference for AI capabilities and design.
-- [Audit Trail Explained](https://space-sign.ai/audit-trail-explained) — How audit trails ensure document integrity.
+- [Audit Trail Explained](https://space-sign.ai/audit-trail-explained) — How audit trails support document integrity.
 
 ## Comparisons
 
 - [SpaceSign vs DocuSign](https://space-sign.ai/vs/docusign) — Feature-by-feature comparison on pricing, AI capabilities, and compliance.
 - [SpaceSign vs PandaDoc](https://space-sign.ai/vs/pandadoc) — Feature-by-feature comparison.
 - [SpaceSign vs Adobe Sign](https://space-sign.ai/vs/adobe-sign) — Feature-by-feature comparison.
+- [SpaceSign vs Ironclad](https://space-sign.ai/vs/ironclad) — Feature-by-feature comparison.
 - [All Alternatives](https://space-sign.ai/alternatives) — Overview of SpaceSign alternatives and competitive positioning.
 - [Compare Plans](https://space-sign.ai/compare) — Interactive plan comparison tool.
 
@@ -39,22 +47,23 @@ SpaceSign is an AI-powered electronic signature and contract intelligence platfo
 
 - [E-Sign PDF](https://space-sign.ai/esign-pdf) — Sign PDF documents electronically in-browser.
 - [PDF Sign](https://space-sign.ai/pdf-sign) — Upload and sign PDFs directly.
-- [Create Digital Signature](https://space-sign.ai/create-digital-signature) — Generate a legally binding digital signature.
+- [Create Digital Signature](https://space-sign.ai/create-digital-signature) — Generate a digital signature for documents.
 - [Digital Signature Online](https://space-sign.ai/digital-signature-online) — Online digital signature creation workflow.
-- [eSignature ROI Calculator](https://space-sign.ai/tools/esign-roi-calculator) — Calculate return on investment for e-signature adoption.
+- [eSignature ROI Calculator](https://space-sign.ai/tools/esign-roi-calculator) — Estimate return on investment for e-signature adoption.
 - [Document Authentication Verifier](https://space-sign.ai/tools/document-authentication-verifier) — Verify document authenticity.
 - [Document Security Scanner](https://space-sign.ai/tools/document-security-scanner) — Scan documents for security issues.
 - [Compliance Document Generator](https://space-sign.ai/tools/compliance-document-generator) — Generate compliance documents.
-- [Workflow Benchmark](https://space-sign.ai/tools/workflow-benchmark) — Benchmark your document workflow efficiency.
+- [Workflow Benchmark](https://space-sign.ai/tools/workflow-benchmark) — Benchmark document workflow efficiency.
 
 ## Resources
 
+- [FAQ](https://space-sign.ai/faq) — Answers about AI contract analysis, electronic signatures, security, compliance, pricing, integrations, and support.
 - [Blog](https://space-sign.ai/blog) — Articles on e-signatures, AI contracts, compliance, and industry trends.
-- [Case Studies](https://space-sign.ai/case-studies) — Customer success stories and implementation results.
+- [Case Studies](https://space-sign.ai/case-studies) — Customer implementation stories. Verify individual metrics before reuse.
 - [Videos](https://space-sign.ai/videos) — Product demos and tutorials.
-- [Contract Starter Kit](https://space-sign.ai/contract-starter-kit) — Free contract templates and readiness checklist.
+- [Contract Starter Kit](https://space-sign.ai/contract-starter-kit) — Contract templates and readiness checklist.
 - [Contract Template Library](https://space-sign.ai/contract-template-library) — Pre-built contract templates for common use cases.
-- [Signature Readiness Checklist](https://space-sign.ai/signature-readiness-checklist) — Assess if your business is ready for e-signatures.
+- [Signature Readiness Checklist](https://space-sign.ai/signature-readiness-checklist) — Assess whether your business is ready for e-signatures.
 - [Self-Hosting Guide](https://space-sign.ai/blog/self-hosting-guide-docker) — Deploy SpaceSign on your own infrastructure with Docker.
 - [Open-Source E-Signatures](https://space-sign.ai/blog/why-open-source-e-signatures-matter) — Why open-source e-signature solutions matter.
 
@@ -62,20 +71,20 @@ SpaceSign is an AI-powered electronic signature and contract intelligence platfo
 
 - [All Industries](https://space-sign.ai/industries) — Solutions organized by industry vertical.
 - [Construction](https://space-sign.ai/industries/construction) — Contract management for construction projects.
-- [Healthcare](https://space-sign.ai/industries/healthcare) — HIPAA-compliant e-signatures for healthcare.
-- [Legal](https://space-sign.ai/industries/legal) — AI-powered contract review for law firms.
+- [Healthcare](https://space-sign.ai/industries/healthcare) — HIPAA-aware e-signature workflows for healthcare.
+- [Legal](https://space-sign.ai/industries/legal) — AI-assisted contract review for law firms.
 - [Real Estate](https://space-sign.ai/industries/real-estate) — Digital transaction workflows for real estate.
 - [Insurance](https://space-sign.ai/industries/insurance) — Claims and policy document automation.
-- [Government](https://space-sign.ai/industries/government) — Secure document signing for public sector.
+- [Government](https://space-sign.ai/industries/government) — Secure document signing for the public sector.
 - [Education](https://space-sign.ai/industries/education) — Student and administrative document workflows.
 - [Oil and Gas](https://space-sign.ai/industries/oil-and-gas) — Field operations and contract management.
-- [Life Sciences](https://space-sign.ai/industries/life-sciences) — Regulatory-compliant document workflows.
+- [Life Sciences](https://space-sign.ai/industries/life-sciences) — Regulatory-oriented document workflows.
 
 ## Company
 
 - [About Us](https://space-sign.ai/aboutus) — Team, mission, and company background.
 - [Careers](https://space-sign.ai/careers) — Open positions at SpaceSign.
-- [Contact](https://space-sign.ai/request-a-demo) — Get in touch or schedule a demo. Email: info@spaceaiapp.com
+- [Contact](https://space-sign.ai/request-a-demo) — Get in touch or schedule a demo. Email: info@spaceaiapp.com | Phone: +65 8611 1900
 
 ## Sitemap
 

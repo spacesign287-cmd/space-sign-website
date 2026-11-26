@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Script from 'next/script';
+import JsonLd from '@/components/seo/JsonLd';
 
 interface FAQ {
   question: string;
@@ -85,13 +85,16 @@ export default function FAQ() {
 
   return (
     <>
-      <Script id="spacesign-faq-schema" type="application/ld+json" strategy="afterInteractive">
-        {JSON.stringify({
+      <JsonLd
+        id="home-faq-schema"
+        data={{
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
+          '@id': 'https://space-sign.ai/#faq',
+          url: 'https://space-sign.ai/',
           mainEntity: schemaFaqs,
-        })}
-      </Script>
+        }}
+      />
       <section className="py-12 text-gray-900 md:py-20">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6">
         {/* Centered Header */}

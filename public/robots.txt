@@ -7,14 +7,116 @@ Disallow: /api/
 # GPTBot
 User-agent: GPTBot
 Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# OAI-SearchBot
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# ChatGPT-User
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 # ClaudeBot
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Claude-Web
+User-agent: Claude-Web
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# anthropic-ai
+User-agent: anthropic-ai
+Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 # PerplexityBot
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Perplexity-User
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Google-Extended
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Applebot-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Amazonbot
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# CCBot
+User-agent: CCBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# cohere-ai
+User-agent: cohere-ai
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# meta-externalagent
+User-agent: meta-externalagent
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# FacebookBot
+User-agent: FacebookBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Bytespider
+User-agent: Bytespider
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# YouBot
+User-agent: YouBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Diffbot
+User-agent: Diffbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# AI2Bot
+User-agent: AI2Bot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 # Host
 Host: https://space-sign.ai

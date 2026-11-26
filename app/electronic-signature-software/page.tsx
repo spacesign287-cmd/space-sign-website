@@ -126,29 +126,6 @@ const structuredData = {
       '@id': 'https://space-sign.ai/#organization',
     },
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '185',
-    reviewCount: '156',
-  },
-  review: [
-    {
-      '@type': 'Review',
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      author: {
-        '@type': 'Person',
-        name: 'Sarah Johnson',
-      },
-      reviewBody: 'The AI contract analysis feature saved us hours of manual review. Best e-signature platform we\'ve used.',
-    },
-  ],
   mainEntity: {
     '@type': 'FAQPage',
     mainEntity: [

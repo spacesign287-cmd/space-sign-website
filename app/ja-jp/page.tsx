@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: 'https://space-sign.ai/ja-jp',
         images: [
           {
-            url: '/images/spacesign-og-image.jpg',
+            url: '/images/icononly_transparent_nobuffer.png',
             width: 1200,
             height: 630,
             alt: 'SpaceSign 法人向け電子署名ソフトウェア',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
       card: 'summary_large_image',
       title: '最高の法人向け電子署名ソフトウェア | SpaceSign',
       description: '業界をリードする法人向けデジタル署名ソフトウェア。安全なオンライン契約署名。',
-      images: ['/images/spacesign-twitter-card.jpg'],
+      images: ['/images/icononly_transparent_nobuffer.png'],
       creator: '@spacesign',
     },
     robots: {

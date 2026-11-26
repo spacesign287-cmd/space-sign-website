@@ -1,4 +1,5 @@
-import Script from 'next/script';
+import JsonLd from './JsonLd';
+import { SITE } from '@/lib/site';
 
 interface ServiceSchemaProps {
   name: string;
@@ -17,29 +18,25 @@ export default function ServiceSchema({
   areaServed = 'Worldwide',
   id,
 }: ServiceSchemaProps) {
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    ...(id && { '@id': id }),
-    serviceType,
-    name,
-    description,
-    provider: {
-      '@id': 'https://space-sign.ai/#organization',
-    },
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: areaServed,
-    },
-    url,
-  };
+  const schemaId = id || `${url}#service`;
 
   return (
-    <Script
-      id={id ? `${id.replace(/[^a-z0-9]/gi, '-')}-service-schema` : 'service-schema'}
-      type="application/ld+json"
-      strategy="afterInteractive"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    <JsonLd
+      id={`service-${schemaId.replace(/[^a-z0-9]/gi, '-')}`}
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': schemaId,
+        serviceType,
+        name,
+        description,
+        provider: { '@id': `${SITE.url}/#organization` },
+        areaServed: {
+          '@type': 'AdministrativeArea',
+          name: areaServed,
+        },
+        url,
+      }}
     />
   );
 }

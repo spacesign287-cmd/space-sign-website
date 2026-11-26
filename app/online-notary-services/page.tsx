@@ -156,29 +156,6 @@ const structuredData = {
       },
     ],
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '127',
-    reviewCount: '98',
-  },
-  review: [
-    {
-      '@type': 'Review',
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      author: {
-        '@type': 'Person',
-        name: 'Michael Chen',
-      },
-      reviewBody: 'The AI document analysis helped catch potential issues before notarization. Much faster than traditional notary services.',
-    },
-  ],
   mainEntity: {
     '@type': 'FAQPage',
     mainEntity: [

@@ -7,7 +7,6 @@ import FAQ from '@/components/SpaceSignFAQ'
 import AILayerShowcase from '@/components/AILayerShowcase'
 import BrandFAQ from '@/components/BrandFAQ'
 import EnglishWrapper from '@/components/EnglishWrapper'
-import Script from 'next/script'
 import type { Metadata } from 'next'
 import BlogPreview from '@/components/BlogPreview'
 import GlobalPresence from '@/components/GlobalPresence'
@@ -25,9 +24,9 @@ export const metadata: Metadata = {
     siteName: 'SpaceSign',
     images: [
       {
-        url: '/images/spacesign-og-image.jpg',
-        width: 1200,
-        height: 630,
+        url: '/images/icononly_transparent_nobuffer.png',
+        width: 512,
+        height: 512,
         alt: 'SpaceSign AI Contract Analysis and Electronic Signature Platform',
       },
     ],
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Contract Analysis & Electronic Signature Platform | SpaceSign',
     description: 'AI-powered contract analysis and electronic signature platform. Free trial available.',
-    images: ['/images/spacesign-twitter-card.jpg'],
+    images: ['/images/icononly_transparent_nobuffer.png'],
     creator: '@spacesign',
     site: '@spacesign',
   },
@@ -103,11 +102,12 @@ export default function Home() {
         >
           <Hero />
 
-           {/* Quantified experience signals for E-E-A-T */}
+           {/* Experience signal for E-E-A-T. Quantitative claims are withheld
+               until they can be verified by the business owner. */}
            <section aria-label="SpaceSign experience" className="py-12 bg-white/80">
              <div className="container mx-auto max-w-4xl px-4 text-center">
                <p className="text-lg text-gray-700">
-                 Built by a team with 7+ years of combined experience in digital signing and AI, delivering solutions for 500+ organizations and processing 10,000+ documents with 99.9% uptime.
+                 SpaceSign brings AI-assisted contract analysis and secure electronic signatures into one workspace, so teams can understand agreements, reduce manual review, and sign with confidence.
                </p>
              </div>
            </section>
@@ -175,68 +175,6 @@ export default function Home() {
           <BlogPreview />
         </section>
 
-        {/* FAQPage JSON-LD Schema */}
-        <Script
-          id="faq-schema"
-          type="application/ld+json"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "How secure is Space Sign for my documents?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Space Sign prioritizes top-tier security. We utilize end-to-end encryption for all documents and data, secure authentication protocols, and adhere to industry best practices to protect your information and ensure document integrity."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Does Space Sign comply with e-signature regulations?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Absolutely. Space Sign is designed to be compliant with major global e-signature laws and regulations, including ESIGN Act, UETA, and eIDAS, ensuring the legal validity and enforceability of your signed documents."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Can I integrate Space Sign with my existing business tools?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Space Sign is built for seamless integration into your tech stack. Connect with countless services via Zapier, build custom workflows using webhooks, or leverage our powerful and flexible API for bespoke solutions."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What happens if I need to cancel or modify a sent document?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "As a sender, you have full control. You can easily delete sent documents, invalidate signing links, and remove recipients if they haven't signed yet. Our platform ensures flexibility throughout the document lifecycle."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Is Space Sign suitable for both small businesses and enterprises?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Space Sign is designed for scalability. From solo entrepreneurs and small teams needing efficient e-signing to large enterprises requiring advanced integrations and compliance, our platform adapts to your needs."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What kind of support does Space Sign offer?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We offer comprehensive support including an extensive knowledge base, video tutorials, and direct support channels. For premium plans, dedicated account management and priority support are available."
-                  }
-                }
-              ]
-            })
-          }}
-        />
       </main>
     </EnglishWrapper>
   )

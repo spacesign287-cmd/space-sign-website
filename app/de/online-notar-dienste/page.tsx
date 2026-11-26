@@ -127,14 +127,6 @@ const structuredData = {
       },
     ],
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '856',
-    reviewCount: '742',
-  },
 };
 
 export default function OnlineNotarDienstePage() {

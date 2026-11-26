@@ -1,6 +1,38 @@
 const fs = require('fs');
 const pathModule = require('path');
-const lastmodMap = require('./lib/sitemap-lastmod.json');
+
+let lastmodMap = {};
+try {
+  lastmodMap = require('./lib/sitemap-lastmod.json');
+} catch {
+  // Optional map; missing file should not break the postbuild sitemap step.
+  lastmodMap = {};
+}
+
+// AI and answer-engine crawlers that are explicitly allowed to read public
+// content. Private routes (/admin/, /api/) stay disallowed via the * policy.
+// Allow-listing is informational: robots.txt is not access control.
+const aiCrawlers = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-Web',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot-Extended',
+  'Amazonbot',
+  'CCBot',
+  'cohere-ai',
+  'meta-externalagent',
+  'FacebookBot',
+  'Bytespider',
+  'YouBot',
+  'Diffbot',
+  'AI2Bot',
+];
 
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
@@ -48,18 +80,11 @@ module.exports = {
         // and blocked URLs cannot surface their noindex directive.
         disallow: ['/admin/', '/api/'],
       },
-      {
-        userAgent: 'GPTBot',
+      ...aiCrawlers.map((userAgent) => ({
+        userAgent,
         allow: '/',
-      },
-      {
-        userAgent: 'ClaudeBot',
-        allow: '/',
-      },
-      {
-        userAgent: 'PerplexityBot',
-        allow: '/',
-      },
+        disallow: ['/admin/', '/api/'],
+      })),
     ],
   },
   transform: async (config, path) => {
@@ -68,6 +93,7 @@ module.exports = {
       '/electronic-signature-software': 0.95,
       '/online-notary-services': 0.9,
       '/vs/docusign': 0.9,
+      '/faq': 0.85,
       '/blog': 0.85,
       '/industries/construction': 0.85,
       '/aboutus': 0.8,

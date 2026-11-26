@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     locale: 'de_DE',
     images: [
       {
-        url: '/images/spacesign-og-image.jpg',
+        url: '/images/icononly_transparent_nobuffer.png',
         width: 1200,
         height: 630,
         alt: 'SpaceSign KI-Vertragsanalyse-Plattform',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'KI-Vertragsanalyse & Elektronische Signatur-Plattform',
     description: 'Revolutionäre KI-gestützte Vertragsintelligenz und digitale Signaturplattform. Kostenlose Testversion verfügbar.',
-    images: ['/images/spacesign-twitter-card.jpg'],
+    images: ['/images/icononly_transparent_nobuffer.png'],
     creator: '@spacesign',
     site: '@spacesign',
   },

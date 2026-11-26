@@ -33,14 +33,6 @@ export default function IamPage() {
             priceCurrency: 'USD',
             priceValidUntil: '2026-12-31',
           },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.8',
-            bestRating: '5',
-            worstRating: '1',
-            ratingCount: '1250',
-            reviewCount: '1127',
-          },
           featureList: [
             'Contract lifecycle management',
             'AI contract review',

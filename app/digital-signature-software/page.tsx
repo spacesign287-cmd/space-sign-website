@@ -132,47 +132,6 @@ const digitalSignatureSchema = {
       '@id': 'https://space-sign.ai/#organization',
     },
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    bestRating: '5',
-    worstRating: '1',
-    ratingCount: '1250',
-    reviewCount: '1127',
-    name: 'SpaceSign Digital Signature Software Reviews',
-  },
-  review: [
-    {
-      '@type': 'Review',
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      author: {
-        '@type': 'Person',
-        name: 'Sarah Chen',
-        jobTitle: 'Legal Operations Manager',
-      },
-      reviewBody: 'The best digital signature software we have used. The AI contract analysis feature caught several critical issues before signing. Highly recommend for any business.',
-      datePublished: '2025-12-15',
-    },
-    {
-      '@type': 'Review',
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      author: {
-        '@type': 'Person',
-        name: 'Michael Rodriguez',
-        jobTitle: 'Small Business Owner',
-      },
-      reviewBody: 'Switched from DocuSign to SpaceSign and never looked back. The digital signature software is more intuitive and the AI features save us hours of contract review.',
-      datePublished: '2025-11-28',
-    },
-  ],
   mainEntity: {
     '@type': 'FAQPage',
     mainEntity: [

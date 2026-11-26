@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
     description: 'PACE AI extracts metadata, analyzes clauses, and lets you chat with contracts — 95%+ accuracy.',
-    images: ['/images/spacesign-twitter-card.jpg'],
+    images: ['/images/icononly_transparent_nobuffer.png'],
     creator: '@spacesign',
   },
   robots: {
@@ -78,14 +78,6 @@ export default function AIDocumentIntelligencePage() {
             price: '0',
             priceCurrency: 'USD',
             priceValidUntil: '2026-12-31',
-          },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.8',
-            bestRating: '5',
-            worstRating: '1',
-            ratingCount: '1250',
-            reviewCount: '1127',
           },
           featureList: [
             'AI document analysis',

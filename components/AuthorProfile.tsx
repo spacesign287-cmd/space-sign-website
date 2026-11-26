@@ -23,30 +23,38 @@ export default function AuthorProfile({ author }: AuthorProfileProps) {
 
   const isTeam = /team/i.test(author.name);
 
-  const personSchema = {
-    '@context': 'https://schema.org',
-    '@type': isTeam ? 'Organization' : 'Person',
-    '@id': `https://space-sign.ai/author/${author.slug}#person`,
-    name: author.name,
-    jobTitle: author.role,
-    url: `https://space-sign.ai/author/${author.slug}`,
-    mainEntityOfPage: `https://space-sign.ai/author/${author.slug}`,
-    worksFor: {
-      '@id': 'https://space-sign.ai/#organization',
-    },
-    description: author.bio,
-    knowsAbout: author.expertise,
-    ...(author.avatar && { image: author.avatar }),
-    ...(author.linkedin && { sameAs: [author.linkedin] }),
-  };
+  // Only emit Person schema for owner-verified individuals. Team/editorial
+  // profiles are represented as an Organization entity. Unverified named
+  // authors emit no schema to avoid publishing fabricated people.
+  const personSchema =
+    !isTeam && !author.verified
+      ? null
+      : {
+          '@context': 'https://schema.org',
+          '@type': isTeam ? 'Organization' : 'Person',
+          '@id': `https://space-sign.ai/author/${author.slug}#person`,
+          name: author.name,
+          jobTitle: author.role,
+          url: `https://space-sign.ai/author/${author.slug}`,
+          mainEntityOfPage: `https://space-sign.ai/author/${author.slug}`,
+          worksFor: {
+            '@id': 'https://space-sign.ai/#organization',
+          },
+          description: author.bio,
+          knowsAbout: author.expertise,
+          ...(author.avatar && { image: author.avatar }),
+          ...(author.linkedin && { sameAs: [author.linkedin] }),
+        };
 
   return (
     <>
-      <script
-        id={`author-schema-${author.slug}`}
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-      />
+      {personSchema && (
+        <script
+          id={`author-schema-${author.slug}`}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+      )}
       <div className="min-h-screen bg-white">
         {/* Header */}
         <section className="pt-28 pb-12 md:pt-32 md:pb-16 bg-gradient-to-b from-gray-50 to-white">

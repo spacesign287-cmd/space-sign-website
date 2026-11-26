@@ -18,7 +18,7 @@ export const metadata: Metadata = {
         url: '/social-media-platforms',
         images: [
             {
-                url: '/images/spacesign-og-image.jpg',
+                url: '/images/icononly_transparent_nobuffer.png',
                 width: 1200,
                 height: 630,
                 alt: 'SpaceSign AI Contract Analysis Platform',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Official Social Media Platforms & Channels',
         description: 'Find all official Space Sign handles, communities, and confirmed public listings in one place.',
-        images: ['/images/spacesign-twitter-card.jpg'],
+        images: ['/images/icononly_transparent_nobuffer.png'],
         creator: '@spacesign',
     }
 };

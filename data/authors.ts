@@ -7,6 +7,13 @@ export interface Author {
   expertise: string[];
   avatar?: string;
   linkedin?: string;
+  /**
+   * Set to true only after the business owner confirms the person is real,
+   * currently associated with SpaceSign, and approves the published bio,
+   * credentials and profile links. Unverified authors must not emit Person
+   * schema.
+   */
+  verified?: boolean;
 }
 
 export const authors: { [key: string]: Author } = {

@@ -71,7 +71,7 @@ export default async function CaseStudyPage({ params }: Props) {
     ? study.image.startsWith('http')
       ? study.image
       : `https://space-sign.ai${study.image.startsWith('/') ? '' : '/'}${study.image}`
-    : 'https://space-sign.ai/images/spacesign-og-image.jpg';
+    : 'https://space-sign.ai/images/icononly_transparent_nobuffer.png';
   const authorSlug = study.author.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
 
   const articleSchema = {

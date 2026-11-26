@@ -688,7 +688,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             url: `https://space-sign.ai/chinese/blog/${slug}`,
             images: [
               {
-                url: post.image || '/images/spacesign-og-image.jpg',
+                url: post.image || '/images/icononly_transparent_nobuffer.png',
                 width: 1200,
                 height: 630,
                 alt: post.title,
@@ -699,7 +699,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             card: 'summary_large_image',
             title: post.title,
             description: post.description,
-            images: [post.image || '/images/spacesign-twitter-card.jpg'],
+            images: [post.image || '/images/icononly_transparent_nobuffer.png'],
             creator: '@spacesign',
         },
         robots: {

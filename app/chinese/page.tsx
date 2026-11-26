@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: 'https://space-sign.ai/chinese',
     images: [
       {
-        url: '/images/spacesign-og-image.jpg',
+        url: '/images/icononly_transparent_nobuffer.png',
         width: 1200,
         height: 630,
         alt: 'SpaceSign 企业电子签名软件',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '最佳企业电子签名软件 | SpaceSign',
     description: '领先的企业级数字签名软件。安全的在线合同签署。',
-    images: ['/images/spacesign-twitter-card.jpg'],
+    images: ['/images/icononly_transparent_nobuffer.png'],
     creator: '@spacesign',
   },
   robots: {
