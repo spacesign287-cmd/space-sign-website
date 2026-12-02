@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="SpaceSign on Microsoft Dynamics 365">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f3f8f"/>
+      <stop offset="0.55" stop-color="#1668e8"/>
+      <stop offset="1" stop-color="#36b7e8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9fe0ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9fe0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#051d47" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="960" cy="220" r="300" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-width="2" opacity="0.16">
+    <line x1="720" y1="150" x2="900" y2="90"/>
+    <line x1="900" y1="90" x2="1060" y2="170"/>
+    <line x1="1060" y1="170" x2="1010" y2="330"/>
+    <line x1="720" y1="150" x2="790" y2="300"/>
+    <line x1="790" y1="300" x2="1010" y2="330"/>
+    <line x1="900" y1="90" x2="1010" y2="330"/>
+  </g>
+  <g fill="#bfe6ff" opacity="0.7">
+    <circle cx="720" cy="150" r="6"/><circle cx="900" cy="90" r="8"/><circle cx="1060" cy="170" r="7"/><circle cx="1010" cy="330" r="8"/><circle cx="790" cy="300" r="6"/>
+  </g>
+
+  <!-- CRM window -->
+  <g filter="url(#sh)">
+    <rect x="700" y="300" width="400" height="290" rx="22" fill="#ffffff" opacity="0.96"/>
+    <rect x="700" y="300" width="400" height="60" rx="22" fill="#eaf3ff"/>
+    <circle cx="732" cy="330" r="7" fill="#ff6b6b"/><circle cx="756" cy="330" r="7" fill="#ffd166"/><circle cx="780" cy="330" r="7" fill="#37d67a"/>
+    <rect x="730" y="392" width="150" height="18" rx="9" fill="#cfe0f7"/>
+    <rect x="730" y="428" width="240" height="14" rx="7" fill="#dbe8f9"/>
+    <rect x="730" y="458" width="210" height="14" rx="7" fill="#dbe8f9"/>
+    <rect x="730" y="500" width="150" height="44" rx="12" fill="#1668e8"/>
+    <text x="754" y="529" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Sign</text>
+    <path d="M905,506 l26,26 l52,-58" stroke="#0f9d6b" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="80" y="150" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#bfe0ff" letter-spacing="3">MICROSOFT DYNAMICS 365</text>
+  <text x="80" y="270" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="82" font-weight="900" fill="#ffffff">Review. Sign.</text>
+  <text x="80" y="360" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="82" font-weight="900" fill="#bfe0ff">Inside your CRM.</text>
+  <text x="80" y="430" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#e3f1ff">AI-native contract intelligence, wherever you sell.</text>
+  <g transform="translate(80,600)">
+    <rect width="250" height="62" rx="31" fill="#ffffff"/>
+    <text x="34" y="40" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#0f3f8f">SpaceSign</text>
+  </g>
+</svg>

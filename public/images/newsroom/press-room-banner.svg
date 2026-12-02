@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="SpaceSign Press Room — News, Updates and Announcements. AI-powered contract analysis and electronic signatures.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9fcff"/>
+      <stop offset="0.55" stop-color="#eef6ff"/>
+      <stop offset="1" stop-color="#dfeeff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fb8ff" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#a9d0ff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b44a8"/>
+      <stop offset="1" stop-color="#0a2f7a"/>
+    </linearGradient>
+    <linearGradient id="press" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a74ee"/>
+      <stop offset="1" stop-color="#0f5bd6"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c49b8"/>
+      <stop offset="1" stop-color="#0a3d9e"/>
+    </linearGradient>
+    <linearGradient id="podium" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#69b3ff"/>
+      <stop offset="1" stop-color="#1c5fd0"/>
+    </linearGradient>
+    <linearGradient id="podiumTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe2ff"/>
+      <stop offset="1" stop-color="#5aa4ff"/>
+    </linearGradient>
+    <linearGradient id="penBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b6fd6"/>
+      <stop offset="1" stop-color="#0b2f74"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d97ff"/>
+      <stop offset="1" stop-color="#0b4fc4"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef4ff"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="cardshadow" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#0a3a8f" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- Soft glow -->
+  <circle cx="1270" cy="430" r="430" fill="url(#glow)"/>
+  <circle cx="1360" cy="300" r="220" fill="#bfe0ff" opacity="0.35" filter="url(#soft)"/>
+
+  <!-- Background waves -->
+  <path d="M0,812 C280,742 560,880 860,820 C1140,764 1380,838 1600,792 L1600,900 L0,900 Z" fill="#cfe4ff" opacity="0.75"/>
+  <path d="M0,848 C300,796 620,900 940,846 C1210,802 1420,860 1600,832 L1600,900 L0,900 Z" fill="#b9d6ff" opacity="0.65"/>
+  <path d="M0,884 C360,848 700,912 1040,876 C1280,852 1460,884 1600,868 L1600,900 L0,900 Z" fill="#a4c8fb" opacity="0.55"/>
+
+  <!-- Network constellation -->
+  <g stroke="#8fc2ff" stroke-width="2" opacity="0.55">
+    <line x1="1010" y1="220" x2="1120" y2="150"/>
+    <line x1="1120" y1="150" x2="1250" y2="205"/>
+    <line x1="1250" y1="205" x2="1350" y2="140"/>
+    <line x1="1350" y1="140" x2="1470" y2="200"/>
+    <line x1="1470" y1="200" x2="1520" y2="300"/>
+    <line x1="1250" y1="205" x2="1260" y2="320"/>
+    <line x1="1120" y1="150" x2="1060" y2="290"/>
+    <line x1="1060" y1="290" x2="1180" y2="360"/>
+    <line x1="1180" y1="360" x2="1260" y2="320"/>
+    <line x1="1260" y1="320" x2="1400" y2="330"/>
+    <line x1="1400" y1="330" x2="1520" y2="300"/>
+    <line x1="1400" y1="330" x2="1470" y2="200"/>
+  </g>
+  <g fill="#9dccff">
+    <circle cx="1010" cy="220" r="7"/>
+    <circle cx="1120" cy="150" r="9"/>
+    <circle cx="1250" cy="205" r="8"/>
+    <circle cx="1350" cy="140" r="10"/>
+    <circle cx="1470" cy="200" r="8"/>
+    <circle cx="1520" cy="300" r="9"/>
+    <circle cx="1060" cy="290" r="7"/>
+    <circle cx="1180" cy="360" r="7"/>
+    <circle cx="1260" cy="320" r="8"/>
+    <circle cx="1400" cy="330" r="9"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="1250" cy="205" r="3"/>
+    <circle cx="1350" cy="140" r="3.5"/>
+    <circle cx="1400" cy="330" r="3"/>
+    <circle cx="1120" cy="150" r="3"/>
+  </g>
+
+  <!-- Podium -->
+  <ellipse cx="1250" cy="700" rx="360" ry="96" fill="#8cbcff" opacity="0.45"/>
+  <ellipse cx="1250" cy="690" rx="330" ry="86" fill="url(#podium)" opacity="0.9"/>
+  <ellipse cx="1250" cy="672" rx="300" ry="72" fill="url(#podiumTop)"/>
+  <ellipse cx="1250" cy="666" rx="250" ry="56" fill="#eaf5ff" opacity="0.85"/>
+  <path d="M950,690 C1030,742 1470,742 1550,690" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.6"/>
+
+  <!-- Document -->
+  <g transform="rotate(-7 1180 410)" filter="url(#cardshadow)">
+    <rect x="990" y="180" width="370" height="470" rx="20" fill="url(#paper)"/>
+    <rect x="990" y="180" width="370" height="470" rx="20" fill="none" stroke="#dbe7fb" stroke-width="2"/>
+    <text x="1040" y="258" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#9fb2cf" letter-spacing="2">CONTRACT</text>
+    <g fill="#c9d6ea">
+      <rect x="1040" y="300" width="272" height="16" rx="8"/>
+      <rect x="1040" y="338" width="272" height="16" rx="8"/>
+      <rect x="1040" y="376" width="230" height="16" rx="8"/>
+      <rect x="1040" y="414" width="272" height="16" rx="8"/>
+      <rect x="1040" y="452" width="200" height="16" rx="8"/>
+    </g>
+    <path d="M1075,560 C1100,516 1112,590 1138,552 C1155,528 1160,566 1180,548 C1200,530 1210,572 1238,540 C1252,524 1262,536 1276,520" stroke="#1c5fd0" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="1040" y="602" width="180" height="2" fill="#dbe7fb"/>
+  </g>
+
+  <!-- Pen -->
+  <g transform="rotate(30 1380 430)" filter="url(#cardshadow)">
+    <rect x="1352" y="235" width="62" height="330" rx="31" fill="url(#penBody)"/>
+    <rect x="1352" y="235" width="18" height="330" rx="9" fill="#72aefc" opacity="0.55"/>
+    <rect x="1352" y="330" width="62" height="20" fill="#cfe2ff"/>
+    <rect x="1352" y="420" width="62" height="10" fill="#cfe2ff"/>
+    <path d="M1352,560 L1383,640 L1414,560 Z" fill="#0a2f74"/>
+    <path d="M1373,610 L1383,640 L1393,610 Z" fill="#8fc2ff"/>
+  </g>
+
+  <!-- Shield -->
+  <g filter="url(#cardshadow)">
+    <path d="M1030,596 L1120,560 L1210,596 L1210,684 C1210,738 1170,782 1120,806 C1070,782 1030,738 1030,684 Z" fill="url(#shield)"/>
+    <path d="M1030,596 L1120,560 L1210,596 L1210,684 C1210,738 1170,782 1120,806 C1070,782 1030,738 1030,684 Z" fill="none" stroke="#bfe0ff" stroke-width="5" opacity="0.7"/>
+    <path d="M1070,680 L1105,716 L1172,644" stroke="#ffffff" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Logo -->
+  <text x="88" y="150" font-family="'Segoe Script','Brush Script MT','Lucida Handwriting',cursive" font-size="84" font-style="italic" fill="#0b3fa8">Space Sign</text>
+  <path d="M96,178 C250,158 420,190 552,168" stroke="#0b3fa8" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Headline -->
+  <text x="84" y="348" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="116" font-weight="900" fill="url(#headline)" letter-spacing="1">SPACE SIGN</text>
+  <text x="84" y="486" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="132" font-weight="900" fill="url(#press)" letter-spacing="1">PRESS ROOM</text>
+
+  <!-- Megaphone icon -->
+  <g transform="translate(842,220)">
+    <path d="M0,64 L70,30 L70,98 L0,64 Z" fill="#1668e8"/>
+    <rect x="70" y="26" width="26" height="76" rx="10" fill="#0f5bd6"/>
+    <path d="M96,44 C126,48 126,80 96,84" stroke="#1668e8" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <rect x="10" y="100" width="34" height="18" rx="9" fill="#0f5bd6"/>
+    <g stroke="#1668e8" stroke-width="7" stroke-linecap="round">
+      <line x1="132" y1="30" x2="156" y2="16"/>
+      <line x1="138" y1="64" x2="166" y2="64"/>
+      <line x1="132" y1="98" x2="156" y2="112"/>
+    </g>
+  </g>
+
+  <!-- Pill -->
+  <rect x="84" y="536" width="900" height="94" rx="47" fill="url(#pill)"/>
+  <text x="136" y="600" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#ffffff">News &#8226; Updates &#8226; Announcements</text>
+
+  <!-- Subtitle -->
+  <text x="88" y="716" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" fill="#0a2f7a">AI-Powered Contract Analysis &amp;</text>
+  <text x="88" y="772" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" fill="#0a2f7a">Electronic Signatures</text>
+</svg>

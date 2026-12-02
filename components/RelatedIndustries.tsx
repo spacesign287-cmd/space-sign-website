@@ -21,6 +21,7 @@ import {
   ShoppingCart,
   HandHeart,
   ArrowRight,
+  Network,
 } from 'lucide-react';
 
 const iconMap: { [key: string]: React.ElementType } = {
@@ -37,6 +38,7 @@ const iconMap: { [key: string]: React.ElementType } = {
   procurement: ShoppingCart,
   'real-estate': Home,
   transportation: Truck,
+  'supply-chains': Network,
   infrastructure: Briefcase,
   defense: Shield,
   marine: Anchor,
@@ -135,6 +137,13 @@ const industryDetails: Record<string, { name: string; description: string; gradi
     gradient: 'from-yellow-50 via-amber-50 to-orange-50',
     border: 'border-yellow-200 hover:border-yellow-400',
     accent: 'text-yellow-600',
+  },
+  'supply-chains': {
+    name: 'Supply Chains',
+    description: 'Streamline supply chain agreements and vendor workflows.',
+    gradient: 'from-blue-50 via-indigo-50 to-violet-50',
+    border: 'border-blue-200 hover:border-blue-400',
+    accent: 'text-blue-600',
   },
   infrastructure: {
     name: 'Infrastructure',

@@ -27,6 +27,7 @@ import {
   ShoppingCart,
   ShoppingBag,
   TrendingUp,
+  Network,
 } from 'lucide-react';
 
 // Create a map to look up icons based on the slug
@@ -49,6 +50,7 @@ const iconMap: { [key: string]: React.ElementType } = {
   retail: ShoppingBag,
   sales: TrendingUp,
   transportation: Truck,
+  'supply-chains': Network,
   infrastructure: Briefcase,
   defense: Shield,
   marine: Anchor,
@@ -76,6 +78,7 @@ const gradientMap: { [key: string]: string } = {
   retail: 'from-fuchsia-50 via-purple-50 to-violet-50',
   sales: 'from-green-50 via-emerald-50 to-teal-50',
   transportation: 'from-yellow-50 via-amber-50 to-orange-50',
+  'supply-chains': 'from-blue-50 via-indigo-50 to-violet-50',
   infrastructure: 'from-stone-50 via-neutral-50 to-gray-50',
   defense: 'from-slate-50 via-zinc-50 to-stone-50',
   marine: 'from-cyan-50 via-blue-50 to-indigo-50',
@@ -103,6 +106,7 @@ const borderMap: { [key: string]: string } = {
   retail: 'border-fuchsia-200',
   sales: 'border-green-200',
   transportation: 'border-yellow-200',
+  'supply-chains': 'border-blue-200',
   infrastructure: 'border-stone-200',
   defense: 'border-slate-200',
   marine: 'border-cyan-200',
@@ -130,6 +134,7 @@ const accentMap: { [key: string]: string } = {
   retail: 'text-fuchsia-600',
   sales: 'text-green-600',
   transportation: 'text-yellow-600',
+  'supply-chains': 'text-blue-600',
   infrastructure: 'text-stone-600',
   defense: 'text-slate-700',
   marine: 'text-cyan-600',

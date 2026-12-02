@@ -56,7 +56,7 @@ export default function AIDocumentIntelligence() {
       icon: GitCompare,
       title: 'AI Document Comparison',
       description:
-        'Compare two versions with AI precision. See major changes, minor edits, confidence scores, and highlighted differences with 95%+ accuracy.',
+        'Compare two versions and review major and minor changes, confidence indicators, and highlighted differences. Confidence indicators are not independently validated accuracy benchmarks.',
       color: 'from-pink-500 to-rose-500',
       // ai-compare.png shows the AI comparison result screen
       screenshot: '/screenshots/ai-compare.png',
@@ -66,23 +66,23 @@ export default function AIDocumentIntelligence() {
   const benefits = [
     {
       icon: Clock,
-      title: 'Review documents in seconds',
-      text: 'AI reads and analyzes multi-page contracts faster than humanly possible. Get summaries, risks, and key points instantly.',
+      title: 'Make agreements easier to navigate',
+      text: 'Use summaries and extracted key points to guide a closer review of the original agreement.',
     },
     {
       icon: CheckCircle,
-      title: '95%+ accuracy on analysis',
-      text: 'AI-powered comparison detects major and minor changes with confidence scores. Never miss a critical clause modification.',
+      title: 'Keep human review in the loop',
+      text: 'AI can miss or misread terms. Check each finding against the full agreement before making a decision.',
     },
     {
       icon: Shield,
-      title: 'Spot risks before signing',
-      text: 'AI flags risky clauses, unusual obligations, and missing approvals — protecting your business from hidden liabilities.',
+      title: 'Prioritize clauses for review',
+      text: 'Use potential risk flags to focus attention, not as a complete assessment of an agreement.',
     },
     {
       icon: TrendingUp,
-      title: 'Scale your legal team',
-      text: 'One lawyer can review 10x more contracts with AI assistance. Document chat answers stakeholder questions without forwarding PDFs.',
+      title: 'Give reviewers useful context',
+      text: 'Document chat can help teams locate information, while reviewers remain responsible for the interpretation and decision.',
     },
   ];
 
@@ -159,8 +159,8 @@ export default function AIDocumentIntelligence() {
               </h1>
 
               <p className="text-lg text-gray-600 max-w-2xl mb-6">
-                Upload any document and let AI extract metadata, analyze clauses, answer questions, 
-                and compare versions. See obligations, risks, and changes instantly — with 95%+ accuracy.
+                Use AI to extract metadata, analyze clauses, answer questions, and compare versions.
+                Treat summaries and potential risk flags as prompts for human review, not as final decisions.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -190,8 +190,8 @@ export default function AIDocumentIntelligence() {
                   transition={{ duration: 0.45 }}
                   className="rounded-xl p-4 bg-white border border-gray-100 shadow-sm"
                 >
-                  <div className="text-2xl font-bold text-purple-600">&lt;30s</div>
-                  <div className="text-xs text-gray-600">Average analysis time</div>
+                  <div className="text-2xl font-bold text-purple-600">AI</div>
+                  <div className="text-xs text-gray-600">Surfaces information for review</div>
                 </motion.div>
 
                 <motion.div
@@ -200,8 +200,8 @@ export default function AIDocumentIntelligence() {
                   transition={{ duration: 0.5, delay: 0.05 }}
                   className="rounded-xl p-4 bg-gradient-to-r from-indigo-50 to-white border border-gray-100 shadow-sm"
                 >
-                  <div className="text-2xl font-bold text-indigo-600">95%+</div>
-                  <div className="text-xs text-gray-600">AI comparison accuracy</div>
+                  <div className="text-2xl font-bold text-indigo-600">Human</div>
+                  <div className="text-xs text-gray-600">Checks findings against the source</div>
                 </motion.div>
 
                 <motion.div
@@ -210,8 +210,8 @@ export default function AIDocumentIntelligence() {
                   transition={{ duration: 0.55, delay: 0.1 }}
                   className="rounded-xl p-4 bg-white border border-gray-100 shadow-sm"
                 >
-                  <div className="text-2xl font-bold text-emerald-600">10x</div>
-                  <div className="text-xs text-gray-600">Faster contract reviews</div>
+                  <div className="text-2xl font-bold text-emerald-600">No benchmark</div>
+                  <div className="text-xs text-gray-600">Quantitative accuracy not published</div>
                 </motion.div>
               </div>
             </motion.div>
@@ -227,13 +227,16 @@ export default function AIDocumentIntelligence() {
               <div className="relative rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-2xl">
                 <Image
                   src="/screenshots/ai-compare.png"
-                  alt="PACE AI Document Comparison — analysis complete with 95% confidence score"
+                  alt="Illustrative PACE AI document comparison interface with sample confidence values"
                   width={700}
                   height={480}
                   className="w-full h-auto object-cover"
                   priority
                 />
               </div>
+              <p className="mt-3 text-xs leading-relaxed text-gray-500">
+                Illustrative interface with sample data. Confidence indicators are not independently validated accuracy benchmarks.
+              </p>
             </motion.div>
           </div>
         </div>
@@ -528,7 +531,7 @@ export default function AIDocumentIntelligence() {
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
                     <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
-                    <span className="text-sm text-gray-600">95% confidence score on analysis accuracy</span>
+                    <span className="text-sm text-gray-600">No quantitative accuracy benchmark has been published</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
@@ -671,10 +674,9 @@ export default function AIDocumentIntelligence() {
               <span className="text-white text-lg font-serif leading-none">&ldquo;</span>
             </div>
             <p className="text-lg text-gray-700 italic leading-relaxed mb-6 pl-2">
-              "AI document intelligence is fundamentally changing how businesses interact with their contracts.
-              Instead of lawyers spending hours reading every clause, AI can surface risks, extract obligations,
-              and answer complex questions in seconds — with accuracy that improves as the model learns from
-              each document it processes."
+              "AI document intelligence can help organize contract information, surface clauses for closer review,
+              and answer questions about document text. Reviewers should verify each result against the source
+              agreement and retain responsibility for legal and business decisions."
             </p>
             <div className="flex items-center gap-3 pl-2">
               <div className="h-10 w-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
@@ -697,7 +699,7 @@ export default function AIDocumentIntelligence() {
             See AI Document Intelligence in Action
           </h2>
           <p className="text-lg text-purple-100 mb-8 max-w-2xl mx-auto">
-            Upload a contract and watch PACE AI extract metadata, analyze clauses, and answer your questions in seconds.
+            Explore AI-assisted document analysis and keep your team in control of every review decision.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
@@ -730,7 +732,7 @@ export default function AIDocumentIntelligence() {
               name: 'What is AI document intelligence?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'AI document intelligence uses machine learning to automatically read, understand, and extract insights from contracts and documents. It identifies clauses, detects risks, answers questions via chat, and compares document versions without manual review.',
+                text: 'AI document intelligence uses machine learning to help organize information from contracts and documents. It can support clause review, document questions, and version comparison, but people should verify its output against the source.',
               },
             },
             {
@@ -738,7 +740,7 @@ export default function AIDocumentIntelligence() {
               name: 'How accurate is SpaceSign AI document analysis?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'SpaceSign PACE AI achieves 95%+ accuracy on clause extraction and metadata identification. Performance varies by document type and complexity. Users should review AI-generated outputs before relying on them for legal or business decisions.',
+                text: 'SpaceSign has not published a quantitative accuracy benchmark for its AI analysis. Results can vary by document; verify findings against the original and consult qualified reviewers for legal decisions.',
               },
             },
             {
@@ -780,11 +782,11 @@ export default function AIDocumentIntelligence() {
           <div className="space-y-8">
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
               <h3 className="text-lg font-semibold text-gray-900 mb-3">What is AI document intelligence?</h3>
-              <p className="text-gray-600">AI document intelligence uses machine learning to automatically read, understand, and extract insights from contracts and documents. It identifies clauses, detects risks, answers questions via chat, and compares document versions without manual review.</p>
+              <p className="text-gray-600">AI document intelligence uses machine learning to help organize information from contracts and documents. It can support clause review, document questions, and version comparison, but people should verify its output against the source.</p>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
               <h3 className="text-lg font-semibold text-gray-900 mb-3">How accurate is SpaceSign AI document analysis?</h3>
-              <p className="text-gray-600">SpaceSign PACE AI achieves 95%+ accuracy on clause extraction and metadata identification. Performance varies by document type and complexity. Users should review AI-generated outputs before relying on them for legal or business decisions.</p>
+              <p className="text-gray-600">SpaceSign has not published a quantitative accuracy benchmark for its AI analysis. Results can vary by document; verify findings against the original and consult qualified reviewers for legal decisions.</p>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Can AI analyze scanned documents and PDFs?</h3>

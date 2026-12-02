@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="SpaceSign SOC 2 Type II certification">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03372f"/>
+      <stop offset="0.55" stop-color="#06604f"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#01120f" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="940" cy="330" r="330" fill="url(#glow)"/>
+
+  <g filter="url(#sh)">
+    <path d="M760,180 L940,110 L1120,180 L1120,350 C1120,470 1030,560 940,610 C850,560 760,470 760,350 Z" fill="url(#shield)"/>
+    <path d="M760,180 L940,110 L1120,180 L1120,350 C1120,470 1030,560 940,610 C850,560 760,470 760,350 Z" fill="none" stroke="#a7f3e4" stroke-width="6" opacity="0.7"/>
+    <path d="M840,350 L915,425 L1050,270" stroke="#03372f" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="80" y="118" width="230" height="56" rx="28" fill="#ffffff" opacity="0.16"/>
+  <text x="110" y="156" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#a7f3e4">SECURITY</text>
+
+  <text x="80" y="292" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="82" font-weight="900" fill="#ffffff">SOC 2</text>
+  <text x="80" y="382" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="82" font-weight="900" fill="#a7f3e4">Type II</text>
+  <text x="80" y="442" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#c7ffee">Security · Availability · Confidentiality</text>
+
+  <g transform="translate(80,600)">
+    <rect width="250" height="62" rx="31" fill="#ffffff"/>
+    <text x="34" y="40" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#06604f">SpaceSign</text>
+  </g>
+</svg>

@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
-  description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — a contract analysis platform with 95%+ accuracy. Try free.',
+  description: 'Explore AI-assisted document analysis, clause review, and document chat, with clear guidance on human review.',
   keywords: [
     'AI document analysis',
     'contract analysis platform',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
-    description: 'Upload documents and let PACE AI extract metadata, analyze clauses, and chat with contracts — 95%+ accuracy. Try free.',
+    description: 'Explore AI-assisted document analysis, clause review, and document chat, with clear guidance on human review.',
     type: 'website',
     siteName: 'SpaceSign',
     url: 'https://space-sign.ai/products/ai-document-intelligence',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'AI Document Intelligence | SpaceSign Powered by PACE AI',
-    description: 'PACE AI extracts metadata, analyzes clauses, and lets you chat with contracts — 95%+ accuracy.',
+    description: 'Explore AI-assisted document analysis, clause review, and document chat, with clear guidance on human review.',
     images: ['/images/icononly_transparent_nobuffer.png'],
     creator: '@spacesign',
   },
@@ -72,7 +72,7 @@ export default function AIDocumentIntelligencePage() {
           name: 'SpaceSign AI Document Intelligence',
           applicationCategory: 'BusinessApplication',
           operatingSystem: 'Web-based',
-          description: 'AI-powered document intelligence platform for contract analysis, clause extraction, document chat, version comparison, and risk detection with 95%+ accuracy.',
+          description: 'AI-assisted document intelligence for contract analysis, clause review, document chat, version comparison, and human review.',
           offers: {
             '@type': 'Offer',
             price: '0',
@@ -86,7 +86,6 @@ export default function AIDocumentIntelligencePage() {
             'Version comparison',
             'Risk detection',
             'Metadata extraction',
-            '95%+ accuracy',
           ],
         })}
       </Script>
@@ -108,7 +107,7 @@ export default function AIDocumentIntelligencePage() {
               name: 'How accurate is SpaceSign AI document analysis?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'SpaceSign AI document analysis achieves 95%+ accuracy for metadata extraction and clause detection. The PACE AI engine continuously improves through machine learning, and accuracy varies by document type and complexity. Complex legal contracts may have slightly lower accuracy than standardized forms.',
+                text: 'SpaceSign has not published a quantitative accuracy benchmark for its AI analysis. Results can vary by document; verify findings against the original and consult qualified reviewers for legal decisions.',
               },
             },
             {
@@ -148,7 +147,7 @@ export default function AIDocumentIntelligencePage() {
               name: 'Is my document data secure during AI analysis?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Yes, SpaceSign employs SOC 2 compliant security practices with end-to-end encryption for all documents uploaded for AI analysis. Documents are processed in isolated environments, and you maintain full control over data retention and deletion.',
+                text: 'SpaceSign is still publishing detailed AI data-handling and security documentation. Review the security and AI trust pages or contact the team before uploading confidential or regulated documents.',
               },
             },
           ],

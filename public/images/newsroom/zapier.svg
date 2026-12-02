@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="SpaceSign Zapier integration for automated agreement workflows">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b1060"/>
+      <stop offset="0.55" stop-color="#5b21b6"/>
+      <stop offset="1" stop-color="#9333ea"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e9b8ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#e9b8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#1a0736" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="940" cy="330" r="340" fill="url(#glow)"/>
+
+  <!-- Workflow nodes -->
+  <g stroke="#d8b4fe" stroke-width="4" opacity="0.75" fill="none">
+    <path d="M700,330 C790,250 850,250 940,330 C1030,410 1090,410 1160,330"/>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="660" y="290" width="80" height="80" rx="20" fill="#ffffff"/>
+    <path d="M690,342 l18,-30 l10,18 l14,-22" stroke="#7c3aed" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="940" cy="330" r="52" fill="#ffffff"/>
+    <path d="M956,296 l-30,42 h22 l-6,34 l30,-44 h-22 z" fill="#7c3aed"/>
+    <rect x="1100" y="290" width="80" height="80" rx="20" fill="#ffffff"/>
+    <path d="M1122,340 l18,18 l36,-40" stroke="#7c3aed" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="80" y="118" width="330" height="56" rx="28" fill="#ffffff" opacity="0.16"/>
+  <text x="110" y="156" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#e9d5ff">PRODUCT</text>
+
+  <text x="80" y="292" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="76" font-weight="900" fill="#ffffff">Automate</text>
+  <text x="80" y="372" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="76" font-weight="900" fill="#e9d5ff">agreements.</text>
+  <text x="80" y="436" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#e9d5ff">Connect SpaceSign to 7,000+ apps. No code.</text>
+
+  <g transform="translate(80,600)">
+    <rect width="250" height="62" rx="31" fill="#ffffff"/>
+    <text x="34" y="40" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#5b21b6">SpaceSign</text>
+  </g>
+</svg>

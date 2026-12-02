@@ -105,6 +105,21 @@ export default function Footer() {
                   <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
                     Intelligent Agreement Management
                   </Link>
+                  <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
+                     AI Document Intelligence
+                   </Link>
+                    <Link href="/products/ai-document-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
+                     AI Document Intelligence
+                   </Link>
+                  <Link href="/features/artificial-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
+                     Artificial Intelligence
+                   </Link>
+                   <Link href="/features/integration-capabilities" className="text-sm text-white/50 transition-colors hover:text-white">
+                     Integration Capabilities
+                   </Link>
+                  <Link href="/features/digital-twin" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Agreement Digital Twin
+                  </Link>
                   <Link href="/pricing" className="text-sm text-white/50 transition-colors hover:text-white">
                     Pricing
                   </Link>
@@ -133,7 +148,26 @@ export default function Footer() {
                   </Link>
                   <Link href="/blog" className="text-sm text-white/50 transition-colors hover:text-white">
                     Blog
-                  </Link>                  
+                  </Link>
+                    <Link href="/resources/articles" className="text-sm text-white/50 transition-colors hover:text-white">
+                      Articles
+                    </Link>
+                    <Link href="/resources/books" className="text-sm text-white/50 transition-colors hover:text-white">
+                      Books
+                    </Link>
+
+                   <Link href="/help" className="text-sm text-white/50 transition-colors hover:text-white">
+                     Help Center
+                   </Link>
+                   <Link href="/resources/support" className="text-sm text-white/50 transition-colors hover:text-white">
+                     Support
+                   </Link>
+                    <Link href="/resources/training-events" className="text-sm text-white/50 transition-colors hover:text-white">
+                      Training &amp; Events
+                    </Link>
+                    <Link href="/resources/conference" className="text-sm text-white/50 transition-colors hover:text-white">
+                      Conference
+                    </Link>
                   <Link href="/tools" className="text-sm text-white/50 transition-colors hover:text-white">
                     Tools
                   </Link>
@@ -171,6 +205,9 @@ export default function Footer() {
                   <Link href="/aboutus" className="text-sm text-white/50 transition-colors hover:text-white">
                     About Us
                   </Link>
+                  <Link href="/clients" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Clients &amp; Testimonials
+                  </Link>
                   <Link href="/industries" className="text-sm text-white/50 transition-colors hover:text-white">
                     Industries
                   </Link>
@@ -179,6 +216,9 @@ export default function Footer() {
                   </Link>
                   <Link href="/careers" className="text-sm text-white/50 transition-colors hover:text-white">
                     Careers
+                  </Link>
+                  <Link href="/newsroom" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Newsroom
                   </Link>
                 </div>
               </div>

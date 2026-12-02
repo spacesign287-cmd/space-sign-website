@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="SpaceSign service update for regional infrastructure maintenance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041c40"/>
+      <stop offset="0.55" stop-color="#0a3d82"/>
+      <stop offset="1" stop-color="#125fc4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5fa8ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#5fa8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#000d24" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="930" cy="330" r="330" fill="url(#glow)"/>
+
+  <!-- Signal / maintenance rings -->
+  <g filter="url(#sh)">
+    <circle cx="920" cy="330" r="170" fill="none" stroke="#4c93ec" stroke-width="3" opacity="0.5"/>
+    <circle cx="920" cy="330" r="120" fill="none" stroke="#6aa9ff" stroke-width="3" opacity="0.6"/>
+    <circle cx="920" cy="330" r="70" fill="#125fc4"/>
+    <circle cx="920" cy="330" r="52" fill="#ffffff"/>
+    <g stroke="#0a3d82" stroke-width="8" stroke-linecap="round">
+      <line x1="920" y1="300" x2="920" y2="344"/>
+      <circle cx="920" cy="362" r="4" fill="#0a3d82" stroke="none"/>
+    </g>
+  </g>
+  <g stroke="#6aa9ff" stroke-width="8" stroke-linecap="round" opacity="0.85">
+    <line x1="1120" y1="260" x2="1160" y2="230"/>
+    <line x1="1146" y1="330" x2="1194" y2="330"/>
+    <line x1="1120" y1="400" x2="1160" y2="430"/>
+  </g>
+
+  <rect x="80" y="118" width="330" height="56" rx="28" fill="#ffb020"/>
+  <text x="110" y="156" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#3a2600">SERVICE UPDATE</text>
+
+  <text x="80" y="292" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="74" font-weight="900" fill="#ffffff">Scheduled</text>
+  <text x="80" y="372" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="74" font-weight="900" fill="#ffffff">maintenance.</text>
+  <text x="80" y="436" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#bcd8ff">UAE region · Documents remain encrypted and secure.</text>
+
+  <g transform="translate(80,600)">
+    <rect width="250" height="62" rx="31" fill="#ffffff"/>
+    <text x="34" y="40" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#0a3d82">SpaceSign</text>
+  </g>
+</svg>

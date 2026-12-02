@@ -121,17 +121,12 @@ export default function IroncladComparisonPage() {
       <main className="min-h-screen grid-pattern-bg pt-24 pb-16">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto mb-16">
-            <div className="inline-flex items-center gap-2 rounded-full bg-purple-100/80 dark:bg-purple-900/30 border border-purple-200/50 px-4 py-2 mb-6">
-              <span className="text-sm font-semibold text-purple-800 dark:text-purple-300">
-                Contract Analysis Platform Comparison
-              </span>
-            </div>
-
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-6">
+           
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900  tracking-tight mb-6">
               SpaceSign vs Ironclad
             </h1>
 
-            <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
+            <p className="text-xl text-gray-800 leading-relaxed mb-8">
               Compare contract analysis software side by side. See how SpaceSign&apos;s AI contract review,
               clause extraction, risk detection, and e-signature compare with Ironclad&apos;s enterprise CLM
               platform.
@@ -184,7 +179,7 @@ export default function IroncladComparisonPage() {
 
           <div className="mb-20">
             <div className="text-center mb-10">
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
                 Contract Analysis Comparison
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-400 mt-2">
@@ -249,7 +244,7 @@ export default function IroncladComparisonPage() {
           </div>
 
           <div className="max-w-4xl mx-auto mb-20">
-            <h2 className="text-3xl font-bold text-gray-900 dark:text-white text-center mb-8">
+            <h2 className="text-3xl font-bold text-gray-900 text-center mb-8">
               SpaceSign vs Ironclad FAQ
             </h2>
             <div className="space-y-4">
