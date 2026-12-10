@@ -130,6 +130,12 @@ const industriesItems = [
     description: 'Streamline logistics and operations.',
   },
   {
+    name: 'Supply Chains',
+    href: '/industries/supply-chains',
+    slug: 'supply-chains',
+    description: 'Automate supplier, logistics, and vendor agreements.',
+  },
+  {
     name: 'Infrastructure',
     href: '/industries/infrastructure',
     slug: 'infrastructure',
@@ -148,16 +154,52 @@ const industriesItems = [
     description: 'Navigate maritime operations with digital solutions.',
   },
   {
+    name: 'Ports & Terminals',
+    href: '/industries/ports',
+    slug: 'ports',
+    description: 'Digitize berth, cargo, customs, and terminal agreements.',
+  },
+  {
     name: 'Oil & Gas',
     href: '/industries/oil-and-gas',
     slug: 'oil-and-gas',
     description: 'Optimize energy sector operations.',
   },
   {
+    name: 'Mining & Metals',
+    href: '/industries/mining',
+    slug: 'mining',
+    description: 'Digitize site, safety, and supplier documents across mine operations.',
+  },
+  {
     name: 'Hospitality',
     href: '/industries/hospitality',
     slug: 'hospitality',
     description: 'Enhance guest experiences with seamless workflows.',
+  },
+  {
+    name: 'Airports, Stations & Shopping Malls',
+    href: '/industries/airports-stations-shopping-malls',
+    slug: 'airports-stations-shopping-malls',
+    description: 'Digitize concession, lease, vendor, and permit agreements.',
+  },
+  {
+    name: 'Warehouse Operations',
+    href: '/industries/warehouse-operations',
+    slug: 'warehouse-operations',
+    description: 'Digitize receiving, supplier, safety, and compliance documents.',
+  },
+  {
+    name: 'Business Processes',
+    href: '/industries/business-processes',
+    slug: 'business-processes',
+    description: 'Automate intake, approvals, AI review, signatures, and audit trails.',
+  },
+  {
+    name: 'Social Processes',
+    href: '/industries/social-processes',
+    slug: 'social-processes',
+    description: 'Digitize consents, program enrollment, and public sector agreements.',
   },
 ];
 

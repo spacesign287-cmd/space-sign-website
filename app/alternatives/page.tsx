@@ -282,6 +282,24 @@ export default function AlternativesIndexPage() {
             </div>
           </div>
 
+          {/* HIGH-VOLUME CALLOUT */}
+          <div className="mb-24 rounded-3xl bg-gradient-to-r from-purple-600 via-indigo-600 to-blue-600 p-8 sm:p-10 text-white shadow-xl">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-3">
+              Sending many documents each month?
+            </h2>
+            <p className="text-lg text-white/90 mb-6 max-w-2xl">
+              SpaceSign Lite is a flat $10/mo for up to 5 users with unlimited documents and no per-envelope fees.
+              See how high-volume pricing compares with per-user and per-envelope platforms.
+            </p>
+            <Link
+              href="/affordable-esignature-software"
+              className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-semibold text-purple-700 hover:scale-102 transition-transform"
+            >
+              View the high-volume pricing guide
+              <ArrowRight className="h-5 w-5" />
+            </Link>
+          </div>
+
           {/* PRICING SNAPSHOT */}
           <div className="mb-24 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md rounded-2xl border border-gray-200/60 dark:border-gray-800/80 shadow-md overflow-hidden">
             <div className="p-6 sm:p-8 border-b border-gray-100 dark:border-gray-800">

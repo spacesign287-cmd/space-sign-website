@@ -61,6 +61,7 @@ const resources = [
   { name: 'Blog', href: '/blog', icon: BookOpen, description: 'Guides, comparisons, and best practices.' },
   { name: 'Articles', href: '/resources/articles', icon: FileText, description: 'In-depth articles and reference material.' },
   { name: 'Books', href: '/resources/books', icon: BookOpen, description: 'Practical textbooks and tutorials.' },
+  { name: 'For Academia', href: '/resources/academia', icon: GraduationCap, description: 'Free student edition, academic licensing, and teaching toolkit.' },
   { name: 'Training & Events', href: '/resources/training-events', icon: GraduationCap, description: 'Live training, workshops, and upcoming events.' },
   { name: 'Conference', href: '/resources/conference', icon: Presentation, description: 'Annual SpaceSign conference and archive.' },
   { name: 'Videos', href: '/videos', icon: Video, description: 'Tutorials and product demos.' },

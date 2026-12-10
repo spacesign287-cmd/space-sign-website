@@ -14,6 +14,224 @@ export const blogPostsData: {
     image: string;
   };
 } = {
+  "history-of-electronic-signatures": {
+    title: "The History of Electronic Signatures: From Cryptography to the Cloud",
+    description: "Trace how electronic signatures evolved from public-key cryptography and the 2000 ESIGN Act to eIDAS, remote notarization, and AI review - and why that history shapes how you sign today.",
+    keywords: [
+      "history of electronic signatures",
+      "ESIGN Act",
+      "eIDAS",
+      "digital signature history",
+      "public-key cryptography",
+      "remote online notarization",
+      "AI contract review"
+    ],
+    image: "/images/esign1.png",
+    author: "Space Sign Editorial Team",
+    authorRole: "Product & Technology",
+    date: "December 6, 2026",
+    lastModified: "2026-12-06",
+    readTime: "11 min read",
+    category: "Compliance",
+    tags: ["E-Signature History", "ESIGN Act", "eIDAS", "Digital Signature", "Cryptography"],
+    content: `
+> ### Key Takeaways
+> 1. Electronic signatures depend on public-key cryptography first described in 1976
+> 2. The US made e-signatures enforceable through UETA (1999) and ESIGN (2000)
+> 3. The EU's eIDAS Regulation (2014) defined qualified signatures that equal handwritten ones
+> 4. Cloud signing, remote notarization, AI review, and post-quantum cryptography define the current era
+
+Most people meet electronic signatures as a button on a screen: drag a signature onto a PDF, click send, and the deal is done. Behind that click sit more than five decades of work in cryptography, law, and software. Knowing that history explains why an e-signature is trustworthy, when it is legally binding, and where the technology is going.
+
+This article is a narrative companion to the [SpaceSign timeline of electronic signatures](/features/timeline), which lists every major law and standard by date.
+
+## The cryptographic foundations (1976-1991)
+
+Electronic signatures are only as strong as the math that proves who signed and whether a document changed. That math starts in 1976, when Whitfield Diffie and Martin Hellman described the first public method for two parties to agree on a shared secret over an insecure channel. A year later, Rivest, Shamir, and Adleman published the RSA algorithm, which made practical public-key encryption and signatures possible.
+
+By 1991, Phil Zimmermann's Pretty Good Privacy (PGP) brought signing and encryption to the public. The pattern those tools established still runs under every modern e-signature: a private key creates a signature, and a matching public key lets anyone verify it.
+
+## Legal recognition arrives (1995-2000)
+
+Cryptography could prove a signature, but courts still needed rules. Utah passed the first US state digital signature law in 1995. In 1999, the Uniform Electronic Transactions Act (UETA) gave states a shared model for treating electronic records and signatures as valid. That same year, the EU adopted its first Electronic Signatures Directive.
+
+The decisive moment came on June 30, 2000, when the US federal ESIGN Act became law. ESIGN established that a signature cannot be denied legal effect solely because it is electronic. Together with UETA, it is the legal foundation most US e-signature workflows still rely on.
+
+## Global frameworks mature (2014-2018)
+
+Europe went further with eIDAS, Regulation (EU) No 910/2014, adopted on July 23, 2014. eIDAS created a common framework for electronic identification, signatures, timestamps, and seals across the EU. It defined simple, advanced, and qualified electronic signatures, and from July 1, 2016, qualified signatures carry the same legal effect as handwritten signatures.
+
+At the same time, data protection rules tightened. When the GDPR began to apply on May 25, 2018, it changed how agreement data, consent, and audit records must be stored and processed.
+
+## Remote, mobile, and mainstream (2011-2020)
+
+Signing moved out of the office. Virginia enacted the first remote online notarization (RON) law in 2011, allowing notarization over live audio and video. DocuSign's 2017 IPO showed that e-signature platforms had become core business infrastructure. And in 2020, remote work pushed adoption from convenience to necessity.
+
+## The AI and identity era (2021-today)
+
+The newest chapter is less about capturing a signature and more about understanding the agreement behind it. The European Commission proposed eIDAS 2.0 in 2021, introducing the EU Digital Identity Wallet. Regulation (EU) 2024/1183 entered into force in 2024, with wallet provisions phasing in.
+
+On the security side, NIST published its first post-quantum cryptography standards in August 2024, including ML-DSA for digital signatures, so the industry can begin migrating to algorithms designed to resist future quantum attacks.
+
+Meanwhile, AI document intelligence added a new layer: automated clause extraction, risk review, version comparison, and document chat. Signing is becoming one step in a broader agreement intelligence workflow.
+
+## What this means for you
+
+When you choose an e-signature tool, you are choosing a stack of legal and technical decisions that date back decades. Ask three questions:
+
+- Does the tool support the laws that apply to your signers, such as ESIGN and UETA in the US or eIDAS in the EU?
+- Does it produce a tamper-evident audit trail that records identity, consent, timestamps, and document versions?
+- Does it help you review and understand the document before anyone signs?
+
+SpaceSign is built around those questions. It combines [AI document intelligence](/products/ai-document-intelligence), [electronic signatures](/electronic-signature-software), and [remote online notarization](/online-notary-services) with [audit-ready evidence](/audit-trail-explained), so the history described here works in your day-to-day agreements.
+
+To see how each era fits together, explore the [SpaceSign timeline](/features/timeline).
+`,
+  },
+  "esign-ueta-eidas-explained": {
+    title: "ESIGN, UETA, and eIDAS Explained: What Makes an E-Signature Legally Binding",
+    description: "A practical guide to the three frameworks that make electronic signatures enforceable. Learn the requirements for ESIGN, UETA, and eIDAS and how to keep a signing workflow compliant.",
+    keywords: [
+      "ESIGN Act requirements",
+      "UETA explained",
+      "eIDAS electronic signature",
+      "are electronic signatures legally binding",
+      "e-signature compliance",
+      "qualified electronic signature"
+    ],
+    image: "/images/legal.png",
+    author: "Space Sign Editorial Team",
+    authorRole: "Product & Technology",
+    date: "December 4, 2026",
+    lastModified: "2026-12-04",
+    readTime: "10 min read",
+    category: "Compliance",
+    tags: ["ESIGN Act", "UETA", "eIDAS", "Compliance", "Electronic Signature"],
+    content: `
+> ### Key Takeaways
+> 1. ESIGN and UETA give US electronic signatures the same legal effect as paper, with conditions
+> 2. eIDAS defines simple, advanced, and qualified electronic signatures for the EU
+> 3. Consent, identity, intent, and record retention are the shared requirements
+> 4. A defensible audit trail is what turns a signature into evidence
+
+"Are electronic signatures legally binding?" is one of the most common questions we hear. The short answer is yes, in most of the world, but the details differ by jurisdiction. This guide explains the three frameworks most teams encounter - ESIGN, UETA, and eIDAS - and the practical steps that keep a signing workflow compliant.
+
+For a dated look at how these rules developed, see the [SpaceSign timeline](/features/timeline).
+
+## What the ESIGN Act requires
+
+The US Electronic Signatures in Global and National Commerce Act (ESIGN) was signed in 2000. It says a signature or record cannot be denied legal effect just because it is electronic. To rely on it, you generally need:
+
+- Intent to sign: the signer must clearly intend to sign.
+- Consent to do business electronically: parties must agree to electronic records.
+- Association of the signature with the record: the signature and document must be linked.
+- Record retention: the electronic record must remain accessible to everyone who needs it.
+
+## How UETA fits in
+
+The Uniform Electronic Transactions Act (UETA), approved in 1999, is a model law adopted by nearly every US state. It works alongside ESIGN and covers state-level transactions. When a workflow is designed to satisfy ESIGN and UETA together, US enforceability is usually straightforward.
+
+## What eIDAS adds in the EU
+
+eIDAS (Regulation (EU) No 910/2014) created a single framework for electronic identification, signatures, timestamps, and seals across Europe. It recognizes three levels:
+
+- Simple electronic signature: any electronic indication of intent, such as a typed name.
+- Advanced electronic signature: uniquely linked to the signer, capable of identifying them, created with data the signer controls, and able to detect later changes.
+- Qualified electronic signature: an advanced signature made with a qualified certificate and a qualified signature creation device. It has the same legal effect as a handwritten signature across the EU.
+
+eIDAS 2.0, in force since 2024, builds on this with the EU Digital Identity Wallet, aiming to make trusted digital identity easier to use across member states.
+
+## The requirements they share
+
+Despite their differences, the frameworks converge on a few practical needs:
+
+- Prove who signed and that they intended to sign.
+- Capture consent to use electronic records.
+- Keep the signed document and its evidence intact and retrievable.
+- Record when the signature happened and what changed.
+
+## Turning compliance into evidence
+
+A signature that cannot be proven is hard to defend. A strong audit trail captures signer identity, consent, timestamps, IP and device details where appropriate, and a tamper-evident record of the document. That is what [audit trails](/audit-trail-explained) provide, and it is why evidence matters as much as the signature itself.
+
+SpaceSign is designed to support these expectations with [legally binding electronic signatures](/electronic-signature-software), consent capture, and tamper-evident records. For a jurisdiction-by-jurisdiction view of how the rules developed, see the [SpaceSign timeline](/features/timeline), and review our [compliance resources](/compliance) for more detail.
+
+## A practical checklist
+
+Before you send your next agreement, confirm that:
+
+- The platform you use is built for ESIGN and UETA or eIDAS, depending on your signers.
+- Signers give consent to electronic records.
+- The signed file and audit trail are stored together and remain retrievable.
+- Your team knows how to export evidence if a dispute arises.
+
+Compliance is less about a single checkbox and more about a consistent process that produces reliable evidence every time.
+`,
+  },
+  "ai-contract-review-evolution": {
+    title: "How AI Is Quietly Changing Contract Review and E-Signature Workflows",
+    description: "AI contract review moves first-pass analysis from hours to minutes. See what clause extraction, risk flagging, and version comparison actually do - and why human review still matters.",
+    keywords: [
+      "AI contract review",
+      "AI document intelligence",
+      "clause extraction",
+      "contract risk analysis",
+      "AI e-signature workflow",
+      "version comparison"
+    ],
+    image: "/images/spaceai_ecosystem.png",
+    author: "Space Sign Editorial Team",
+    authorRole: "Product & Technology",
+    date: "December 2, 2026",
+    lastModified: "2026-12-02",
+    readTime: "9 min read",
+    category: "AI & Technology",
+    tags: ["AI Contract Review", "Document Intelligence", "E-Signature", "Clause Extraction", "Automation"],
+    content: `
+> ### Key Takeaways
+> 1. AI review moves first-pass contract analysis from hours to minutes
+> 2. It helps extract clauses, flag risk, compare versions, and answer questions
+> 3. Human review remains essential for judgment and final decisions
+> 4. AI review and e-signature work best inside one connected workflow
+
+For decades, contract review meant reading every page, marking clauses by hand, and hoping nothing was missed. AI has changed the first pass. Modern document intelligence can read an agreement, summarize it, extract key clauses, and flag risks in seconds - before a human ever signs off.
+
+## Why review was the bottleneck
+
+Signing is fast. Understanding what you are signing is slow. Legal, finance, and operations teams often wait on first-pass review to clear a contract. When volume rises, that queue becomes the bottleneck, and rushed review means missed obligations, unusual payment terms, or risky indemnity language.
+
+## What AI actually does
+
+AI contract review is not a single feature. In practice it covers several tasks:
+
+- Clause extraction: pulling out parties, dates, payment terms, termination, liability, and governing law.
+- Risk flagging: highlighting clauses that differ from your standard positions.
+- Version comparison: showing exactly what changed between drafts.
+- Document chat: answering questions with references back to the source text.
+
+Each of these turns unstructured text into structured information your team can act on.
+
+## Where people still matter
+
+AI is a powerful assistant, not a replacement for judgment. It can miss context, misread ambiguous language, or produce a confident answer that still needs verification. That is why the best workflows keep a human in the loop:
+
+- Review AI findings against the source document.
+- Apply legal and business judgment to risk.
+- Decide what to negotiate and what to accept.
+
+Treat AI output as a draft opinion, not a final ruling.
+
+## Connecting review to signing
+
+The biggest gains come when review and signing live in one workflow. Instead of exporting a document, sending it to a separate signing tool, and reconciling records later, teams can move from AI review to approval to signature to audit trail without leaving the platform. That continuity reduces errors and keeps evidence in one place.
+
+SpaceSign connects [AI document intelligence](/products/ai-document-intelligence) with [electronic signatures](/electronic-signature-software) and [audit trails](/audit-trail-explained), so a document can be reviewed, approved, and signed in a single flow. To see how this fits the broader history of e-signatures, read our [timeline](/features/timeline).
+
+## Getting started
+
+Start small. Pick one high-volume agreement type, run it through AI review alongside your current process, and compare the findings. If the AI catches the clauses and risks your team cares about, expand from there. The goal is not to remove people. It is to give them better information, faster.
+`,
+  },
   "beyond-construction-intelligence-ecosystem": {
     title: "Beyond Construction Intelligence: The Ecosystem Powering the Future of Construction Management",
     description: "Explore how the SPACE AI ecosystem connects planning, execution, workforce management, customer engagement, and business intelligence through AI.",

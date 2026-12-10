@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles, Mail, MapPin } from 'lucide-react';
 import PhoneSelector from '../PhoneSelector';
+import LanguageSelector from '../LanguageSelector';
 
 interface MenuItem {
     name: string;
@@ -283,6 +284,7 @@ export default function GermanHeader() {
                                     {renderButton(PRICING_PATH, 'Preise')}
                                     {renderButton(SIGN_IN_PATH, 'Anmelden', true, true)}
                                     {renderButton(BOOK_DEMO_PATH, 'Demo buchen', false, false)}
+                                    <LanguageSelector />
                                 </div>
                             </div>
 
@@ -361,9 +363,9 @@ export default function GermanHeader() {
 
                             {/* Language Switcher */}
                             <div className="border-b border-white/10 pb-4">
-                                <Link href="/" className="block py-3 text-lg text-white/70 transition-colors hover:text-white cursor-pointer" onClick={() => setIsMenuOpen(false)}>
-                                    English
-                                </Link>
+                                <div className="flex justify-center pt-2">
+                                    <LanguageSelector />
+                                </div>
                                 {/* Phone Selector Section */}
                                 <div className="border-b border-white/10 pb-4 flex justify-between items-center">
                                     <span className="text-sm font-semibold uppercase tracking-wider text-white/60">

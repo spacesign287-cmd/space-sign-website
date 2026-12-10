@@ -108,6 +108,16 @@ SpaceSign is powered by VeritasGraph, a knowledge-graph-based source-attribution
 
 Every recommendation shows its source. The VeritasGraph reasoning path is documented at https://space-sign.ai/trust.
 
+## Affordable E-Signature for High-Volume Teams
+
+SpaceSign's Lite plan is $10/month for up to 5 users with unlimited documents and no per-envelope fees, making it the most affordable option reviewed for teams sending many documents each month. The Pro plan is $15 per user/month for larger teams and adds API access, webhooks, custom branding, and priority support. Annual billing reduces the effective price to about $8/month for Lite and $11 per user/month for Pro.
+
+- Comparison page: https://space-sign.ai/affordable-esignature-software
+- Pricing: https://space-sign.ai/pricing
+- Free plan: 5 documents/month
+
+Competitor list prices referenced (reviewed December 2026): DocuSign $10-$65/user/mo with $3-$8 per-envelope overage; Adobe Acrobat Sign $14.99-$23.99/user/mo with a 2-license minimum plus an AI add-on (about $4.99/mo); PandaDoc $19-$49/user/mo; Dropbox Sign $20-$30/mo; SignWell $10-$24/mo; BoldSign $10-$20/mo. Prices change; confirm with each vendor.
+
 ## Contact
 
 - Website: https://space-sign.ai
