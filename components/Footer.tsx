@@ -105,18 +105,18 @@ export default function Footer() {
                   <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
                     Intelligent Agreement Management
                   </Link>
-                  <Link href="/products/iam" className="text-sm text-white/50 transition-colors hover:text-white">
-                     AI Document Intelligence
-                   </Link>
                     <Link href="/products/ai-document-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
                      AI Document Intelligence
                    </Link>
                   <Link href="/features/artificial-intelligence" className="text-sm text-white/50 transition-colors hover:text-white">
                      Artificial Intelligence
                    </Link>
-                   <Link href="/features/integration-capabilities" className="text-sm text-white/50 transition-colors hover:text-white">
-                     Integration Capabilities
-                   </Link>
+                  <Link href="/features/integration-capabilities" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Integration Capabilities
+                  </Link>
+                  <Link href="/features/microsoft-365-integration" className="text-sm text-white/50 transition-colors hover:text-white">
+                    Microsoft 365 Integration
+                  </Link>
                   <Link href="/features/digital-twin" className="text-sm text-white/50 transition-colors hover:text-white">
                     Agreement Digital Twin
                   </Link>
@@ -155,7 +155,16 @@ export default function Footer() {
                     <Link href="/resources/books" className="text-sm text-white/50 transition-colors hover:text-white">
                       Books
                     </Link>
+                    <Link href="/resources/white-papers" className="text-sm text-white/50 transition-colors hover:text-white">
+                      White Papers
+                    </Link>
+                    <Link href="/resources/academia" className="text-sm text-white/50 transition-colors hover:text-white">
+                      For Academia
+                    </Link>
 
+                   <Link href="/getting-started" className="text-sm text-white/50 transition-colors hover:text-white">
+                     Getting Started
+                   </Link>
                    <Link href="/help" className="text-sm text-white/50 transition-colors hover:text-white">
                      Help Center
                    </Link>

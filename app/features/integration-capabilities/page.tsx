@@ -174,10 +174,16 @@ export default function IntegrationCapabilitiesPage() {
             </h2>
             <div className="flex flex-wrap gap-3 text-sm">
               <Link
-                href="/features/libraries"
+                href="/features/integration-capabilities"
                 className="rounded-full border border-slate-200 bg-white px-4 py-2 font-semibold text-violet-700 hover:border-violet-200 hover:bg-violet-50"
               >
-                Platform libraries
+                Integration capabilities
+              </Link>
+              <Link
+                href="/features/microsoft-365-integration"
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 font-semibold text-violet-700 hover:border-violet-200 hover:bg-violet-50"
+              >
+                Microsoft 365 integration
               </Link>
               <Link
                 href="/features/artificial-intelligence"

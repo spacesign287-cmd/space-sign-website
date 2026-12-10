@@ -214,10 +214,37 @@ const translations: {
     viewLocation: 'Google マップで場所を表示',
     office: 'オフィス',
   },
+  ar: {
+    title: 'الحضور العالمي',
+    description: 'استفد من خبرتنا في مواقع متعددة لتقديم حلول مخصّصة لاحتياجاتك الفريدة.',
+    countries: {
+      USA: 'الولايات المتحدة',
+      Canada: 'كندا',
+      Singapore: 'سنغافورة',
+      'Dubai/UAE': 'دبي/الإمارات',
+      'Saudi Arabia': 'المملكة العربية السعودية',
+      Kuwait: 'الكويت',
+      India: 'الهند',
+      'Hong Kong': 'هونغ كونغ',
+    },
+    labels: {
+      'Global Headquarters': 'المقر العالمي',
+      'North America Regional Office': 'المكتب الإقليمي لأمريكا الشمالية',
+      'Regional Headquarters': 'المقر الإقليمي',
+      'Middle East Regional Office': 'المكتب الإقليمي للشرق الأوسط',
+      'Saudi Arabia Office': 'مكتب المملكة العربية السعودية',
+      'Strategic Partner for Gulf Region': 'شريك استراتيجي لمنطقة الخليج',
+      'Technology and R&D': 'التقنية والبحث والتطوير',
+      'Hong Kong Office': 'مكتب هونغ كونغ',
+    },
+    openInMaps: 'افتح في الخرائط',
+    viewLocation: 'عرض الموقع في خرائط Google',
+    office: 'مكتب',
+  },
 };
 
 interface GlobalPresenceProps {
-  locale?: 'en' | 'zh' | 'de' | 'ja';
+  locale?: 'en' | 'zh' | 'de' | 'ja' | 'ar';
 }
 
 export default function GlobalPresence({ locale = 'en' }: GlobalPresenceProps) {

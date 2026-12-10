@@ -64,10 +64,16 @@ const localizedCountryNames: { [locale: string]: { [country: string]: string } }
     UAE: 'アラブ首長国連邦',
     Singapore: 'シンガポール',
   },
+  ar: {
+    USA: 'الولايات المتحدة',
+    Malaysia: 'ماليزيا',
+    UAE: 'الإمارات',
+    Singapore: 'سنغافورة',
+  },
 };
 
 interface PhoneSelectorProps {
-  locale?: 'en' | 'zh' | 'de' | 'ja';
+  locale?: 'en' | 'zh' | 'de' | 'ja' | 'ar';
 }
 
 export default function PhoneSelector({ locale = 'en' }: PhoneSelectorProps) {

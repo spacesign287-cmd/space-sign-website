@@ -176,6 +176,10 @@ export default function CompareHubPage() {
 
             <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
               Compare Space Sign with DocuSign, BoldSign, and PandaDoc — pricing, AI features, and what each platform actually includes.
+              <br className="hidden sm:block" />
+              <Link href="/best-electronic-signature-software" className="text-purple-600 dark:text-purple-400 font-semibold hover:underline">
+                See the 2026 ranking of the best e-signature platforms for growing U.S. businesses.
+              </Link>
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -318,6 +322,29 @@ export default function CompareHubPage() {
                 <div className="h-2.5 w-2.5 rounded-full bg-purple-500" />
                 <span>AI-powered capabilities</span>
               </div>
+            </div>
+          </div>
+
+          {/* SECURITY, COMPLIANCE & AUDIT TRAIL COMPARISON */}
+          <div className="mb-24 rounded-3xl border border-purple-200/70 bg-gradient-to-br from-purple-50 to-blue-50 dark:border-purple-900/40 dark:from-purple-950/20 dark:to-blue-950/20 p-8 sm:p-10">
+            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+              <div className="max-w-2xl">
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">
+                  Security, Compliance &amp; Audit Trails Compared
+                </h2>
+                <p className="mt-2 text-gray-600 dark:text-gray-400 leading-relaxed">
+                  Go deeper than features and pricing. Compare DocuSign, Adobe Acrobat Sign,
+                  Dropbox Sign, PandaDoc, and SpaceSign on SOC 2, ISO 27001, eIDAS, HIPAA,
+                  encryption, tamper evidence, and audit trail export.
+                </p>
+              </div>
+              <Link
+                href="/compare/security-compliance-audit-trails"
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 px-6 py-3 font-semibold text-white shadow-lg hover:scale-102 transition-transform"
+              >
+                Read the comparison
+                <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
           </div>
 

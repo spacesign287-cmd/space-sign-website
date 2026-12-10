@@ -4,7 +4,8 @@ import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles, Mail, MapPin, Newspaper, Layers, Network, BookOpen, Compass, Code2, HelpCircle, LifeBuoy, Wrench, Plug, GitCompareArrows, History } from 'lucide-react';import PhoneSelector from './PhoneSelector';
+import { ChevronRight, Menu, Phone, X, ChevronDown, Home, Building2, GraduationCap, Heart, Truck, Hammer, Shield, Anchor, Ship, Fuel, Hotel, Calculator, Users, Briefcase, DollarSign, Laptop, Scale, Microscope, Factory, HandHeart, HeartHandshake, ShoppingCart, ShoppingBag, TrendingUp, Signature, Computer, User2Icon, Lamp, Sparkles, Mail, MapPin, Newspaper, Layers, Network, BookOpen, Compass, Code2, HelpCircle, LifeBuoy, Wrench, Plug, Grid2x2, GitCompareArrows, History, Video, Plane, Warehouse, Pickaxe, Workflow, Eye } from 'lucide-react';import PhoneSelector from './PhoneSelector';
+import LanguageSelector from './LanguageSelector';
 
 interface MenuItem {
   name: string;
@@ -31,13 +32,21 @@ const industriesItems: MenuItem[] = [
   { name: 'Nonprofit', href: '/industries/nonprofit', icon: HandHeart, description: 'Accelerate impact with automated processes.' },
   //{ name: 'Procurement', href: '/industries/procurement', icon: ShoppingCart, description: 'Transform the source-to-pay process.' },
   { name: 'Real Estate', href: '/industries/real-estate', icon: Home, description: 'Manage your real estate transactions all in one place.' },
+  { name: 'Marketing', href: '/markets', icon: TrendingUp, description: 'Sign creator, agency, media, and sponsorship agreements faster.' },
 //  { name: 'Sales', href: '/industries/sales', icon: TrendingUp, description: 'Accelerate your sales cycle with digital agreements.' },
    { name: 'Transportation', href: '/industries/transportation', icon: Truck, description: 'Streamline logistics and operations.' },
+  { name: 'Supply Chains', href: '/industries/supply-chains', icon: Network, description: 'Automate supplier, logistics, and vendor agreements.' },
   { name: 'Infrastructure', href: '/industries/infrastructure', icon: Briefcase, description: 'Build and manage infrastructure projects efficiently.' },
   { name: 'Defense', href: '/industries/defense', icon: Shield, description: 'Secure and streamline defense operations.' },
   { name: 'Marine', href: '/industries/marine', icon: Anchor, description: 'Navigate maritime operations with digital solutions.' },
+  { name: 'Ports & Terminals', href: '/industries/ports', icon: Ship, description: 'Digitize berth, cargo, customs, and terminal agreements.' },
   { name: 'Oil & Gas', href: '/industries/oil-and-gas', icon: Fuel, description: 'Optimize energy sector operations.' },
+  { name: 'Mining & Metals', href: '/industries/mining', icon: Pickaxe, description: 'Digitize site, safety, and supplier documents.' },
   { name: 'Hospitality', href: '/industries/hospitality', icon: Hotel, description: 'Enhance guest experiences with seamless workflows.' },
+  { name: 'Airports, Stations & Malls', href: '/industries/airports-stations-shopping-malls', icon: Plane, description: 'Digitize concession, lease, and vendor agreements.' },
+  { name: 'Warehouse Operations', href: '/industries/warehouse-operations', icon: Warehouse, description: 'Digitize receiving, supplier, safety, and compliance documents.' },
+  { name: 'Business Processes', href: '/industries/business-processes', icon: Workflow, description: 'Automate intake, approvals, AI review, signatures, and audit trails.' },
+  { name: 'Social Processes', href: '/industries/social-processes', icon: HeartHandshake, description: 'Digitize consents, program enrollment, and public sector agreements.' },
 ];
 
 const productsMenuItems: { [key: string]: MenuItem[] } = {
@@ -49,7 +58,10 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
     { name: 'AI Document Intelligence', href: '/products/ai-document-intelligence', icon: Sparkles, description: 'Extract metadata, chat with docs, analyze clauses with PACE AI.' },
     { name: 'Artificial Intelligence', href: '/features/artificial-intelligence', icon: Sparkles, description: 'See how AI review, document chat, and signing work together.' },
     { name: 'Integration Capabilities', href: '/features/integration-capabilities', icon: Plug, description: 'Connect SpaceSign to your ERP, CRM, APIs, and tools.' },
+    { name: 'Microsoft 365 Integration', href: '/features/microsoft-365-integration', icon: Grid2x2, description: 'Sign and approve agreements inside Outlook, Teams, SharePoint, and Word.' },
+    { name: 'Agreement Visualization', href: '/features/agreement-visualization', icon: Eye, description: 'See every agreement come to life as a live, visual model.' },
     { name: 'Agreement Digital Twin', href: '/features/digital-twin', icon: GitCompareArrows, description: 'Turn contracts into living models that track obligations, risk, and renewals.' },
+    { name: 'Timeline', href: '/features/timeline', icon: History, description: 'Trace the laws and technology that made e-signatures enforceable and trusted.' },
   ],
   Solutions:[
     { name: 'Platform Libraries', href: '/features/libraries', icon: Layers, description: 'Combine six built-in libraries into one agreement workflow.' },
@@ -57,6 +69,9 @@ const productsMenuItems: { [key: string]: MenuItem[] } = {
     { name: 'Use Cases', href: '/industries', icon: Lamp, description: 'Pre-built workflows and templates for common business processes' },
     { name: 'AI Trust', href: '/ai-trust', icon: Shield, description: 'Read about how we design, validate, and secure our AI systems.' },
     { name: 'Newsroom', href: '/newsroom', icon: Newspaper, description: 'Latest news, press releases, and announcements from SpaceSign.' },
+    { name: 'Getting Started', href: '/getting-started', icon: Compass, description: 'Learn the basics, sign your first document, and level up with AI.' },
+    { name: 'Videos', href: '/videos', icon: Video, description: 'Watch product demos, tutorials, and AI document analysis walkthroughs.' },
+    { name: 'White Papers', href: '/resources/white-papers', icon: BookOpen, description: 'Research on e-signatures, AI review, compliance, and agreement automation.' },
     { name: 'Help Center', href: '/help', icon: HelpCircle, description: 'Find product docs, tutorials, guides, and API references.' },
   ],
   Comparison: [
@@ -462,6 +477,7 @@ export default function Header() {
                   {renderButton(PRICING_PATH, 'Pricing', true, false)}
                   {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
+                  <LanguageSelector />
                 </div>
               </div>
 
@@ -599,6 +615,9 @@ export default function Header() {
                   {renderButton(PRICING_PATH, 'Pricing')}
                   {renderButton(SIGN_IN_PATH, 'Sign In', true, true)}
                   {renderButton(BOOK_DEMO_PATH, 'Book a demo', false, false)}
+                  <div className="flex justify-center pt-2">
+                    <LanguageSelector />
+                  </div>
                 </div>
               </div>
             </nav>

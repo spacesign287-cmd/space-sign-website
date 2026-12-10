@@ -11,6 +11,7 @@ import {
   Hammer,
   Shield,
   Anchor,
+  Ship,
   Fuel,
   Hotel,
   Calculator,
@@ -22,6 +23,11 @@ import {
   HandHeart,
   ArrowRight,
   Network,
+  Plane,
+  Warehouse,
+  Pickaxe,
+  Workflow,
+  HeartHandshake,
 } from 'lucide-react';
 
 const iconMap: { [key: string]: React.ElementType } = {
@@ -42,8 +48,14 @@ const iconMap: { [key: string]: React.ElementType } = {
   infrastructure: Briefcase,
   defense: Shield,
   marine: Anchor,
+  ports: Ship,
   'oil-and-gas': Fuel,
+  mining: Pickaxe,
   hospitality: Hotel,
+  'airports-stations-shopping-malls': Plane,
+  'warehouse-operations': Warehouse,
+  'business-processes': Workflow,
+  'social-processes': HeartHandshake,
 };
 
 const industryDetails: Record<string, { name: string; description: string; gradient: string; border: string; accent: string }> = {
@@ -166,6 +178,13 @@ const industryDetails: Record<string, { name: string; description: string; gradi
     border: 'border-cyan-200 hover:border-cyan-400',
     accent: 'text-cyan-600',
   },
+  ports: {
+    name: 'Ports & Terminals',
+    description: 'Digitize berth, cargo, customs, and terminal agreements.',
+    gradient: 'from-teal-50 via-cyan-50 to-blue-50',
+    border: 'border-teal-200 hover:border-teal-400',
+    accent: 'text-teal-600',
+  },
   'oil-and-gas': {
     name: 'Oil & Gas',
     description: 'Optimize energy sector operations.',
@@ -173,12 +192,47 @@ const industryDetails: Record<string, { name: string; description: string; gradi
     border: 'border-orange-200 hover:border-orange-400',
     accent: 'text-orange-600',
   },
+  mining: {
+    name: 'Mining & Metals',
+    description: 'Digitize site, safety, and supplier documents.',
+    gradient: 'from-stone-50 via-amber-50 to-orange-50',
+    border: 'border-stone-200 hover:border-amber-400',
+    accent: 'text-amber-700',
+  },
   hospitality: {
     name: 'Hospitality',
     description: 'Enhance guest experiences with seamless workflows.',
     gradient: 'from-pink-50 via-rose-50 to-fuchsia-50',
     border: 'border-pink-200 hover:border-pink-400',
     accent: 'text-pink-600',
+  },
+  'airports-stations-shopping-malls': {
+    name: 'Airports, Stations & Shopping Malls',
+    description: 'Digitize concession, lease, vendor, and permit agreements.',
+    gradient: 'from-sky-50 via-blue-50 to-indigo-50',
+    border: 'border-sky-200 hover:border-sky-400',
+    accent: 'text-sky-600',
+  },
+  'warehouse-operations': {
+    name: 'Warehouse Operations',
+    description: 'Digitize receiving, supplier, safety, and compliance documents.',
+    gradient: 'from-emerald-50 via-teal-50 to-green-50',
+    border: 'border-emerald-200 hover:border-emerald-400',
+    accent: 'text-emerald-600',
+  },
+  'business-processes': {
+    name: 'Business Processes',
+    description: 'Automate intake, approvals, AI review, signatures, and audit trails.',
+    gradient: 'from-violet-50 via-indigo-50 to-blue-50',
+    border: 'border-violet-200 hover:border-violet-400',
+    accent: 'text-violet-600',
+  },
+  'social-processes': {
+    name: 'Social Processes',
+    description: 'Digitize consents, program enrollment, and public sector agreements.',
+    gradient: 'from-rose-50 via-pink-50 to-indigo-50',
+    border: 'border-rose-200 hover:border-rose-400',
+    accent: 'text-rose-600',
   },
 };
 

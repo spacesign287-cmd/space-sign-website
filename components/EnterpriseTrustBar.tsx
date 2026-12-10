@@ -1,6 +1,6 @@
 import { Database, Fingerprint, Headphones, Settings } from 'lucide-react';
 
-type Locale = 'en' | 'zh' | 'de' | 'ja';
+type Locale = 'en' | 'zh' | 'de' | 'ja' | 'ar';
 
 interface TrustItem {
   icon: typeof Database;
@@ -95,6 +95,28 @@ const translations: Record<Locale, TrustItem[]> = {
       icon: Fingerprint,
       title: '最高水準のセキュリティ',
       description: 'SpaceSign は業界をリードする標準に基づく監査と認証を受けています。',
+    },
+  ],
+  ar: [
+    {
+      icon: Database,
+      title: 'خوادم بيانات محلية',
+      description: 'تُستضاف بيانات العملاء محليًا في المملكة العربية السعودية والإمارات والولايات المتحدة وسنغافورة والهند.',
+    },
+    {
+      icon: Settings,
+      title: 'نشر داخلي',
+      description: 'تحكّم كامل في بياناتك من خلال نشر داخلي على مستوى المؤسسات.',
+    },
+    {
+      icon: Headphones,
+      title: 'دعم على مدار الساعة',
+      description: 'احصل على دعم محلي على مدار الساعة طوال أيام الأسبوع لأي استفسار متعلق بالمنصة.',
+    },
+    {
+      icon: Fingerprint,
+      title: 'أمان من الطراز الأول',
+      description: 'تخضع SpaceSign للتدقيق والاعتماد وفق معايير رائدة في القطاع.',
     },
   ],
 };
