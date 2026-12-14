@@ -13,7 +13,6 @@ const videos = videosData.map((video) => ({
   category: video.category,
   duration: video.duration,
   publishedDate: video.publishedDate,
-  featured: video.featured,
 }));
 
 export const metadata: Metadata = {
