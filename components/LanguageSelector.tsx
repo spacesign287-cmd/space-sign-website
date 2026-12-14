@@ -56,7 +56,7 @@ export default function LanguageSelector() {
         aria-label={`Select language, current language ${activeLanguage.name}`}
         aria-haspopup="true"
         aria-expanded={isOpen}
-        className="flex h-11 w-11 items-center justify-center rounded-full bg-[#f31212] text-sm font-bold text-white shadow-md transition-all duration-200 hover:scale-105 hover:bg-[#157a9d] active:scale-95 cursor-pointer"
+        className="flex h-11 w-11 items-center justify-center rounded-full bg-[#141313] text-sm font-bold text-white shadow-md transition-all duration-200 hover:scale-105 hover:bg-[#157a9d] active:scale-95 cursor-pointer"
       >
         {activeLanguage.short}
       </button>
